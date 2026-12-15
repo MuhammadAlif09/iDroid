@@ -103,26 +103,48 @@ if [ -f build/gpu/host/bin/gpu-host ] && { [ -d build/gpu/bundle/reims-graphics.
     for drv_zip in gpu/drivers/*.zip; do
       [ -f "$drv_zip" ] || continue
       rm -rf "$O/panvk-extract" && mkdir -p "$O/panvk-extract"
-      if unzip -q -o -j "$drv_zip" '*.so' -d "$O/panvk-extract"; then
-        drv_so=""
-        for cand in "$O/panvk-extract"/*vulkan*.so "$O/panvk-extract"/*.so; do
+      unzip -o -j "$drv_zip" -d "$O/panvk-extract" >/dev/null 2>&1 || true
+      drv_so=""
+      if [ -f "$O/panvk-extract/meta.json" ]; then
+        meta_lib="$(sed -n 's/.*"libraryName"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' "$O/panvk-extract/meta.json" | head -1)"
+        if [ -n "$meta_lib" ] && [ -f "$O/panvk-extract/$meta_lib" ]; then
+          drv_so="$O/panvk-extract/$meta_lib"
+        fi
+      fi
+      if [ -z "$drv_so" ]; then
+        for cand in "$O/panvk-extract"/*vulkan*.so "$O/panvk-extract"/*.so "$O/panvk-extract"/*.so.*; do
           if [ -f "$cand" ]; then drv_so="$cand"; break; fi
         done
-        if [ -n "$drv_so" ]; then
-          cp "$drv_so" gpu/drivers/libvulkan_g77_p5r.so
-          echo "build-apk.sh: extracted $(basename "$drv_so") from $drv_zip -> gpu/drivers/libvulkan_g77_p5r.so"
-          break
-        fi
+      fi
+      if [ -z "$drv_so" ]; then
+        echo "build-apk.sh: failed to extract .so from $drv_zip" >&2
+        exit 1
+      fi
+      cp "$drv_so" gpu/drivers/libvulkan_g77_p5r.so
+      echo "build-apk.sh: extracted $(basename "$drv_so") from $drv_zip -> gpu/drivers/libvulkan_g77_p5r.so"
+      break
+    done
+  fi
+  if [ ! -f gpu/drivers/libvulkan_g77_p5r.so ]; then
+    for cand in gpu/drivers/*vulkan*.so gpu/drivers/*.so; do
+      if [ -f "$cand" ]; then
+        cp "$cand" gpu/drivers/libvulkan_g77_p5r.so
+        echo "build-apk.sh: using $cand -> gpu/drivers/libvulkan_g77_p5r.so"
+        break
       fi
     done
   fi
   if [ -f gpu/drivers/libvulkan_g77_p5r.so ]; then
     cp gpu/drivers/libvulkan_g77_p5r.so "$O/lib/arm64-v8a/libvulkan_g77_p5r.so"
     (cd "$O" && zip -q base.apk lib/arm64-v8a/libvulkan_g77_p5r.so)
+    echo "build-apk.sh: packed libvulkan_g77_p5r.so ($(wc -c < "$O/lib/arm64-v8a/libvulkan_g77_p5r.so" | tr -d ' ') bytes)"
+  else
+    echo "build-apk.sh: skipped libvulkan_g77_p5r.so (put panvk_g77_p5r_opt_v1.1.8_r2.adpkg.zip in gpu/drivers/)"
   fi
   if [ -f tools/vkshim.c ]; then
     "$CC" -O2 -Wall -Wextra -shared -fPIC -o "$O/lib/arm64-v8a/libvkshim.so" tools/vkshim.c -ldl
     (cd "$O" && zip -q base.apk lib/arm64-v8a/libvkshim.so)
+    echo "build-apk.sh: packed libvkshim.so"
   fi
 else
   echo "build-apk.sh: no build/gpu: the app will draw on the CPU"

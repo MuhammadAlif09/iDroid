@@ -253,6 +253,21 @@ final class Gpu {
         new File(dir, "tmp").mkdirs();
         log.delete();
         try {
+            List<Driver> selected = drivers(c, home);
+            StringBuilder info = new StringBuilder("gpu-host: probe g77=");
+            info.append(new File(libs, PANVK_G77).exists())
+                    .append(" vkshim=").append(new File(libs, VKSHIM).exists())
+                    .append(" shim=").append(new File(libs, SHIM).exists())
+                    .append(" no-panvk=").append(panvkG77Disabled(home))
+                    .append(" drivers=");
+            for (int i = 0; i < selected.size(); i++) {
+                if (i > 0) info.append(',');
+                info.append(selected.get(i).id);
+            }
+            info.append('\n');
+            try (OutputStream out = new FileOutputStream(log, true)) {
+                out.write(info.toString().getBytes(java.nio.charset.StandardCharsets.UTF_8));
+            }
             for (Attempt a : attempts(c, home, Device.current(c))) {
                 List<String> cmd = a.command(c, host);
                 Collections.addAll(cmd, "-v", SOCKET + "-probe");

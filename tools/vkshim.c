@@ -85,6 +85,9 @@ static void init_driver_once(void) {
 
             if (ok) {
                 vk_gipa_fn_t gipa = (vk_gipa_fn_t)dlsym(drv, "vk_icdGetInstanceProcAddr");
+                if (!gipa) {
+                    gipa = (vk_gipa_fn_t)dlsym(drv, "vkGetInstanceProcAddr");
+                }
                 if (gipa) {
                     g_icd_handle = drv;
                     g_icd_gipa = gipa;
