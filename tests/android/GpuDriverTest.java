@@ -45,6 +45,16 @@ public class GpuDriverTest {
         checkAttempt(adapted.get(2), Gpu.Driver.SYSTEM, true, false, Gpu.Probe.SERVICES);
         checkAttempt(Gpu.attempts(Device.MAC, system, true, false).get(1),
                 Gpu.Driver.SYSTEM, true, true, Gpu.Probe.YES);
+        // Custom PanVK Mali-G77 (libidroid_vulkan.so, then libvkshim.so fallback) runs before system and Turnip.
+        List<Gpu.Driver> withG77 = Arrays.asList(
+                Gpu.Driver.PANVK_G77, Gpu.Driver.PANVK_G77_SHIM, Gpu.Driver.SYSTEM, Gpu.Driver.TURNIP);
+        List<Gpu.Attempt> phoneG77 = Gpu.attempts(Device.PHONE, withG77, true, false);
+        checkAttempt(phoneG77.get(0), Gpu.Driver.PANVK_G77, false, false, Gpu.Probe.EXPERIMENTAL);
+        checkAttempt(phoneG77.get(1), Gpu.Driver.PANVK_G77_SHIM, false, false, Gpu.Probe.EXPERIMENTAL);
+        checkAttempt(phoneG77.get(2), Gpu.Driver.PANVK_G77, true, false, Gpu.Probe.EXPERIMENTAL);
+        checkAttempt(phoneG77.get(3), Gpu.Driver.PANVK_G77_SHIM, true, false, Gpu.Probe.EXPERIMENTAL);
+        checkAttempt(phoneG77.get(4), Gpu.Driver.SYSTEM, false, false, Gpu.Probe.YES);
+        checkAttempt(phoneG77.get(5), Gpu.Driver.TURNIP, false, false, Gpu.Probe.YES);
     }
 
     public static void main(String[] args) throws Exception {
@@ -88,6 +98,14 @@ public class GpuDriverTest {
             if (!Gpu.preferTurnip(home, "current", Device.PHONE)) throw new AssertionError("remembered");
             Files.write(driver.toPath(), Arrays.asList("panvk", "current"));
             if (Gpu.preferTurnip(home, "current", Device.PHONE)) throw new AssertionError("panvk");
+            if (Gpu.panvkG77Disabled(home)) throw new AssertionError("no-panvk absent");
+            File noPanvk = new File(home, "no-panvk");
+            Files.createFile(noPanvk.toPath());
+            try {
+                if (!Gpu.panvkG77Disabled(home)) throw new AssertionError("no-panvk present");
+            } finally {
+                Files.deleteIfExists(noPanvk.toPath());
+            }
         } finally {
             for (File f = isp; !f.equals(home); f = f.getParentFile()) Files.deleteIfExists(f.toPath());
             Files.deleteIfExists(log.toPath());

@@ -52,14 +52,18 @@ final class Gpu {
      */
     static final String TURNIP = "libvulkan_freedreno.so";
     static final String PANVK = "libvulkan_panfrost.so";
+    static final String PANVK_G77 = "libvulkan_g77_p5r.so";
+    static final String VKSHIM = "libvkshim.so";
     private static final String SHIM = "libidroid_vulkan.so";
-    /** Beside the root: the driver the last host that took a device had ("system", "turnip", "panvk"). */
+    /** Beside the root: the driver the last host that took a device had ("system", "turnip", "panvk", ...). */
     private static final String DRIVER = "gpu-driver";
 
     enum Driver {
         SYSTEM("system", "the device's driver"),
         TURNIP("turnip", "Turnip"),
-        PANVK("panvk", "PanVK");
+        PANVK("panvk", "PanVK"),
+        PANVK_G77("panvk-g77", "PanVK Mali-G77"),
+        PANVK_G77_SHIM("panvk-g77-shim", "PanVK Mali-G77 (vkshim)");
         final String id, label;
         Driver(String id, String label) { this.id = id; this.label = label; }
     }
@@ -167,7 +171,7 @@ final class Gpu {
                 if (a.probe != Probe.SERVICES) Collections.addAll(cmd, "--display", libs + "/libidroidrelay.so");
                 cmd.add(SOCKET);
                 long from = log.length();
-                Process p = launch(cmd, dir, log, a.small);
+                Process p = launch(cmd, dir, log, a.small, a.driver, libs);
                 // It listens once it has its device: a moment where there is one.
                 if (listens(p, log, from, SOCKET)) {
                     Log.i(TAG, "the GPU's host is up (" + a.name() + ", " + a.probe + ")");
@@ -241,7 +245,8 @@ final class Gpu {
      */
     static Probe probe(Context c) {
         if (!supportsHost()) return Probe.NO_HOST;
-        File host = new File(c.getApplicationInfo().nativeLibraryDir, HOST);
+        String libs = c.getApplicationInfo().nativeLibraryDir;
+        File host = new File(libs, HOST);
         if (!host.exists()) return Probe.NO_HOST;
         File home = Kernel.home(c);
         File dir = new File(home, "gpu"), log = new File(home, "gpu-probe.log");
@@ -252,7 +257,7 @@ final class Gpu {
                 List<String> cmd = a.command(c, host);
                 Collections.addAll(cmd, "-v", SOCKET + "-probe");
                 long from = log.length();
-                Process p = launch(cmd, dir, log, a.small);
+                Process p = launch(cmd, dir, log, a.small, a.driver, libs);
                 boolean up = listens(p, log, from, SOCKET + "-probe");
                 boolean ended = end(p);
                 if (up) {
@@ -302,7 +307,22 @@ final class Gpu {
 
     static List<Attempt> attempts(Device device, List<Driver> drivers, boolean shim, boolean appsOnly) {
         List<Attempt> order = new ArrayList<>();
+        List<Driver> customPanvk = new ArrayList<>();
+        List<Driver> standard = new ArrayList<>();
         for (Driver driver : drivers) {
+            if (driver == Driver.PANVK_G77 || driver == Driver.PANVK_G77_SHIM)
+                customPanvk.add(driver);
+            else
+                standard.add(driver);
+        }
+        for (Driver driver : customPanvk) {
+            order.add(new Attempt(driver, false, false, appsOnly ? Probe.APPS : Probe.EXPERIMENTAL));
+        }
+        for (Driver driver : customPanvk) {
+            Probe smallMode = device == Device.WATCH || appsOnly ? Probe.APPS : Probe.EXPERIMENTAL;
+            order.add(new Attempt(driver, true, false, smallMode));
+        }
+        for (Driver driver : standard) {
             Probe mode = driver == Driver.PANVK ? Probe.EXPERIMENTAL : Probe.YES;
             order.add(new Attempt(driver, false, false, appsOnly ? Probe.APPS : mode));
         }
@@ -310,7 +330,7 @@ final class Gpu {
         // phone boot. The small floor cannot promise the iOS compositor's blends.
         if (shim && device == Device.PHONE)
             order.add(new Attempt(Driver.SYSTEM, true, true, Probe.APPS));
-        for (Driver driver : drivers) {
+        for (Driver driver : standard) {
             if (device == Device.WATCH)
                 order.add(new Attempt(driver, true, false, Probe.APPS));
             else if (driver == Driver.PANVK)
@@ -327,18 +347,26 @@ final class Gpu {
         return order;
     }
 
+    static boolean panvkG77Disabled(File home) {
+        return home != null && new File(home, "no-panvk").exists();
+    }
+
     private static boolean hasDriver(Context c, Driver drv) {
         if (drv == Driver.SYSTEM) return true;
         File libs = new File(c.getApplicationInfo().nativeLibraryDir);
+        if (drv == Driver.PANVK_G77)
+            return new File(libs, SHIM).exists() && new File(libs, PANVK_G77).exists();
+        if (drv == Driver.PANVK_G77_SHIM)
+            return new File(libs, VKSHIM).exists() && new File(libs, PANVK_G77).exists();
         if (!new File(libs, SHIM).exists()) return false;
         String lib = drv == Driver.PANVK ? PANVK : TURNIP;
         return new File(libs, lib).exists();
     }
 
     /**
-     * The drivers to try, in order: the device's own first, then bundled Mesa drivers
-     * (Turnip, PanVK); whichever last succeeded with this package and system (or Turnip
-     * when macOS lost the system GPU early) goes first.
+     * The drivers to try, in order: custom PanVK Mali-G77 (via libidroid_vulkan.so, then
+     * libvkshim.so fallback) when bundled and not disabled by home/no-panvk, followed by
+     * the device's own driver and bundled Mesa drivers (Turnip, PanVK).
      */
     private static List<Driver> drivers(Context c, File home) {
         List<Driver> available = new ArrayList<>();
@@ -349,26 +377,30 @@ final class Gpu {
         if (pref == DriverMode.TURNIP && available.contains(Driver.TURNIP)) {
             available.remove(Driver.TURNIP);
             available.add(0, Driver.TURNIP);
-            return available;
-        }
-        if (pref == DriverMode.SYSTEM) {
-            return available;
-        }
-        String currentStamp = stamp(c);
-        if (available.contains(Driver.TURNIP) && preferTurnip(home, currentStamp, Device.current(c))) {
-            available.remove(Driver.TURNIP);
-            available.add(0, Driver.TURNIP);
-        } else if (home != null) {
-            List<String> saved = Kernel.lines(new File(home, DRIVER));
-            if (saved.size() == 2 && currentStamp.equals(saved.get(1))) {
-                for (Driver d : available) {
-                    if (d.id.equals(saved.get(0))) {
-                        available.remove(d);
-                        available.add(0, d);
-                        break;
+        } else if (pref != DriverMode.SYSTEM) {
+            String currentStamp = stamp(c);
+            if (available.contains(Driver.TURNIP) && preferTurnip(home, currentStamp, Device.current(c))) {
+                available.remove(Driver.TURNIP);
+                available.add(0, Driver.TURNIP);
+            } else if (home != null) {
+                List<String> saved = Kernel.lines(new File(home, DRIVER));
+                if (saved.size() == 2 && currentStamp.equals(saved.get(1))) {
+                    for (Driver d : available) {
+                        if (d.id.equals(saved.get(0))) {
+                            available.remove(d);
+                            available.add(0, d);
+                            break;
+                        }
                     }
                 }
             }
+        }
+        if (!panvkG77Disabled(home)) {
+            List<Driver> ordered = new ArrayList<>();
+            if (hasDriver(c, Driver.PANVK_G77)) ordered.add(Driver.PANVK_G77);
+            if (hasDriver(c, Driver.PANVK_G77_SHIM)) ordered.add(Driver.PANVK_G77_SHIM);
+            ordered.addAll(available);
+            return ordered;
         }
         return available;
     }
@@ -395,9 +427,14 @@ final class Gpu {
 
     private static List<String> driver(Context c, Driver drv) {
         List<String> o = new ArrayList<>();
-        if (drv == Driver.SYSTEM) return o;
+        if (drv == Driver.SYSTEM || drv == Driver.PANVK_G77_SHIM) return o;
         String libs = c.getApplicationInfo().nativeLibraryDir;
-        if (drv == Driver.PANVK) {
+        if (drv == Driver.PANVK_G77) {
+            Collections.addAll(o,
+                    "--env", "IDROID_VULKAN_DRIVER_NAME=" + PANVK_G77,
+                    "--env", "PAN_I_WANT_A_BROKEN_VULKAN_DRIVER=1",
+                    "--driver", libs);
+        } else if (drv == Driver.PANVK) {
             Collections.addAll(o,
                     "--env", "IDROID_VULKAN_DRIVER_NAME=" + PANVK,
                     "--env", "PAN_I_WANT_A_BROKEN_VULKAN_DRIVER=1",
@@ -448,7 +485,8 @@ final class Gpu {
     }
 
     /** The host started in `dir`, its output added to `log`, its caches (compiled pipelines) under HOME. */
-    private static Process launch(List<String> cmd, File dir, File log, boolean small) throws IOException {
+    private static Process launch(List<String> cmd, File dir, File log, boolean small,
+                                  Driver drv, String libs) throws IOException {
         File mesaCache = new File(dir, ".cache/mesa");
         mesaCache.mkdirs();
         ProcessBuilder b = new ProcessBuilder(cmd)
@@ -460,6 +498,16 @@ final class Gpu {
         b.environment().put("MESA_SHADER_CACHE_DIR", mesaCache.getPath());
         b.environment().put("MESA_SHADER_CACHE_MAX_SIZE", "512M");
         if (small) b.environment().put("M2V_SMALL_FLOOR", "1");
+        if (drv == Driver.PANVK_G77_SHIM && libs != null) {
+            String shimPath = new File(libs, VKSHIM).getPath();
+            String driverPath = new File(libs, PANVK_G77).getPath();
+            String prevPreload = b.environment().get("LD_PRELOAD");
+            b.environment().put("LD_PRELOAD",
+                    prevPreload == null || prevPreload.isEmpty() ? shimPath : shimPath + ":" + prevPreload);
+            b.environment().put("IDROID_VK_SHIM", shimPath);
+            b.environment().put("IDROID_VK_DRIVER", driverPath);
+            b.environment().put("PAN_I_WANT_A_BROKEN_VULKAN_DRIVER", "1");
+        }
         b.environment().put("TMPDIR", new File(dir, "tmp").getPath());
         return b.start();
     }
@@ -515,7 +563,8 @@ final class Gpu {
                             && !line.contains("the device is below the runtime's floor: it lacks")
                             && !line.startsWith("gpu-host:")
                             && !line.startsWith("vulkan_adapt:")
-                            && !line.startsWith("libidroid_vulkan:")) continue;
+                            && !line.startsWith("libidroid_vulkan:")
+                            && !line.startsWith("vkshim:")) continue;
                     int limit = Math.min(1024, 4096 - detail.length() - (detail.length() > 0 ? 1 : 0));
                     if (limit < 2) break;
                     if (detail.length() > 0) detail.append('\n');

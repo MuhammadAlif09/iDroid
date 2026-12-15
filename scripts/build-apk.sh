@@ -19,11 +19,11 @@ O=build/apk
 # VERSION_CODE give them.
 if [ -z "$VERSION_NAME" ]; then
   VERSION_NAME="$(git describe --tags --match 'v[0-9]*' --dirty 2>/dev/null | sed 's/^v//')"
-  [ -n "$VERSION_NAME" ] || { VERSION_NAME=0.0-unknown; echo "build-apk.sh: no git tag: version $VERSION_NAME"; }
+  [ -n "$VERSION_NAME" ] || { VERSION_NAME=0.0-unknown; echo "build-apk.sh: missing git tag, using version $VERSION_NAME"; }
 fi
 if [ -z "$VERSION_CODE" ]; then
   VERSION_CODE="$(git rev-list --count HEAD 2>/dev/null)"
-  [ -n "$VERSION_CODE" ] || { VERSION_CODE=1; echo "build-apk.sh: no git history: version code 1"; }
+  [ -n "$VERSION_CODE" ] || { VERSION_CODE=1; echo "build-apk.sh: missing git history, using version code 1"; }
 fi
 # A tool's wrapper may be a batch file rather than a plain file: the Windows SDK ships
 # d8.bat and apksigner.bat, while aapt2 and zipalign ship as .exe, which the shell finds by
@@ -96,6 +96,33 @@ if [ -f build/gpu/host/bin/gpu-host ] && { [ -d build/gpu/bundle/reims-graphics.
     (cd "$O" && zip -q base.apk $DRIVER_LIBS)
   else
     echo "build-apk.sh: no build/gpu/driver: no Vulkan adapter or bundled Mesa driver"
+  fi
+  # Custom Mesa PanVK Mali-G77 driver (gpu/drivers/*.zip -> gpu/drivers/libvulkan_g77_p5r.so)
+  # and LD_PRELOAD fallback shim (tools/vkshim.c -> libvkshim.so).
+  if [ ! -f gpu/drivers/libvulkan_g77_p5r.so ]; then
+    for drv_zip in gpu/drivers/*.zip; do
+      [ -f "$drv_zip" ] || continue
+      rm -rf "$O/panvk-extract" && mkdir -p "$O/panvk-extract"
+      if unzip -q -o -j "$drv_zip" '*.so' -d "$O/panvk-extract"; then
+        drv_so=""
+        for cand in "$O/panvk-extract"/*vulkan*.so "$O/panvk-extract"/*.so; do
+          if [ -f "$cand" ]; then drv_so="$cand"; break; fi
+        done
+        if [ -n "$drv_so" ]; then
+          cp "$drv_so" gpu/drivers/libvulkan_g77_p5r.so
+          echo "build-apk.sh: extracted $(basename "$drv_so") from $drv_zip -> gpu/drivers/libvulkan_g77_p5r.so"
+          break
+        fi
+      fi
+    done
+  fi
+  if [ -f gpu/drivers/libvulkan_g77_p5r.so ]; then
+    cp gpu/drivers/libvulkan_g77_p5r.so "$O/lib/arm64-v8a/libvulkan_g77_p5r.so"
+    (cd "$O" && zip -q base.apk lib/arm64-v8a/libvulkan_g77_p5r.so)
+  fi
+  if [ -f tools/vkshim.c ]; then
+    "$CC" -O2 -Wall -Wextra -shared -fPIC -o "$O/lib/arm64-v8a/libvkshim.so" tools/vkshim.c -ldl
+    (cd "$O" && zip -q base.apk lib/arm64-v8a/libvkshim.so)
   fi
 else
   echo "build-apk.sh: no build/gpu: the app will draw on the CPU"
