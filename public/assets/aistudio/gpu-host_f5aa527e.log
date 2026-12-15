@@ -1,0 +1,619 @@
+gpu-host: start g77=true vkshim=true shim=true no-panvk=false drivers=panvk-g77,panvk-g77-shim,system,turnip
+gpu-host: Vulkan through the driver in /data/app/~~01CRboD5UeoVyO8_yBGa1w==/dev.idroid.panel-JqrWZ5linNCdc8X2Np4nyg==/lib/arm64/
+libidroid_vulkan: the driver /data/app/~~01CRboD5UeoVyO8_yBGa1w==/dev.idroid.panel-JqrWZ5linNCdc8X2Np4nyg==/lib/arm64/libvulkan_g77_p5r.so
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+libidroid_vulkan: PanVK ordered-subpass mode (filtered 2 feedback-loop ext(s))
+reims-vgpu: Mali-G77 MC9: the device is below the runtime's floor: it lacks VkPhysicalDeviceVulkan12Features.shaderOutputLayer; maxComputeWorkGroupInvocations 512, below 1024; maxComputeWorkGroupSize[0] 512, below 1024; maxComputeWorkGroupSize[1] 512, below 1024
+reims-vgpu: MTLCreateSystemDefaultDevice: metal2vulkan-runtime refused it (Mali-G77 MC9: the device is below the runtime's floor: it lacks VkPhysicalDeviceVulkan12Features.shaderOutputLayer; maxComputeWorkGroupInvocations 512, below 1024; maxComputeWorkGroupSize[0] 512, below 1024; maxComputeWorkGroupSize[1] 512, below 1024); refused (rt-refused-no-device), the first of its kind
+gpu-host: no graphics device (status 5)
+gpu-host: Vulkan through the driver in /data/app/~~01CRboD5UeoVyO8_yBGa1w==/dev.idroid.panel-JqrWZ5linNCdc8X2Np4nyg==/lib/arm64/
+libidroid_vulkan: the driver /data/app/~~01CRboD5UeoVyO8_yBGa1w==/dev.idroid.panel-JqrWZ5linNCdc8X2Np4nyg==/lib/arm64/libvulkan_g77_p5r.so
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+libidroid_vulkan: PanVK ordered-subpass mode (filtered 2 feedback-loop ext(s))
+reims-vgpu: rt-diag allocation sites, longest call first: texture 0 calls 0 bytes longest 0.000 ms of 0 bytes, takes ahead 0 of 0 bytes, texture-block 0 calls 0 bytes longest 0.000 ms of 0 bytes, takes ahead 0 of 0 bytes, ring-block 0 calls 0 bytes longest 0.000 ms of 0 bytes, takes ahead 0 of 0 bytes, staging-region 0 calls 0 bytes longest 0.000 ms of 0 bytes, takes ahead 0 of 0 bytes, zero-source 0 calls 0 bytes longest 0.000 ms of 0 bytes, takes ahead 0 of 0 bytes, shared-take 0 calls 0 bytes longest 0.000 ms of 0 bytes, takes ahead 0 of 0 bytes, private-take 0 calls 0 bytes longest 0.000 ms of 0 bytes, takes ahead 0 of 0 bytes
+reims-vgpu: rt-diag consumer allocations: 0 calls, 0.000 ms in all, longest 0.000 ms; block-maker waits 0, longest 0.000 ms
+reims-vgpu: rt-diag timed take parts: takes 1 calls 0 over 5 ms longest 0.029 ms of 16777216 bytes total 0.029 ms 0 over 1 ms 0 over 20 ms, take-lock-waits 1 calls 0 over 5 ms longest 0.001 ms of 0 bytes total 0.001 ms 0 over 1 ms 0 over 20 ms, take-makes 0 calls 0 over 5 ms longest 0.000 ms of 0 bytes total 0.000 ms 0 over 1 ms 0 over 20 ms, take-maps 0 calls 0 over 5 ms longest 0.000 ms of 0 bytes total 0.000 ms 0 over 1 ms 0 over 20 ms, maker-makes 2 calls 2 over 5 ms longest 17.740 ms of 16777216 bytes made total 33.202 ms 2 over 1 ms 0 over 20 ms, zero-writes 0 calls 0 over 5 ms longest 0.000 ms of 0 bytes total 0.000 ms 0 over 1 ms 0 over 20 ms, long-take-zero-writes 0 calls 0 over 5 ms longest 0.000 ms of 0 bytes total 0.000 ms 0 over 1 ms 0 over 20 ms
+reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)
+reims-vgpu: rt-diag memory: 0 textures cleared (0 MiB); Private 16 MiB allocated, 0 MiB idle; 5 blocks
+reims-vgpu: rt-diag own-index-reuse: textures 0, samplers 0 taken again after they were given back, once the command buffers committed before were complete; given back: textures 16, samplers 0
+reims-vgpu: rt-diag exported-block makes: 0 calls, 0 over 5 ms, longest 0.000 ms of 0 bytes (an allocation of its own)
+reims-vgpu: rt-diag completed handlers on rt's completion thread: 0 run, p50 0.000 ms, p99 0.000 ms, max 0.000 ms, over 1 ms 0, over 16 ms 0; the longest's releases: none
+reims-vgpu: rt-diag plane-passes: 0 in all; one plane alone 0; both planes of one picture 0; with a depth or stencil attachment 0; with a colour attachment not a plane 0; a plane as a resolve target 0; planes of more than one picture 0
+reims-vgpu: degradation counts: rt-pipeline-cache-bytes-most 36, rt-shared-flushed-bytes 67584, rt-shared-flushes 1, rt-texture-block-held-bytes-most 16777216
+gpu-host: the CPU placement: the P set is 4 of the 8 CPUs that may run (2000 to 3000 MHz); the frame threads get nice -8 on cpu 4-7
+gpu-host: wire 3, region 1024 MiB, features 0x35a8b7bb9fffba87 ext 0x2d, taken 0x4040800, device info version 3
+gpu-host: surfaces: in place, cached (surface RAM 1024 MiB, linear textures' rows aligned to 64 bytes)
+gpu-host: listening on @dev.idroid.panel.gpu
+gpu-host: the display: the app shows it
+gpu-host: client 1 opened (23697 backboardd)
+gpu-host: client 1: context 1 at unit 0 (1 units)
+gpu-host: calls: 23697 backboardd: 72 in 1.84 s, 349.6 ms here; 4/0:1x0.1ms 4/0x3:1x0.0ms 4/0x5:14x0.9ms 4/0x100:1x0.0ms 4/0x101:9x0.8ms 4/0x102:4x10.4ms 4/0x103:3x14.5ms 4/0x104:1x0.1ms 4/0x105:36x322.4ms 4/0x106:1x0.1ms 4/0x10b:1x0.2ms; submits by type 515:1 523:1 528:1 529:24 530:2 531:7; asleep for completions: 4/0x107:2x759.4ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 3 completions over a 1.1 s window, the GPU ran 0.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 255 ms, p99 255 ms, max 1076 ms, mean 358 ms
+gpu-host: the GPU: 23697 backboardd: 3 command buffers in 1.08 s, 0.2 ms of the GPU's time (longest 0.1); posted 0 (0 KiB): 0 render passes, 0 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: surface 1: block 0x8450000 in place, 5632 KiB at 0x4000
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-denormals): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-fast-math-rewrites): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-color-conversion): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-interpolation): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-half-output-fast-math-blend): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-native-half-conversion): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-native-nan-encoding): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: rt-diag imageblock first: formats [80, 115, 55, 0, 0, 0, 0, 0] samples 1: 16 bytes
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-pixel-sampler-scaling): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-nan-encoding): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-half-texel-conversion): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-srgb-texel-decode): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-sampling): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-native-division): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-native-min-max): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-native-dot): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-unordered-fetch-within-draw): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+gpu-host: context 1: event 0x10000000049 is port 1's (status 0)
+gpu-host: surface 2: block 0x84f0000 in place, 5632 KiB at 0x588000
+gpu-host: the display holds context 2
+gpu-host: the display: event 0x20000000002 of port 1, at 1
+gpu-host: the frame hint: the session of 32 threads was refused
+reims-vgpu: window shown: display 0
+gpu-host: context 1: event 0x10000000065 is port 2's (status 0)
+gpu-host: the display: event 0x20000000003 of port 2, at 0
+gpu-host: calls: 23697 backboardd: 39 in 2.65 s, 188.1 ms here; 4/0:2x0.3ms 4/0x5:7x0.8ms 4/0x9:2x0.0ms 4/0x101:3x0.1ms 4/0x103:1x23.1ms 4/0x105:18x93.2ms 4/0x109:2x17.0ms 4/0x10c:2x0.0ms 6/0:2x53.6ms; submits by type 515:1 521:2 522:1 525:3 528:1 529:8 540:2; asleep for completions: 4/0x107:9x1581.0ms
+gpu-host: calls: 23697 backboardd: 2 in 8.11 s, 0.7 ms here; 4/0:1x0.1ms 4/0x102:1x0.5ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 6 completions over a 10.8 s window, the GPU ran 7.5 ms of them, each seen this long after the GPU ended it: p50 10 ms, p95 130 ms, p99 130 ms, max 130 ms, mean 31 ms
+gpu-host: the GPU: 23697 backboardd: 6 command buffers in 10.49 s, 7.5 ms of the GPU's time (longest 2.4); posted 5 (2 KiB): 2 render passes, 6 draws, 3 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 3 frames to the app in 10.37 s (3 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: client 2 opened (23686 SpringBoard)
+gpu-host: client 2: context 3 at unit 1 (1 units)
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-transcendentals): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-arithmetic): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-native-transcendentals): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-native-mix): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: rt-diag imageblock first: formats [80, 0, 0, 0, 0, 0, 0, 0] samples 4: 4 bytes
+reims-vgpu: rt-diag imageblock first: formats [10, 0, 0, 0, 0, 0, 0, 0] samples 1: 1 bytes
+gpu-host: calls: 23686 SpringBoard: 51 in 1.44 s, 141.3 ms here; 4/0x3:1x0.0ms 4/0x5:7x0.4ms 4/0x100:1x0.1ms 4/0x101:8x0.4ms 4/0x102:1x0.6ms 4/0x103:2x5.3ms 4/0x105:29x134.2ms 4/0x106:1x0.0ms 4/0x10b:1x0.2ms; submits by type 514:1 515:2 525:6 529:16 530:2 531:3; asleep for completions: 4/0x107:3x361.6ms
+reims-vgpu: newComputePipelineStateWithDescriptor:options:reflection:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-texel-conversion): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: newComputePipelineStateWithDescriptor:options:reflection:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-pack-conversion): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: renderCommandEncoderWithDescriptor:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-device-rounded-resolve): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23686 SpringBoard: 3 completions over a 1.8 s window, the GPU ran 0.7 ms of them, each seen this long after the GPU ended it: p50 4 ms, p95 238 ms, p99 238 ms, max 238 ms, mean 81 ms
+gpu-host: the GPU: 23686 SpringBoard: 3 command buffers in 1.85 s, 0.7 ms of the GPU's time (longest 0.4); posted 0 (0 KiB): 0 render passes, 0 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 3 in 24.25 s, 0.1 ms here; 4/0:1x0.1ms 4/0x9:1x0.0ms 4/0x10c:1x0.0ms; asleep for completions: 4/0x107:3x10157.3ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 1 completions over a 24.2 s window, the GPU ran 2.2 ms of them, each seen this long after the GPU ended it: p50 14 ms, p95 14 ms, p99 14 ms, max 14 ms, mean 14 ms
+gpu-host: the display: 1 frames to the app in 24.24 s (1 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23686 SpringBoard: 11 in 48.86 s, 1413.0 ms here; 4/0:1x0.6ms 4/0x5:2x0.2ms 4/0x102:1x12.2ms 4/0x105:7x1399.9ms; submits by type 526:6; asleep for completions: 4/0x107:2x1844.6ms
+gpu-host: calls: 23686 SpringBoard: 2 in 1.99 s, 0.2 ms here; 4/0x5:2x0.2ms
+gpu-host: calls: 23686 SpringBoard: 2 in 9.58 s, 2.4 ms here; 4/0x5:1x0.1ms 4/0x102:1x2.3ms
+gpu-host: calls: 23686 SpringBoard: 5 in 2.00 s, 22.0 ms here; 4/0x5:2x0.2ms 4/0x102:2x21.8ms 4/0x104:1x0.0ms
+gpu-host: client 3 opened (26639 MercuryPosterEx)
+gpu-host: client 3: context 4 at unit 2 (1 units)
+reims-vgpu: newDepthStencilStateWithDescriptor:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-depth-denormals): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+reims-vgpu: rt-diag imageblock first: formats [81, 0, 0, 0, 0, 0, 0, 0] samples 4: 4 bytes
+gpu-host: calls: 26639 MercuryPosterEx: 79 in 2.44 s, 120.9 ms here; 4/0:6x0.7ms 4/0x3:1x0.0ms 4/0x5:24x1.8ms 4/0x100:1x0.1ms 4/0x101:8x1.5ms 4/0x102:3x2.1ms 4/0x103:3x10.2ms 4/0x104:1x0.1ms 4/0x105:30x104.2ms 4/0x106:1x0.1ms 4/0x10b:1x0.3ms; submits by type 515:1 523:1 525:1 529:24 530:1 531:2; asleep for completions: 4/0x107:25x723.5ms
+gpu-host: calls: 23697 backboardd: 3 in 68.90 s, 18.6 ms here; 4/0x9:1x0.0ms 4/0x105:1x18.6ms 4/0x10c:1x0.0ms; submits by type 525:1; asleep for completions: 4/0x107:3x24231.7ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 1 completions over a 69.0 s window, the GPU ran 3.8 ms of them, each seen this long after the GPU ended it: p50 18 ms, p95 18 ms, p99 18 ms, max 18 ms, mean 18 ms
+gpu-host: the GPU: 23697 backboardd: 2 command buffers in 69.03 s, 5.9 ms of the GPU's time (longest 3.8); posted 4 (5 KiB): 4 render passes, 21 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 1 frames to the app in 69.03 s (1 presents asked, 1 released, 0 dropped, 0 waits for release, 2 held)
+reims-vgpu: rt-diag imageblock first: formats [80, 115, 0, 0, 0, 0, 0, 0] samples 1: 12 bytes
+reims-vgpu: newRenderPipelineStateWithDescriptor:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-native-fma): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+gpu-host: surface 43: block 0x8448000 in place, 5632 KiB at 0xb40000
+gpu-host: calls: 26639 MercuryPosterEx: 4 in 2.09 s, 31.4 ms here; 4/0x5:3x0.2ms 4/0x109:1x31.2ms
+reims-vgpu: rt-diag imageblock first: formats [115, 115, 0, 0, 0, 0, 0, 0] samples 1: 16 bytes
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26639 MercuryPosterEx: 15 completions over a 4.2 s window, the GPU ran 38.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 19 ms, p99 19 ms, max 19 ms, mean 2 ms
+gpu-host: the GPU: 26639 MercuryPosterEx: 15 command buffers in 4.19 s, 38.2 ms of the GPU's time (longest 18.5); posted 12 (9 KiB): 0 render passes, 0 draws, 12 blit and 0 compute encoders, 0 dispatches
+reims-vgpu: newComputePipelineStateWithDescriptor:options:reflection:error:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-simdgroup-access-order): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+gpu-host: calls: 23697 backboardd: 103 in 1.01 s, 279.9 ms here; 4/0:13x7.1ms 4/0x5:23x1.4ms 4/0x9:13x0.0ms 4/0x101:2x0.1ms 4/0x105:39x271.2ms 4/0x10c:13x0.0ms; submits by type 514:2 515:2 522:1 525:18 526:2 536:6 539:8; asleep for completions: 4/0x107:43x69776.8ms
+gpu-host: surface 44: block 0x8508000 in place, 5632 KiB at 0x10c4000
+gpu-host: surface 45: block 0x8510000 in place, 5632 KiB at 0x1648000
+gpu-host: calls: 23697 backboardd: 25 in 1.00 s, 841.3 ms here; 4/0x5:11x0.5ms 4/0x105:14x840.8ms; submits by type 525:8 536:1 539:5; asleep for completions: 4/0x107:2x148.2ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 23 completions over a 1.9 s window, the GPU ran 52.3 ms of them, each seen this long after the GPU ended it: p50 3 ms, p95 88 ms, p99 89 ms, max 89 ms, mean 15 ms
+gpu-host: the GPU: 23697 backboardd: 23 command buffers in 1.91 s, 52.3 ms of the GPU's time (longest 7.1); posted 22 (16 KiB): 10 render passes, 52 draws, 12 blit and 0 compute encoders, 0 dispatches
+gpu-host: surface 46: block 0x8518000 in place, 5632 KiB at 0x1bcc000
+gpu-host: calls: 26639 MercuryPosterEx: 19 in 1.56 s, 40.3 ms here; 4/0:3x14.2ms 4/0x5:1x0.1ms 4/0x9:3x0.0ms 4/0x105:6x0.3ms 4/0x109:3x25.7ms 4/0x10c:3x0.0ms; submits by type 521:3 540:3; asleep for completions: 4/0x107:6x4683.6ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26639 MercuryPosterEx: 3 completions over a 1.5 s window, the GPU ran 56.1 ms of them, each seen this long after the GPU ended it: p50 3 ms, p95 6 ms, p99 6 ms, max 6 ms, mean 3 ms
+gpu-host: the GPU: 26639 MercuryPosterEx: 3 command buffers in 1.05 s, 56.1 ms of the GPU's time (longest 19.2); posted 3 (6 KiB): 3 render passes, 18 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 11 frames to the app in 2.80 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23697 backboardd: 113 in 1.00 s, 381.8 ms here; 4/0:2x0.1ms 4/0x5:71x4.5ms 4/0x9:1x0.0ms 4/0x101:3x0.1ms 4/0x105:33x377.0ms 4/0x106:1x0.0ms 4/0x109:1x0.0ms 4/0x10c:1x0.0ms; submits by type 515:2 521:1 525:7 539:22 540:1; asleep for completions: 4/0x107:38x1838.8ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 24 completions over a 1.0 s window, the GPU ran 38.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 31 ms, p99 121 ms, max 121 ms, mean 9 ms
+gpu-host: the GPU: 23697 backboardd: 24 command buffers in 1.03 s, 38.5 ms of the GPU's time (longest 18.1); posted 23 (47 KiB): 20 render passes, 240 draws, 21 blit and 2 compute encoders, 2 dispatches
+gpu-host: calls: 26639 MercuryPosterEx: 6 in 1.15 s, 0.2 ms here; 4/0:1x0.1ms 4/0x9:1x0.0ms 4/0x105:3x0.1ms 4/0x10c:1x0.0ms; submits by type 513:1 521:1 540:1; asleep for completions: 4/0x107:2x683.4ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26639 MercuryPosterEx: 1 completions over a 1.2 s window, the GPU ran 19.9 ms of them, each seen this long after the GPU ended it: p50 7 ms, p95 7 ms, p99 7 ms, max 7 ms, mean 7 ms
+gpu-host: surface 47: block 0x8448000 in place, 5632 KiB at 0xb40000
+gpu-host: calls: 23697 backboardd: 52 in 1.19 s, 112.2 ms here; 4/0:4x19.2ms 4/0x5:25x1.3ms 4/0x8:1x26.0ms 4/0x9:5x0.0ms 4/0x105:11x60.8ms 4/0x109:2x4.9ms 4/0x10c:4x0.0ms; submits by type 513:1 521:2 525:4 536:2 540:2; asleep for completions: 4/0x107:13x727.6ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 5 completions over a 1.9 s window, the GPU ran 74.6 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 8 ms, p99 8 ms, max 8 ms, mean 3 ms
+gpu-host: the GPU: 23697 backboardd: 5 command buffers in 1.61 s, 74.6 ms of the GPU's time (longest 18.7); posted 6 (83 KiB): 42 render passes, 434 draws, 1 blit and 3 compute encoders, 3 dispatches
+gpu-host: the display: 5 frames to the app in 2.09 s (5 presents asked, 5 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23697 backboardd: 16 in 2.74 s, 1.3 ms here; 4/0:2x0.3ms 4/0x5:11x1.0ms 4/0x9:2x0.0ms 4/0x105:1x0.1ms; submits by type 539:1; asleep for completions: 4/0x107:6x1323.5ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 3 completions over a 2.6 s window, the GPU ran 13.5 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 22 ms, p99 22 ms, max 22 ms, mean 8 ms
+gpu-host: the GPU: 23697 backboardd: 3 command buffers in 2.64 s, 13.5 ms of the GPU's time (longest 10.8); posted 2 (14 KiB): 4 render passes, 88 draws, 0 blit and 1 compute encoders, 1 dispatches
+gpu-host: the display: 2 frames to the app in 2.62 s (2 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23697 backboardd: 97 in 1.00 s, 23.4 ms here; 4/0:13x9.8ms 4/0x5:56x3.9ms 4/0x9:13x0.1ms 4/0x101:1x0.0ms 4/0x105:2x9.6ms 4/0x10c:12x0.0ms; submits by type 536:2; asleep for completions: 4/0x107:40x3409.4ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 14 completions over a 1.0 s window, the GPU ran 159.8 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 6 ms, p99 6 ms, max 6 ms, mean 1 ms
+gpu-host: the display: 14 frames to the app in 1.02 s (14 presents asked, 14 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 16 command buffers in 1.12 s, 161.1 ms of the GPU's time (longest 16.1); posted 16 (207 KiB): 100 render passes, 1162 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 47 in 1.00 s, 13.3 ms here; 4/0:7x6.6ms 4/0x5:25x1.5ms 4/0x9:8x0.0ms 4/0x105:1x5.2ms 4/0x10c:6x0.0ms; submits by type 525:1; asleep for completions: 4/0x107:23x659.7ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 7 completions over a 1.0 s window, the GPU ran 62.3 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 11 ms, p99 11 ms, max 11 ms, mean 3 ms
+gpu-host: the display: 7 frames to the app in 1.02 s (7 presents asked, 7 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 6 command buffers in 1.20 s, 70.0 ms of the GPU's time (longest 12.4); posted 6 (96 KiB): 48 render passes, 532 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 30 in 1.05 s, 1.2 ms here; 4/0:8x0.7ms 4/0x5:8x0.5ms 4/0x9:8x0.0ms 4/0x10c:6x0.0ms; asleep for completions: 4/0x107:23x1241.4ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 8 completions over a 1.0 s window, the GPU ran 26.1 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 4 ms, p99 4 ms, max 4 ms, mean 1 ms
+gpu-host: the display: 8 frames to the app in 1.03 s (8 presents asked, 8 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 12 command buffers in 1.08 s, 82.8 ms of the GPU's time (longest 13.7); posted 12 (115 KiB): 54 render passes, 660 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 69 in 1.07 s, 11.2 ms here; 4/0:8x7.1ms 4/0x5:43x4.0ms 4/0x9:10x0.0ms 4/0x10c:8x0.0ms; asleep for completions: 4/0x107:30x995.6ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 10 completions over a 1.1 s window, the GPU ran 128.3 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 8 ms, p99 8 ms, max 8 ms, mean 3 ms
+gpu-host: the display: 10 frames to the app in 1.14 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 10 command buffers in 1.10 s, 114.9 ms of the GPU's time (longest 12.9); posted 10 (152 KiB): 73 render passes, 870 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 55 in 1.01 s, 2.9 ms here; 4/0:7x0.5ms 4/0x5:28x2.3ms 4/0x9:10x0.1ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:29x874.6ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 10 completions over a 1.0 s window, the GPU ran 103.7 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 19 ms, p99 19 ms, max 19 ms, mean 4 ms
+gpu-host: the display: 10 frames to the app in 1.01 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 14 command buffers in 1.03 s, 157.0 ms of the GPU's time (longest 14.4); posted 14 (205 KiB): 98 render passes, 1170 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 97 in 1.01 s, 5.2 ms here; 4/0:12x0.9ms 4/0x5:62x4.2ms 4/0x9:12x0.1ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:36x905.9ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 13 completions over a 1.1 s window, the GPU ran 156.1 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 3 ms, p99 3 ms, max 3 ms, mean 1 ms
+gpu-host: the display: 13 frames to the app in 1.07 s (13 presents asked, 13 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 12 command buffers in 1.09 s, 127.8 ms of the GPU's time (longest 12.9); posted 12 (172 KiB): 82 render passes, 982 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 65 in 1.01 s, 3.3 ms here; 4/0:10x0.7ms 4/0x5:35x2.5ms 4/0x9:10x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:32x1013.0ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.0 s window, the GPU ran 116.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 10 ms, p99 10 ms, max 10 ms, mean 1 ms
+gpu-host: the display: 11 frames to the app in 1.02 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 13 command buffers in 1.01 s, 164.3 ms of the GPU's time (longest 13.4); posted 13 (216 KiB): 104 render passes, 1227 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 84 in 1.01 s, 9.7 ms here; 4/0:11x0.7ms 4/0x5:49x9.0ms 4/0x9:12x0.1ms 4/0x10c:12x0.0ms; asleep for completions: 4/0x107:36x930.0ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.0 s window, the GPU ran 137.7 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 5 ms, p99 5 ms, max 5 ms, mean 2 ms
+gpu-host: the display: 11 frames to the app in 1.00 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23697 backboardd: 50 in 1.22 s, 553.0 ms here; 4/0:7x0.6ms 4/0x5:19x1.3ms 4/0x9:8x0.0ms 4/0x105:10x551.0ms 4/0x10c:6x0.0ms; submits by type 525:1 536:9; asleep for completions: 4/0x107:25x626.5ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 9 completions over a 1.1 s window, the GPU ran 10.8 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 19 ms, p99 19 ms, max 19 ms, mean 3 ms
+gpu-host: the GPU: 23697 backboardd: 10 command buffers in 1.14 s, 23.3 ms of the GPU's time (longest 12.6); posted 10 (38 KiB): 14 render passes, 231 draws, 3 blit and 0 compute encoders, 0 dispatches
+gpu-host: client 4 opened (26866 MercuryPosterEx)
+gpu-host: client 4: context 5 at unit 3 (1 units)
+gpu-host: calls: 23697 backboardd: 54 in 1.02 s, 751.2 ms here; 4/0:2x0.6ms 4/0x5:30x2.0ms 4/0x105:19x748.5ms 4/0x106:1x0.1ms 4/0x10c:2x0.0ms; submits by type 525:2 536:14 539:3; asleep for completions: 4/0x107:6x1532.1ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 2 completions over a 1.4 s window, the GPU ran 12.9 ms of them, each seen this long after the GPU ended it: p50 4 ms, p95 109 ms, p99 109 ms, max 109 ms, mean 56 ms
+gpu-host: the GPU: 23697 backboardd: 2 command buffers in 1.29 s, 12.9 ms of the GPU's time (longest 12.8); posted 7 (68 KiB): 49 render passes, 296 draws, 4 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 7 frames to the app in 2.60 s (7 presents asked, 7 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 26866 MercuryPosterEx: 74 in 1.00 s, 45.4 ms here; 4/0:8x0.8ms 4/0x3:1x0.0ms 4/0x5:22x5.8ms 4/0x100:1x0.0ms 4/0x101:7x0.6ms 4/0x102:2x1.6ms 4/0x103:3x34.7ms 4/0x104:1x0.1ms 4/0x105:27x1.8ms 4/0x106:1x0.1ms 4/0x10b:1x0.0ms; submits by type 515:1 523:1 529:24 531:1; asleep for completions: 4/0x107:24x868.9ms
+gpu-host: calls: 23697 backboardd: 56 in 1.02 s, 12.6 ms here; 4/0:5x0.3ms 4/0x5:37x3.2ms 4/0x9:6x0.0ms 4/0x101:1x0.1ms 4/0x105:5x9.0ms 4/0x10c:2x0.0ms; submits by type 525:1 539:4; asleep for completions: 4/0x107:23x995.8ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 15 completions over a 1.0 s window, the GPU ran 110.0 ms of them, each seen this long after the GPU ended it: p50 4 ms, p95 14 ms, p99 14 ms, max 14 ms, mean 3 ms
+gpu-host: the GPU: 23697 backboardd: 15 command buffers in 1.00 s, 110.0 ms of the GPU's time (longest 14.0); posted 10 (102 KiB): 49 render passes, 575 draws, 3 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 9 frames to the app in 1.00 s (9 presents asked, 9 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 26866 MercuryPosterEx: 6 in 1.05 s, 1.0 ms here; 4/0x5:5x0.3ms 4/0x105:1x0.7ms; submits by type 525:1
+gpu-host: calls: 23697 backboardd: 68 in 1.06 s, 3.0 ms here; 4/0:10x0.7ms 4/0x5:35x2.2ms 4/0x9:12x0.1ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:36x862.7ms
+gpu-host: surface 114: block 0x8448000 in place, 5312 KiB at 0xb40000
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26866 MercuryPosterEx: 15 completions over a 1.9 s window, the GPU ran 35.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 92 ms, p99 92 ms, max 92 ms, mean 7 ms
+gpu-host: the GPU: 26866 MercuryPosterEx: 15 command buffers in 1.86 s, 35.5 ms of the GPU's time (longest 18.4); posted 12 (9 KiB): 0 render passes, 0 draws, 12 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 12 completions over a 1.1 s window, the GPU ran 76.5 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 4 ms, p99 4 ms, max 4 ms, mean 1 ms
+gpu-host: the display: 12 frames to the app in 1.07 s (12 presents asked, 12 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 13 command buffers in 1.07 s, 77.3 ms of the GPU's time (longest 16.0); posted 13 (104 KiB): 48 render passes, 601 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 38 in 1.00 s, 1.6 ms here; 4/0:10x0.8ms 4/0x5:12x0.8ms 4/0x9:10x0.1ms 4/0x10c:6x0.0ms; asleep for completions: 4/0x107:30x1053.6ms
+gpu-host: client 5 opened (26880 MercuryPosterEx)
+gpu-host: client 5: context 6 at unit 4 (1 units)
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 13 completions over a 1.0 s window, the GPU ran 126.8 ms of them, each seen this long after the GPU ended it: p50 3 ms, p95 8 ms, p99 8 ms, max 8 ms, mean 3 ms
+gpu-host: the display: 14 frames to the app in 1.11 s (14 presents asked, 14 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 14 command buffers in 1.00 s, 152.9 ms of the GPU's time (longest 14.6); posted 14 (189 KiB): 91 render passes, 1074 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 85 in 1.01 s, 3.9 ms here; 4/0:10x0.7ms 4/0x5:53x3.1ms 4/0x9:13x0.1ms 4/0x10c:9x0.0ms; asleep for completions: 4/0x107:38x958.7ms
+gpu-host: calls: 26880 MercuryPosterEx: 68 in 1.05 s, 10.9 ms here; 4/0:7x0.7ms 4/0x3:1x0.0ms 4/0x5:21x1.9ms 4/0x100:1x0.1ms 4/0x101:7x0.5ms 4/0x103:3x6.0ms 4/0x105:26x1.5ms 4/0x106:1x0.1ms 4/0x10b:1x0.0ms; submits by type 515:1 529:24 531:1; asleep for completions: 4/0x107:19x816.8ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.0 s window, the GPU ran 122.7 ms of them, each seen this long after the GPU ended it: p50 3 ms, p95 16 ms, p99 16 ms, max 16 ms, mean 4 ms
+gpu-host: the display: 11 frames to the app in 1.02 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 12 command buffers in 1.04 s, 136.1 ms of the GPU's time (longest 13.8); posted 12 (170 KiB): 82 render passes, 964 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 75 in 1.01 s, 4.0 ms here; 4/0:9x0.6ms 4/0x5:47x3.3ms 4/0x9:10x0.1ms 4/0x10c:9x0.0ms; asleep for completions: 4/0x107:32x1001.8ms
+gpu-host: calls: 26880 MercuryPosterEx: 11 in 1.39 s, 2.9 ms here; 4/0:1x0.1ms 4/0x5:5x0.3ms 4/0x102:2x1.1ms 4/0x104:1x0.1ms 4/0x105:2x1.4ms; submits by type 523:1 525:1; asleep for completions: 4/0x107:4x145.6ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 10 completions over a 1.1 s window, the GPU ran 133.9 ms of them, each seen this long after the GPU ended it: p50 4 ms, p95 28 ms, p99 28 ms, max 28 ms, mean 6 ms
+gpu-host: calls: 26866 MercuryPosterEx: 8 in 3.73 s, 21.3 ms here; 4/0:1x0.1ms 4/0x5:2x0.2ms 4/0x9:1x0.0ms 4/0x105:2x0.1ms 4/0x109:1x20.9ms 4/0x10c:1x0.0ms; submits by type 521:1 540:1; asleep for completions: 4/0x107:2x1361.3ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26866 MercuryPosterEx: 1 completions over a 3.5 s window, the GPU ran 18.6 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 1 ms
+gpu-host: the display: 10 frames to the app in 1.05 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: surface 131: block 0x8520000 in place, 5312 KiB at 0x2150000
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26880 MercuryPosterEx: 15 completions over a 2.4 s window, the GPU ran 35.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 31 ms, p99 31 ms, max 31 ms, mean 2 ms
+gpu-host: the GPU: 26880 MercuryPosterEx: 15 command buffers in 2.43 s, 35.6 ms of the GPU's time (longest 19.3); posted 12 (9 KiB): 0 render passes, 0 draws, 12 blit and 0 compute encoders, 0 dispatches
+gpu-host: the GPU: 23697 backboardd: 13 command buffers in 1.11 s, 152.4 ms of the GPU's time (longest 13.8); posted 13 (186 KiB): 90 render passes, 1057 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 77 in 1.01 s, 4.8 ms here; 4/0:11x0.8ms 4/0x5:47x4.0ms 4/0x9:11x0.1ms 4/0x10c:8x0.0ms; asleep for completions: 4/0x107:31x831.6ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 13 completions over a 1.1 s window, the GPU ran 147.5 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 14 ms, p99 14 ms, max 14 ms, mean 3 ms
+gpu-host: the display: 13 frames to the app in 1.10 s (13 presents asked, 13 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: client 6 opened (26937 MercuryPosterEx)
+gpu-host: client 6: context 7 at unit 5 (1 units)
+gpu-host: surface 132: block 0x9300000 in place, 5632 KiB at 0x2684000
+gpu-host: calls: 26937 MercuryPosterEx: 65 in 1.00 s, 38.7 ms here; 4/0:7x0.9ms 4/0x3:1x0.0ms 4/0x5:18x1.4ms 4/0x100:1x0.1ms 4/0x101:7x1.9ms 4/0x103:3x32.8ms 4/0x105:26x1.5ms 4/0x106:1x0.1ms 4/0x10b:1x0.0ms; submits by type 515:1 529:24 531:1; asleep for completions: 4/0x107:21x918.5ms
+gpu-host: calls: 23697 backboardd: 98 in 1.95 s, 990.6 ms here; 4/0:10x0.8ms 4/0x5:58x4.0ms 4/0x9:12x0.1ms 4/0x105:6x984.6ms 4/0x109:2x1.2ms 4/0x10c:10x0.0ms; submits by type 521:2 525:1 539:1 540:2; asleep for completions: 4/0x107:36x919.1ms
+gpu-host: calls: 23697 backboardd: 13 in 1.11 s, 919.0 ms here; 4/0x5:5x0.5ms 4/0x101:1x0.0ms 4/0x105:7x918.4ms; submits by type 515:1 525:2 536:3 539:1
+gpu-host: calls: 26937 MercuryPosterEx: 14 in 1.97 s, 2.7 ms here; 4/0:1x0.1ms 4/0x5:8x0.6ms 4/0x102:2x1.1ms 4/0x104:1x0.1ms 4/0x105:2x0.8ms; submits by type 523:1 525:1; asleep for completions: 4/0x107:7x67.8ms
+gpu-host: surface 145: block 0x9308000 in place, 5312 KiB at 0x2c08000
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26937 MercuryPosterEx: 15 completions over a 2.9 s window, the GPU ran 40.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 5 ms, p99 5 ms, max 5 ms, mean 0 ms
+gpu-host: the GPU: 26937 MercuryPosterEx: 15 command buffers in 2.94 s, 40.4 ms of the GPU's time (longest 18.7); posted 12 (9 KiB): 0 render passes, 0 draws, 12 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 6 in 1.11 s, 1094.1 ms here; 4/0x5:1x0.1ms 4/0x105:5x1094.1ms; submits by type 525:3 536:1 539:1
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 6 completions over a 4.1 s window, the GPU ran 91.1 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 14 ms, p99 14 ms, max 14 ms, mean 4 ms
+gpu-host: the GPU: 23697 backboardd: 13 command buffers in 4.56 s, 179.8 ms of the GPU's time (longest 22.3); posted 15 (232 KiB): 113 render passes, 1267 draws, 0 blit and 1 compute encoders, 3 dispatches
+gpu-host: the display: 5 frames to the app in 4.02 s (5 presents asked, 5 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 26880 MercuryPosterEx: 8 in 5.14 s, 1.4 ms here; 4/0x5:3x0.3ms 4/0x9:1x0.0ms 4/0x105:2x0.1ms 4/0x109:1x1.0ms 4/0x10c:1x0.0ms; submits by type 521:1 540:1; asleep for completions: 4/0x107:3x6641.0ms
+gpu-host: client 5: op 4 selector 0x107 -> 0xe00002cd
+gpu-host: surface 131: the release of its block at 0x8520000 was answered 5; asked again at a context's close
+gpu-host: context 6: after its close 1 surface blocks released, 0 refused again
+gpu-host: context 6 closed (2 queues, 5 blocks)
+gpu-host: client 5 gone (26880 MercuryPosterEx)
+gpu-host: calls: 23697 backboardd: 67 in 1.07 s, 4.5 ms here; 4/0:11x0.9ms 4/0x5:29x1.9ms 4/0x8:1x1.1ms 4/0x9:10x0.1ms 4/0x101:2x0.1ms 4/0x105:4x0.3ms 4/0x10c:10x0.0ms; submits by type 513:1 515:2 539:1; asleep for completions: 4/0x107:28x4177.5ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 13 completions over a 1.0 s window, the GPU ran 62.1 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 4 ms, p99 4 ms, max 4 ms, mean 1 ms
+gpu-host: the GPU: 23697 backboardd: 14 command buffers in 1.11 s, 62.9 ms of the GPU's time (longest 13.9); posted 12 (58 KiB): 26 render passes, 336 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 13 frames to the app in 1.11 s (13 presents asked, 13 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23697 backboardd: 42 in 1.04 s, 1.9 ms here; 4/0:11x1.0ms 4/0x5:9x0.8ms 4/0x9:11x0.1ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:33x1050.3ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.1 s window, the GPU ran 60.3 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 9 ms, p99 9 ms, max 9 ms, mean 2 ms
+gpu-host: the GPU: 23697 backboardd: 11 command buffers in 1.05 s, 72.6 ms of the GPU's time (longest 14.6); posted 11 (82 KiB): 25 render passes, 543 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 11 frames to the app in 1.13 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23697 backboardd: 52 in 1.02 s, 4.0 ms here; 4/0:10x0.8ms 4/0x5:19x2.3ms 4/0x9:10x0.1ms 4/0x105:8x0.7ms 4/0x10c:5x0.0ms; submits by type 539:8; asleep for completions: 4/0x107:27x914.4ms
+gpu-host: calls: 26866 MercuryPosterEx: 6 in 7.95 s, 0.3 ms here; 4/0:2x0.2ms 4/0x9:2x0.0ms 4/0x10c:2x0.0ms; asleep for completions: 4/0x107:4x4231.6ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26866 MercuryPosterEx: 2 completions over a 7.9 s window, the GPU ran 39.1 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the GPU: 26866 MercuryPosterEx: 3 command buffers in 7.95 s, 57.7 ms of the GPU's time (longest 19.6); posted 3 (6 KiB): 3 render passes, 18 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.1 s window, the GPU ran 49.1 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 9 ms, p99 9 ms, max 9 ms, mean 2 ms
+gpu-host: the display: 12 frames to the app in 1.08 s (12 presents asked, 12 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 13 command buffers in 1.11 s, 51.2 ms of the GPU's time (longest 13.8); posted 13 (92 KiB): 32 render passes, 573 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 59 in 1.13 s, 2.6 ms here; 4/0:11x0.9ms 4/0x5:27x1.5ms 4/0x9:11x0.1ms 4/0x105:1x0.1ms 4/0x10c:9x0.0ms; submits by type 539:1; asleep for completions: 4/0x107:34x916.2ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 9 completions over a 1.1 s window, the GPU ran 34.4 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 42 ms, p99 42 ms, max 42 ms, mean 6 ms
+gpu-host: the display: 9 frames to the app in 1.06 s (9 presents asked, 9 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 26937 MercuryPosterEx: 10 in 5.43 s, 7.3 ms here; 4/0:1x0.1ms 4/0x5:4x0.3ms 4/0x9:1x0.0ms 4/0x105:2x0.1ms 4/0x109:1x6.8ms 4/0x10c:1x0.0ms; submits by type 521:1 540:1; asleep for completions: 4/0x107:2x2435.5ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26937 MercuryPosterEx: 1 completions over a 4.9 s window, the GPU ran 18.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the GPU: 23697 backboardd: 10 command buffers in 1.01 s, 22.3 ms of the GPU's time (longest 15.1); posted 10 (39 KiB): 17 render passes, 228 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 32 in 1.09 s, 6.9 ms here; 4/0:9x0.8ms 4/0x5:5x0.7ms 4/0x8:1x5.4ms 4/0x9:9x0.0ms 4/0x105:1x0.0ms 4/0x10c:7x0.0ms; submits by type 513:1; asleep for completions: 4/0x107:27x1067.0ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 12 completions over a 1.0 s window, the GPU ran 11.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 2 ms, p99 2 ms, max 2 ms, mean 0 ms
+gpu-host: the display: 10 frames to the app in 1.01 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 18 command buffers in 1.03 s, 31.5 ms of the GPU's time (longest 4.6); posted 19 (68 KiB): 20 render passes, 436 draws, 6 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 65 in 1.09 s, 3.4 ms here; 4/0:13x1.1ms 4/0x5:29x2.2ms 4/0x9:13x0.1ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:53x982.2ms
+gpu-host: surface 219: block 0x8448000 in place, 5632 KiB at 0xb40000
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 20 completions over a 1.2 s window, the GPU ran 83.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 9 ms, p99 10 ms, max 10 ms, mean 1 ms
+gpu-host: the display: 10 frames to the app in 1.11 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 18 command buffers in 1.05 s, 93.2 ms of the GPU's time (longest 21.1); posted 17 (84 KiB): 36 render passes, 473 draws, 7 blit and 1 compute encoders, 3 dispatches
+gpu-host: calls: 23697 backboardd: 83 in 1.02 s, 19.5 ms here; 4/0:10x0.8ms 4/0x5:40x2.6ms 4/0x8:1x9.9ms 4/0x9:10x0.1ms 4/0x101:1x0.1ms 4/0x102:1x4.0ms 4/0x105:10x0.5ms 4/0x109:2x1.4ms 4/0x10c:8x0.0ms; submits by type 513:1 515:1 521:2 539:4 540:2; asleep for completions: 4/0x107:36x971.3ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 15 completions over a 1.0 s window, the GPU ran 38.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 20 ms, p99 20 ms, max 20 ms, mean 3 ms
+gpu-host: calls: 26937 MercuryPosterEx: 5 in 3.08 s, 0.2 ms here; 4/0:2x0.1ms 4/0x9:2x0.0ms 4/0x10c:1x0.0ms; asleep for completions: 4/0x107:4x5743.5ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26937 MercuryPosterEx: 2 completions over a 3.1 s window, the GPU ran 36.9 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms
+gpu-host: the GPU: 26937 MercuryPosterEx: 3 command buffers in 3.08 s, 55.3 ms of the GPU's time (longest 18.5); posted 3 (6 KiB): 3 render passes, 18 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 26866 MercuryPosterEx: 8 in 4.78 s, 0.6 ms here; 4/0x5:3x0.2ms 4/0x8:1x0.0ms 4/0x9:1x0.0ms 4/0x105:2x0.4ms 4/0x10c:1x0.0ms; submits by type 513:1 531:1; asleep for completions: 4/0x107:2x7209.8ms
+gpu-host: the display: 12 frames to the app in 1.08 s (12 presents asked, 12 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26866 MercuryPosterEx: 1 completions over a 4.9 s window, the GPU ran 0.8 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the GPU: 23697 backboardd: 11 command buffers in 1.00 s, 8.4 ms of the GPU's time (longest 1.0); posted 11 (29 KiB): 11 render passes, 170 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 28 in 1.00 s, 0.9 ms here; 4/0:9x0.8ms 4/0x5:2x0.1ms 4/0x9:10x0.0ms 4/0x10c:7x0.0ms; asleep for completions: 4/0x107:30x957.3ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 10 completions over a 1.0 s window, the GPU ran 32.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 3 ms, p99 3 ms, max 3 ms, mean 0 ms
+gpu-host: calls: 26866 MercuryPosterEx: 47 in 1.05 s, 11.5 ms here; 4/0:7x0.5ms 4/0x5:25x2.8ms 4/0x101:2x0.1ms 4/0x102:2x1.1ms 4/0x103:1x5.4ms 4/0x104:1x0.0ms 4/0x105:9x1.5ms; submits by type 525:1 529:8; asleep for completions: 4/0x107:28x5184.1ms
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: surface 237: block 0x8448000 in place, 5312 KiB at 0xb40000
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26866 MercuryPosterEx: 14 completions over a 1.1 s window, the GPU ran 32.7 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 5 ms, p99 5 ms, max 5 ms, mean 0 ms
+gpu-host: the GPU: 26866 MercuryPosterEx: 15 command buffers in 1.13 s, 33.5 ms of the GPU's time (longest 18.7); posted 14 (11 KiB): 1 render passes, 6 draws, 13 blit and 0 compute encoders, 0 dispatches
+gpu-host: the GPU: 23697 backboardd: 11 command buffers in 1.02 s, 32.9 ms of the GPU's time (longest 13.5); posted 11 (57 KiB): 25 render passes, 330 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: client 7 opened (27163 MercuryPosterEx)
+gpu-host: client 7: context 8 at unit 6 (1 units)
+gpu-host: calls: 23697 backboardd: 48 in 1.10 s, 2.5 ms here; 4/0:12x1.0ms 4/0x5:12x0.7ms 4/0x8:1x0.6ms 4/0x9:11x0.1ms 4/0x105:1x0.1ms 4/0x10c:11x0.0ms; submits by type 513:1; asleep for completions: 4/0x107:33x1039.2ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.1 s window, the GPU ran 7.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 8 ms, p99 8 ms, max 8 ms, mean 1 ms
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 26937 MercuryPosterEx: 12 in 2.37 s, 0.9 ms here; 4/0x5:7x0.4ms 4/0x8:1x0.1ms 4/0x9:1x0.0ms 4/0x105:2x0.4ms 4/0x10c:1x0.0ms; submits by type 513:1 531:1; asleep for completions: 4/0x107:2x2250.2ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26937 MercuryPosterEx: 1 completions over a 2.4 s window, the GPU ran 0.7 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the GPU: 23697 backboardd: 12 command buffers in 1.10 s, 8.5 ms of the GPU's time (longest 0.8); posted 12 (32 KiB): 12 render passes, 192 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 32 in 1.00 s, 2.7 ms here; 4/0:10x2.6ms 4/0x9:11x0.1ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:33x1061.8ms
+gpu-host: calls: 27163 MercuryPosterEx: 74 in 1.46 s, 26.5 ms here; 4/0:7x0.6ms 4/0x3:1x0.0ms 4/0x5:22x2.6ms 4/0x100:1x0.1ms 4/0x101:7x0.6ms 4/0x102:2x1.3ms 4/0x103:3x17.6ms 4/0x104:1x0.0ms 4/0x105:28x3.6ms 4/0x106:1x0.1ms 4/0x10b:1x0.0ms; submits by type 515:1 523:1 525:1 529:24 531:1; asleep for completions: 4/0x107:22x517.1ms
+gpu-host: surface 242: block 0x8520000 in place, 5312 KiB at 0x2684000
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.1 s window, the GPU ran 8.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms
+gpu-host: the display: 10 frames to the app in 1.00 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: surface 251: block 0x90e8000 in place, 5312 KiB at 0x2bb8000
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 27163 MercuryPosterEx: 15 completions over a 1.5 s window, the GPU ran 35.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 7 ms, p99 7 ms, max 7 ms, mean 1 ms
+gpu-host: the GPU: 27163 MercuryPosterEx: 15 command buffers in 1.47 s, 35.6 ms of the GPU's time (longest 18.4); posted 12 (9 KiB): 0 render passes, 0 draws, 12 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 35 in 1.00 s, 11.1 ms here; 4/0:11x1.0ms 4/0x5:2x0.2ms 4/0x9:10x0.1ms 4/0x102:2x9.8ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:30x963.5ms
+gpu-host: the GPU: 23697 backboardd: 11 command buffers in 1.00 s, 8.4 ms of the GPU's time (longest 1.0); posted 11 (29 KiB): 11 render passes, 180 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.1 s window, the GPU ran 8.7 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 5 ms, p99 5 ms, max 5 ms, mean 0 ms
+gpu-host: the display: 11 frames to the app in 1.14 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23697 backboardd: 30 in 1.00 s, 1.0 ms here; 4/0:10x0.9ms 4/0x9:10x0.1ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:32x1065.7ms
+gpu-host: the GPU: 23697 backboardd: 11 command buffers in 1.01 s, 8.7 ms of the GPU's time (longest 1.3); posted 11 (29 KiB): 11 render passes, 176 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 10 completions over a 1.0 s window, the GPU ran 7.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 9 ms, p99 9 ms, max 9 ms, mean 2 ms
+gpu-host: calls: 26937 MercuryPosterEx: 53 in 3.04 s, 12.6 ms here; 4/0:9x0.7ms 4/0x5:24x1.7ms 4/0x9:1x0.0ms 4/0x101:2x0.1ms 4/0x102:2x1.7ms 4/0x103:1x3.3ms 4/0x104:1x0.1ms 4/0x105:11x1.9ms 4/0x109:1x3.1ms 4/0x10c:1x0.0ms; submits by type 521:1 525:1 529:8 540:1; asleep for completions: 4/0x107:28x2998.8ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26937 MercuryPosterEx: 15 completions over a 3.0 s window, the GPU ran 53.1 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 29 ms, p99 29 ms, max 29 ms, mean 2 ms
+gpu-host: the GPU: 26937 MercuryPosterEx: 16 command buffers in 3.01 s, 53.8 ms of the GPU's time (longest 19.1); posted 15 (13 KiB): 2 render passes, 12 draws, 13 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 11 frames to the app in 1.07 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23697 backboardd: 29 in 1.01 s, 0.9 ms here; 4/0:10x0.8ms 4/0x9:10x0.1ms 4/0x10c:9x0.0ms; asleep for completions: 4/0x107:28x875.1ms
+gpu-host: the GPU: 23697 backboardd: 12 command buffers in 1.11 s, 10.9 ms of the GPU's time (longest 1.5); posted 12 (32 KiB): 12 render passes, 192 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 9 completions over a 1.0 s window, the GPU ran 8.3 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 7 ms, p99 7 ms, max 7 ms, mean 1 ms
+gpu-host: surface 264: block 0x90f0000 in place, 5632 KiB at 0x30ec000
+gpu-host: the display: 9 frames to the app in 1.15 s (9 presents asked, 9 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23697 backboardd: 58 in 1.00 s, 10.2 ms here; 4/0:10x0.8ms 4/0x5:13x0.8ms 4/0x8:1x6.4ms 4/0x9:10x0.1ms 4/0x101:2x0.1ms 4/0x105:11x0.6ms 4/0x109:2x1.4ms 4/0x10c:9x0.0ms; submits by type 513:1 515:2 521:2 539:4 540:2; asleep for completions: 4/0x107:26x984.3ms
+gpu-host: calls: 26866 MercuryPosterEx: 8 in 5.74 s, 1.9 ms here; 4/0:2x0.2ms 4/0x5:1x0.5ms 4/0x9:1x0.0ms 4/0x105:2x0.1ms 4/0x109:1x1.1ms 4/0x10c:1x0.0ms; submits by type 521:1 540:1; asleep for completions: 4/0x107:2x777.0ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26866 MercuryPosterEx: 1 completions over a 5.6 s window, the GPU ran 18.9 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 1 ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 12 completions over a 1.1 s window, the GPU ran 29.1 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 44 ms, p99 44 ms, max 44 ms, mean 5 ms
+gpu-host: the GPU: 23697 backboardd: 13 command buffers in 1.09 s, 29.9 ms of the GPU's time (longest 21.4); posted 13 (38 KiB): 18 render passes, 204 draws, 0 blit and 1 compute encoders, 3 dispatches
+gpu-host: calls: 27163 MercuryPosterEx: 10 in 4.62 s, 2.3 ms here; 4/0:1x0.2ms 4/0x5:4x0.3ms 4/0x9:1x0.0ms 4/0x105:2x0.1ms 4/0x109:1x1.7ms 4/0x10c:1x0.0ms; submits by type 521:1 540:1; asleep for completions: 4/0x107:2x1211.5ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 27163 MercuryPosterEx: 1 completions over a 4.3 s window, the GPU ran 20.5 ms of them, each seen this long after the GPU ended it: p50 6 ms, p95 6 ms, p99 6 ms, max 6 ms, mean 6 ms
+gpu-host: the display: 12 frames to the app in 1.11 s (12 presents asked, 12 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23697 backboardd: 29 in 1.00 s, 1.2 ms here; 4/0:10x1.1ms 4/0x9:10x0.1ms 4/0x10c:9x0.0ms; asleep for completions: 4/0x107:28x918.1ms
+gpu-host: calls: 26937 MercuryPosterEx: 6 in 2.82 s, 0.2 ms here; 4/0:2x0.1ms 4/0x9:2x0.0ms 4/0x10c:2x0.0ms; asleep for completions: 4/0x107:4x2847.0ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26937 MercuryPosterEx: 2 completions over a 2.8 s window, the GPU ran 39.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms
+gpu-host: the GPU: 26937 MercuryPosterEx: 2 command buffers in 2.36 s, 39.2 ms of the GPU's time (longest 20.4); posted 2 (4 KiB): 2 render passes, 12 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 10 completions over a 1.0 s window, the GPU ran 8.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms
+gpu-host: surface 266: block 0x90f0000 in place, 5632 KiB at 0x30ec000
+gpu-host: calls: 23697 backboardd: 49 in 1.01 s, 3.2 ms here; 4/0:9x0.7ms 4/0x5:9x0.6ms 4/0x9:8x0.0ms 4/0x101:2x0.1ms 4/0x105:10x0.5ms 4/0x109:2x1.2ms 4/0x10c:9x0.0ms; submits by type 515:2 521:2 539:4 540:2; asleep for completions: 4/0x107:24x1031.0ms
+gpu-host: the GPU: 23697 backboardd: 12 command buffers in 1.29 s, 30.7 ms of the GPU's time (longest 21.9); posted 13 (36 KiB): 18 render passes, 182 draws, 0 blit and 1 compute encoders, 3 dispatches
+gpu-host: the display: 9 frames to the app in 1.07 s (9 presents asked, 9 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: surface 268: block 0x90f0000 in place, 5632 KiB at 0x37cc000
+gpu-host: surface 271: block 0x8520000 in place, 5632 KiB at 0x30ec000
+gpu-host: calls: 23697 backboardd: 86 in 1.02 s, 249.2 ms here; 4/0:5x0.4ms 4/0x5:34x3.2ms 4/0x8:3x22.1ms 4/0x9:7x0.1ms 4/0x101:2x0.1ms 4/0x105:26x220.8ms 4/0x109:3x2.4ms 4/0x10c:6x0.0ms; submits by type 513:3 515:2 521:3 525:4 536:4 539:7 540:3; asleep for completions: 4/0x107:17x933.5ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 9 completions over a 1.6 s window, the GPU ran 90.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 53 ms, p99 53 ms, max 53 ms, mean 10 ms
+gpu-host: the GPU: 23697 backboardd: 7 command buffers in 1.16 s, 68.1 ms of the GPU's time (longest 43.5); posted 9 (35 KiB): 19 render passes, 181 draws, 0 blit and 2 compute encoders, 6 dispatches
+gpu-host: the display: 5 frames to the app in 1.17 s (5 presents asked, 5 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: client 8 opened (27201 CollectionsPost)
+gpu-host: client 8: context 9 at unit 7 (1 units)
+gpu-host: calls: 26866 MercuryPosterEx: 6 in 3.26 s, 5.5 ms here; 4/0:2x5.5ms 4/0x9:2x0.0ms 4/0x10c:2x0.0ms; asleep for completions: 4/0x107:4x6308.2ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26866 MercuryPosterEx: 2 completions over a 3.3 s window, the GPU ran 37.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 2 ms, p99 2 ms, max 2 ms, mean 1 ms
+gpu-host: the GPU: 26866 MercuryPosterEx: 3 command buffers in 3.26 s, 56.3 ms of the GPU's time (longest 18.9); posted 3 (6 KiB): 3 render passes, 18 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 26937 MercuryPosterEx: 8 in 2.61 s, 0.8 ms here; 4/0x5:4x0.3ms 4/0x8:1x0.1ms 4/0x9:1x0.0ms 4/0x105:2x0.4ms; submits by type 513:1 531:1; asleep for completions: 4/0x107:2x2362.1ms
+gpu-host: calls: 27163 MercuryPosterEx: 5 in 3.26 s, 0.2 ms here; 4/0:2x0.2ms 4/0x9:2x0.0ms 4/0x10c:1x0.0ms; asleep for completions: 4/0x107:4x4728.8ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 27163 MercuryPosterEx: 2 completions over a 3.3 s window, the GPU ran 37.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the GPU: 27163 MercuryPosterEx: 3 command buffers in 3.25 s, 57.9 ms of the GPU's time (longest 20.5); posted 3 (6 KiB): 3 render passes, 18 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 40 in 1.10 s, 26.9 ms here; 4/0:11x0.9ms 4/0x5:4x0.3ms 4/0x8:1x25.6ms 4/0x9:12x0.1ms 4/0x105:1x0.1ms 4/0x10c:11x0.0ms; submits by type 513:1; asleep for completions: 4/0x107:31x935.6ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26937 MercuryPosterEx: 1 completions over a 2.7 s window, the GPU ran 0.7 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 13 completions over a 1.1 s window, the GPU ran 10.6 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 8 ms, p99 8 ms, max 8 ms, mean 1 ms
+gpu-host: the GPU: 23697 backboardd: 13 command buffers in 1.05 s, 10.6 ms of the GPU's time (longest 1.5); posted 10 (24 KiB): 10 render passes, 140 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 12 frames to the app in 1.05 s (12 presents asked, 12 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23697 backboardd: 43 in 1.03 s, 16.1 ms here; 4/0:11x0.9ms 4/0x5:8x0.5ms 4/0x8:2x3.5ms 4/0x9:11x0.1ms 4/0x102:2x11.1ms 4/0x105:2x0.1ms 4/0x10c:7x0.0ms; submits by type 513:2; asleep for completions: 4/0x107:33x1040.9ms
+gpu-host: calls: 26937 MercuryPosterEx: 45 in 1.18 s, 12.6 ms here; 4/0:8x0.5ms 4/0x5:22x2.0ms 4/0x101:2x0.1ms 4/0x102:2x2.9ms 4/0x103:1x4.2ms 4/0x104:1x0.0ms 4/0x105:9x2.9ms; submits by type 525:1 529:8; asleep for completions: 4/0x107:24x3006.0ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.0 s window, the GPU ran 8.1 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 4 ms, p99 4 ms, max 4 ms, mean 0 ms
+gpu-host: the display: 11 frames to the app in 1.05 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: surface 305: block 0x8448000 in place, 5312 KiB at 0xb40000
+gpu-host: the GPU: 23697 backboardd: 12 command buffers in 1.04 s, 8.9 ms of the GPU's time (longest 1.1); posted 12 (29 KiB): 12 render passes, 168 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26937 MercuryPosterEx: 14 completions over a 1.3 s window, the GPU ran 39.3 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 13 ms, p99 13 ms, max 13 ms, mean 1 ms
+gpu-host: the GPU: 26937 MercuryPosterEx: 15 command buffers in 1.26 s, 40.0 ms of the GPU's time (longest 19.6); posted 14 (11 KiB): 1 render passes, 6 draws, 13 blit and 0 compute encoders, 0 dispatches
+gpu-host: surface 313: block 0x8520000 in place, 5632 KiB at 0x2684000
+gpu-host: calls: 23697 backboardd: 47 in 1.00 s, 20.1 ms here; 4/0:9x0.8ms 4/0x5:12x1.7ms 4/0x8:1x15.7ms 4/0x9:9x0.1ms 4/0x105:6x0.3ms 4/0x109:1x1.5ms 4/0x10c:9x0.0ms; submits by type 513:1 521:1 539:3 540:1; asleep for completions: 4/0x107:26x1023.0ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 9 completions over a 1.0 s window, the GPU ran 49.3 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 5 ms, p99 5 ms, max 5 ms, mean 0 ms
+gpu-host: the display: 8 frames to the app in 1.03 s (8 presents asked, 8 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: client 9 opened (27209 CollectionsPost)
+gpu-host: client 9: context 10 at unit 8 (1 units)
+gpu-host: the GPU: 23697 backboardd: 11 command buffers in 1.11 s, 50.9 ms of the GPU's time (longest 42.3); posted 11 (35 KiB): 16 render passes, 203 draws, 0 blit and 1 compute encoders, 3 dispatches
+gpu-host: calls: 26866 MercuryPosterEx: 7 in 3.65 s, 0.6 ms here; 4/0x5:2x0.1ms 4/0x8:1x0.0ms 4/0x9:1x0.0ms 4/0x105:2x0.5ms 4/0x10c:1x0.0ms; submits by type 513:1 531:1; asleep for completions: 4/0x107:2x2556.6ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26866 MercuryPosterEx: 1 completions over a 3.7 s window, the GPU ran 1.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: calls: 23697 backboardd: 38 in 1.02 s, 24.4 ms here; 4/0:10x0.8ms 4/0x5:6x0.3ms 4/0x9:10x0.0ms 4/0x102:4x23.1ms 4/0x10c:8x0.0ms; asleep for completions: 4/0x107:30x941.8ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.1 s window, the GPU ran 8.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 6 ms, p99 6 ms, max 6 ms, mean 0 ms
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 12 command buffers in 1.10 s, 8.9 ms of the GPU's time (longest 1.0); posted 12 (29 KiB): 12 render passes, 168 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: client 10 opened (27212 CollectionsPost)
+gpu-host: client 10: context 11 at unit 9 (1 units)
+gpu-host: calls: 27163 MercuryPosterEx: 8 in 4.02 s, 2.5 ms here; 4/0x5:4x0.2ms 4/0x8:1x0.0ms 4/0x9:1x0.0ms 4/0x105:2x2.3ms; submits by type 513:1 531:1; asleep for completions: 4/0x107:2x2805.2ms
+gpu-host: calls: 26866 MercuryPosterEx: 49 in 1.12 s, 10.8 ms here; 4/0:8x0.5ms 4/0x5:26x2.5ms 4/0x101:2x0.1ms 4/0x102:2x1.0ms 4/0x103:1x5.3ms 4/0x104:1x0.0ms 4/0x105:9x1.2ms; submits by type 525:1 529:8; asleep for completions: 4/0x107:19x4042.4ms
+gpu-host: surface 343: block 0x8520000 in place, 5312 KiB at 0x2ed8000
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 27163 MercuryPosterEx: 1 completions over a 4.1 s window, the GPU ran 0.9 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 1 ms
+gpu-host: calls: 23697 backboardd: 28 in 1.01 s, 1.1 ms here; 4/0:10x0.9ms 4/0x5:2x0.1ms 4/0x9:10x0.1ms 4/0x10c:6x0.0ms; asleep for completions: 4/0x107:32x1091.0ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26866 MercuryPosterEx: 14 completions over a 1.2 s window, the GPU ran 36.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 48 ms, p99 48 ms, max 48 ms, mean 6 ms
+gpu-host: the GPU: 26866 MercuryPosterEx: 15 command buffers in 1.15 s, 38.0 ms of the GPU's time (longest 19.4); posted 14 (11 KiB): 1 render passes, 6 draws, 13 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 10 completions over a 1.1 s window, the GPU ran 6.8 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 3 ms, p99 3 ms, max 3 ms, mean 0 ms
+gpu-host: the display: 10 frames to the app in 1.06 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 11 command buffers in 1.00 s, 7.8 ms of the GPU's time (longest 0.8); posted 11 (28 KiB): 11 render passes, 162 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 26937 MercuryPosterEx: 8 in 3.70 s, 3.6 ms here; 4/0:2x0.1ms 4/0x5:1x1.1ms 4/0x9:1x0.0ms 4/0x105:2x0.1ms 4/0x109:1x2.2ms 4/0x10c:1x0.0ms; submits by type 521:1 540:1; asleep for completions: 4/0x107:2x851.0ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26937 MercuryPosterEx: 1 completions over a 3.6 s window, the GPU ran 20.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: surface 360: block 0x90e8000 in place, 5312 KiB at 0x340c000
+gpu-host: calls: 23697 backboardd: 30 in 1.07 s, 0.9 ms here; 4/0:11x0.9ms 4/0x9:11x0.1ms 4/0x10c:8x0.0ms; asleep for completions: 4/0x107:31x948.2ms
+gpu-host: calls: 27212 CollectionsPost: 3 in 1.62 s, 0.1 ms here; 4/0x3:1x0.0ms 4/0x100:1x0.1ms 4/0x10b:1x0.0ms; asleep for completions: 4/0x107:1x1537.6ms
+gpu-host: client 10: op 4 selector 0x107 -> 0xe00002eb
+gpu-host: context 11 closed (0 queues, 0 blocks)
+gpu-host: client 10 gone (27212 CollectionsPost)
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.0 s window, the GPU ran 11.1 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 3 ms, p99 3 ms, max 3 ms, mean 0 ms
+gpu-host: the display: 11 frames to the app in 1.01 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: surface 373: block 0x90f0000 in place, 5632 KiB at 0x3940000
+gpu-host: the GPU: 23697 backboardd: 10 command buffers in 1.10 s, 32.1 ms of the GPU's time (longest 22.5); posted 11 (31 KiB): 16 render passes, 152 draws, 0 blit and 1 compute encoders, 3 dispatches
+gpu-host: calls: 23697 backboardd: 57 in 1.02 s, 11.3 ms here; 4/0:9x0.7ms 4/0x5:13x0.8ms 4/0x8:1x7.9ms 4/0x9:10x0.1ms 4/0x101:2x0.1ms 4/0x105:11x0.6ms 4/0x109:2x1.1ms 4/0x10c:9x0.0ms; submits by type 513:1 515:2 521:2 539:4 540:2; asleep for completions: 4/0x107:27x964.1ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 10 completions over a 1.0 s window, the GPU ran 29.3 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 42 ms, p99 42 ms, max 42 ms, mean 6 ms
+gpu-host: the display: 9 frames to the app in 1.04 s (9 presents asked, 9 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23697 backboardd: 25 in 1.01 s, 0.8 ms here; 4/0:9x0.8ms 4/0x9:9x0.1ms 4/0x10c:7x0.0ms; asleep for completions: 4/0x107:27x850.5ms
+gpu-host: the GPU: 23697 backboardd: 13 command buffers in 1.23 s, 9.9 ms of the GPU's time (longest 1.0); posted 12 (29 KiB): 12 render passes, 168 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.1 s window, the GPU ran 8.7 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 2 ms, p99 2 ms, max 2 ms, mean 0 ms
+gpu-host: the display: 11 frames to the app in 1.07 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 26937 MercuryPosterEx: 6 in 2.64 s, 0.2 ms here; 4/0:2x0.1ms 4/0x9:2x0.0ms 4/0x10c:2x0.0ms; asleep for completions: 4/0x107:4x4037.1ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26937 MercuryPosterEx: 2 completions over a 2.6 s window, the GPU ran 37.9 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 9 ms, p99 9 ms, max 9 ms, mean 4 ms
+gpu-host: the GPU: 26937 MercuryPosterEx: 3 command buffers in 2.64 s, 58.5 ms of the GPU's time (longest 20.6); posted 3 (6 KiB): 3 render passes, 18 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 26866 MercuryPosterEx: 7 in 3.48 s, 4.4 ms here; 4/0:2x0.2ms 4/0x9:1x0.0ms 4/0x105:2x0.1ms 4/0x109:1x4.2ms 4/0x10c:1x0.0ms; submits by type 521:1 540:1; asleep for completions: 4/0x107:2x775.4ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26866 MercuryPosterEx: 1 completions over a 3.4 s window, the GPU ran 18.3 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 1 ms
+gpu-host: calls: 23697 backboardd: 28 in 1.03 s, 1.2 ms here; 4/0:10x1.1ms 4/0x5:1x0.0ms 4/0x9:10x0.1ms 4/0x10c:7x0.0ms; asleep for completions: 4/0x107:30x1112.6ms
+gpu-host: the GPU: 23697 backboardd: 10 command buffers in 1.01 s, 7.7 ms of the GPU's time (longest 1.2); posted 10 (24 KiB): 10 render passes, 140 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 9 completions over a 1.0 s window, the GPU ran 6.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 7 ms, p99 7 ms, max 7 ms, mean 1 ms
+gpu-host: the display: 9 frames to the app in 1.05 s (9 presents asked, 9 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: surface 412: block 0x8448000 in place, 5632 KiB at 0x3fe8000
+gpu-host: calls: 27163 MercuryPosterEx: 57 in 4.96 s, 28.1 ms here; 4/0:10x1.0ms 4/0x5:27x2.1ms 4/0x9:1x0.0ms 4/0x101:2x0.1ms 4/0x102:2x6.1ms 4/0x103:1x3.5ms 4/0x104:1x0.0ms 4/0x105:11x1.7ms 4/0x109:1x13.5ms 4/0x10c:1x0.0ms; submits by type 521:1 525:1 529:8 540:1; asleep for completions: 4/0x107:25x4846.4ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 27163 MercuryPosterEx: 15 completions over a 4.9 s window, the GPU ran 58.7 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 44 ms, p99 44 ms, max 44 ms, mean 4 ms
+gpu-host: the GPU: 27163 MercuryPosterEx: 16 command buffers in 4.89 s, 59.6 ms of the GPU's time (longest 18.4); posted 15 (13 KiB): 2 render passes, 12 draws, 13 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 63 in 1.02 s, 6.1 ms here; 4/0:10x0.8ms 4/0x5:18x1.2ms 4/0x8:2x2.5ms 4/0x9:11x0.1ms 4/0x105:10x0.4ms 4/0x109:2x1.0ms 4/0x10c:10x0.0ms; submits by type 513:2 521:2 539:4 540:2; asleep for completions: 4/0x107:32x968.0ms
+gpu-host: the GPU: 23697 backboardd: 12 command buffers in 1.06 s, 31.5 ms of the GPU's time (longest 22.4); posted 12 (33 KiB): 17 render passes, 166 draws, 0 blit and 1 compute encoders, 3 dispatches
+gpu-host: calls: 26866 MercuryPosterEx: 6 in 1.99 s, 0.2 ms here; 4/0:2x0.2ms 4/0x9:2x0.0ms 4/0x10c:2x0.0ms; asleep for completions: 4/0x107:4x3768.8ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26866 MercuryPosterEx: 2 completions over a 2.0 s window, the GPU ran 37.1 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 5 ms, p99 5 ms, max 5 ms, mean 3 ms
+gpu-host: the GPU: 26866 MercuryPosterEx: 3 command buffers in 1.99 s, 55.4 ms of the GPU's time (longest 18.8); posted 3 (6 KiB): 3 render passes, 18 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.1 s window, the GPU ran 30.7 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 37 ms, p99 37 ms, max 37 ms, mean 3 ms
+gpu-host: the display: 10 frames to the app in 1.05 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: surface 418: block 0x8448000 in place, 5632 KiB at 0x45ec000
+gpu-host: surface 420: block 0x8448000 in place, 5632 KiB at 0x4b70000
+gpu-host: calls: 23697 backboardd: 62 in 1.00 s, 26.3 ms here; 4/0:6x0.5ms 4/0x5:18x1.5ms 4/0x8:2x20.0ms 4/0x9:8x0.1ms 4/0x101:2x0.1ms 4/0x105:16x0.9ms 4/0x109:3x3.3ms 4/0x10c:7x0.0ms; submits by type 513:2 515:2 521:3 539:6 540:3; asleep for completions: 4/0x107:24x1055.9ms
+gpu-host: the GPU: 23697 backboardd: 12 command buffers in 1.08 s, 40.0 ms of the GPU's time (longest 21.2); posted 12 (36 KiB): 21 render passes, 158 draws, 1 blit and 2 compute encoders, 6 dispatches
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.1 s window, the GPU ran 39.4 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 28 ms, p99 28 ms, max 28 ms, mean 3 ms
+gpu-host: the display: 8 frames to the app in 1.10 s (8 presents asked, 8 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 27163 MercuryPosterEx: 6 in 1.89 s, 0.2 ms here; 4/0:2x0.2ms 4/0x9:2x0.0ms 4/0x10c:2x0.0ms; asleep for completions: 4/0x107:4x4228.4ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 27163 MercuryPosterEx: 2 completions over a 1.9 s window, the GPU ran 37.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms
+gpu-host: the GPU: 27163 MercuryPosterEx: 2 command buffers in 1.68 s, 37.5 ms of the GPU's time (longest 19.1); posted 2 (4 KiB): 2 render passes, 12 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 42 in 1.00 s, 11.7 ms here; 4/0:12x1.0ms 4/0x5:7x0.4ms 4/0x8:1x10.2ms 4/0x9:12x0.1ms 4/0x105:2x0.1ms 4/0x10c:8x0.0ms; submits by type 513:1 539:1; asleep for completions: 4/0x107:35x977.9ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.1 s window, the GPU ran 8.3 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 8 ms, p99 8 ms, max 8 ms, mean 0 ms
+gpu-host: the GPU: 23697 backboardd: 12 command buffers in 1.11 s, 9.2 ms of the GPU's time (longest 0.8); posted 12 (31 KiB): 12 render passes, 183 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 11 frames to the app in 1.11 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23697 backboardd: 43 in 1.05 s, 23.0 ms here; 4/0:12x1.0ms 4/0x5:8x0.5ms 4/0x8:1x8.7ms 4/0x9:11x0.1ms 4/0x102:2x12.6ms 4/0x105:1x0.1ms 4/0x10c:8x0.0ms; submits by type 513:1; asleep for completions: 4/0x107:33x1058.5ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 10 completions over a 1.0 s window, the GPU ran 8.0 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms
+gpu-host: the display: 10 frames to the app in 1.03 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 11 command buffers in 1.00 s, 9.2 ms of the GPU's time (longest 1.2); posted 11 (28 KiB): 11 render passes, 165 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 21 in 1.05 s, 0.7 ms here; 4/0:6x0.5ms 4/0x5:2x0.2ms 4/0x9:7x0.0ms 4/0x10c:6x0.0ms; submits by type 525:1; asleep for completions: 4/0x107:20x921.4ms
+gpu-host: calls: 27209 CollectionsPost: 3 in 11.58 s, 0.1 ms here; 4/0x3:1x0.0ms 4/0x100:1x0.0ms 4/0x10b:1x0.0ms; asleep for completions: 4/0x107:1x11535.0ms
+gpu-host: client 9: op 4 selector 0x107 -> 0xe00002eb
+gpu-host: context 10 closed (0 queues, 0 blocks)
+gpu-host: client 9 gone (27209 CollectionsPost)
+gpu-host: calls: 23697 backboardd: 5 in 1.15 s, 1371.9 ms here; 4/0x5:1x0.2ms 4/0x102:2x6.5ms 4/0x105:2x1365.2ms; submits by type 525:1
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 5 completions over a 2.2 s window, the GPU ran 6.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the GPU: 23697 backboardd: 4 command buffers in 2.04 s, 5.3 ms of the GPU's time (longest 3.9); posted 5 (17 KiB): 4 render passes, 117 draws, 1 blit and 0 compute encoders, 0 dispatches
+gpu-host: the display: 4 frames to the app in 2.20 s (4 presents asked, 4 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: surface 515: block 0x8448000 in place, 5632 KiB at 0x51f4000
+gpu-host: calls: 23697 backboardd: 8 in 1.52 s, 298.8 ms here; 4/0:1x0.1ms 4/0x5:1x0.1ms 4/0x9:2x0.0ms 4/0x105:1x297.6ms 4/0x109:1x1.0ms 4/0x10c:2x0.0ms; submits by type 525:1; asleep for completions: 4/0x107:6x1700.5ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 2 completions over a 1.5 s window, the GPU ran 4.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms
+gpu-host: the GPU: 23697 backboardd: 2 command buffers in 1.50 s, 4.2 ms of the GPU's time (longest 3.9); posted 2 (6 KiB): 6 render passes, 11 draws, 1 blit and 1 compute encoders, 3 dispatches
+gpu-host: client 11 opened (27354 CollectionsPost)
+gpu-host: client 11: context 12 at unit 10 (1 units)
+gpu-host: client 12 opened (27392 CollectionsPost)
+gpu-host: client 12: context 13 at unit 11 (1 units)
+gpu-host: calls: 27354 CollectionsPost: 3 in 3.45 s, 0.1 ms here; 4/0x3:1x0.0ms 4/0x100:1x0.1ms 4/0x10b:1x0.0ms; asleep for completions: 4/0x107:1x3441.3ms
+gpu-host: client 11: op 4 selector 0x107 -> 0xe00002eb
+gpu-host: context 12 closed (0 queues, 0 blocks)
+gpu-host: client 11 gone (27354 CollectionsPost)
+gpu-host: calls: 23697 backboardd: 21 in 4.98 s, 1.7 ms here; 4/0:2x0.1ms 4/0x5:9x0.4ms 4/0x8:1x0.6ms 4/0x9:1x0.0ms 4/0x105:7x0.6ms 4/0x10c:1x0.0ms; submits by type 513:1 521:1 536:1 539:3 540:1; asleep for completions: 4/0x107:3x1499.3ms
+reims-vgpu: newTextureWithDescriptor:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-compressed-texel-decode): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 2 completions over a 5.6 s window, the GPU ran 11.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the GPU: 23697 backboardd: 2 command buffers in 5.55 s, 11.4 ms of the GPU's time (longest 11.1); posted 1 (0 KiB): 0 render passes, 0 draws, 1 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 25 in 1.20 s, 1095.0 ms here; 4/0:1x0.1ms 4/0x5:11x1.0ms 4/0x101:1x0.1ms 4/0x105:12x1093.9ms; submits by type 515:1 525:5 536:6; asleep for completions: 4/0x107:2x5552.7ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 2 completions over a 1.4 s window, the GPU ran 0.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: calls: 23697 backboardd: 39 in 1.08 s, 1010.3 ms here; 4/0:1x0.1ms 4/0x5:15x0.7ms 4/0x101:1x0.0ms 4/0x105:22x1009.5ms; submits by type 515:1 525:10 536:7 539:4; asleep for completions: 4/0x107:5x1354.8ms
+gpu-host: surface 604: block 0x8448000 in place, 5632 KiB at 0x7658000
+gpu-host: surface 565: block 0x8520000 in place, 6912 KiB at 0x6758000
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 2 completions over a 1.4 s window, the GPU ran 47.9 ms of them, each seen this long after the GPU ended it: p50 10 ms, p95 103 ms, p99 103 ms, max 103 ms, mean 56 ms
+gpu-host: the GPU: 23697 backboardd: 4 command buffers in 1.81 s, 48.5 ms of the GPU's time (longest 47.8); posted 4 (37 KiB): 28 render passes, 152 draws, 3 blit and 1 compute encoders, 1 dispatches
+gpu-host: the display: 2 frames to the app in 9.83 s (2 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)
+reims-vgpu: newTextureWithDescriptor:iosurface:plane:: metal2vulkan-runtime made it with a precision note (metal2vulkan-degrade-plane-sample-conversion): its answers there can differ from Metal's on this device; the first of its kind, each make that carries it counted
+gpu-host: calls: 23697 backboardd: 27 in 1.03 s, 1177.2 ms here; 4/0:1x0.1ms 4/0x5:9x0.7ms 4/0x9:1x0.0ms 4/0x105:13x1165.4ms 4/0x109:2x11.0ms 4/0x10c:1x0.0ms; submits by type 521:2 525:7 536:1 539:1 540:2; asleep for completions: 4/0x107:4x1400.3ms
+gpu-host: surface 641: block 0x8448000 in place, 5632 KiB at 0x7bdc000
+gpu-host: surface 558: block 0x90e8000 in place, 6912 KiB at 0x5e48000
+gpu-host: calls: 23697 backboardd: 80 in 1.01 s, 1035.8 ms here; 4/0:6x0.4ms 4/0x5:35x1.9ms 4/0x8:2x34.3ms 4/0x9:3x0.0ms 4/0x101:1x0.0ms 4/0x105:26x974.9ms 4/0x109:2x24.3ms 4/0x10c:5x0.0ms; submits by type 513:2 515:1 521:2 525:3 536:10 539:6 540:2; asleep for completions: 4/0x107:9x1360.0ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 4 completions over a 1.5 s window, the GPU ran 118.5 ms of them, each seen this long after the GPU ended it: p50 3 ms, p95 7 ms, p99 7 ms, max 7 ms, mean 4 ms
+gpu-host: the display: 2 frames to the app in 1.47 s (2 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 9 command buffers in 1.05 s, 126.3 ms of the GPU's time (longest 42.7); posted 9 (65 KiB): 53 render passes, 232 draws, 0 blit and 4 compute encoders, 8 dispatches
+gpu-host: calls: 23697 backboardd: 50 in 1.05 s, 8.4 ms here; 4/0:11x0.9ms 4/0x5:10x0.5ms 4/0x8:2x3.1ms 4/0x9:13x0.1ms 4/0x102:2x3.7ms 4/0x105:2x0.1ms 4/0x10c:10x0.0ms; submits by type 513:2; asleep for completions: 4/0x107:36x1012.2ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 13 completions over a 1.1 s window, the GPU ran 12.4 ms of them, each seen this long after the GPU ended it: p50 2 ms, p95 9 ms, p99 9 ms, max 9 ms, mean 3 ms
+gpu-host: the display: 13 frames to the app in 1.05 s (13 presents asked, 13 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 12 command buffers in 1.09 s, 7.1 ms of the GPU's time (longest 0.6); posted 12 (15 KiB): 12 render passes, 36 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 32 in 1.00 s, 0.9 ms here; 4/0:10x0.8ms 4/0x9:11x0.0ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:32x1070.2ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.1 s window, the GPU ran 6.3 ms of them, each seen this long after the GPU ended it: p50 3 ms, p95 11 ms, p99 11 ms, max 11 ms, mean 3 ms
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 12 command buffers in 1.09 s, 6.7 ms of the GPU's time (longest 0.7); posted 12 (15 KiB): 12 render passes, 36 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: client 13 opened (27484 CollectionsPost)
+gpu-host: client 13: context 14 at unit 12 (1 units)
+gpu-host: calls: 23697 backboardd: 38 in 1.00 s, 3.1 ms here; 4/0:11x0.9ms 4/0x5:4x0.3ms 4/0x9:11x0.0ms 4/0x102:1x1.9ms 4/0x10c:11x0.0ms; asleep for completions: 4/0x107:33x1083.7ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.1 s window, the GPU ran 6.3 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 2 ms, p99 2 ms, max 2 ms, mean 0 ms
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 11 command buffers in 1.00 s, 6.2 ms of the GPU's time (longest 0.7); posted 11 (13 KiB): 11 render passes, 33 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 30 in 1.00 s, 1.0 ms here; 4/0:11x0.9ms 4/0x9:10x0.0ms 4/0x10c:9x0.0ms; asleep for completions: 4/0x107:30x967.2ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 10 completions over a 1.0 s window, the GPU ran 5.6 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the display: 10 frames to the app in 1.01 s (10 presents asked, 10 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 11 command buffers in 1.01 s, 9.5 ms of the GPU's time (longest 2.2); posted 11 (13 KiB): 11 render passes, 33 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 31 in 1.00 s, 0.9 ms here; 4/0:10x0.8ms 4/0x9:11x0.0ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:32x1069.4ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.1 s window, the GPU ran 9.9 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 20 ms, p99 20 ms, max 20 ms, mean 2 ms
+gpu-host: the display: 11 frames to the app in 1.12 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 11 command buffers in 1.01 s, 8.2 ms of the GPU's time (longest 1.8); posted 11 (13 KiB): 11 render passes, 33 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 28 in 1.01 s, 0.9 ms here; 4/0:10x0.8ms 4/0x9:10x0.0ms 4/0x10c:8x0.0ms; asleep for completions: 4/0x107:26x990.7ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.1 s window, the GPU ran 8.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 18 ms, p99 18 ms, max 18 ms, mean 3 ms
+gpu-host: the display: 11 frames to the app in 1.08 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: the GPU: 23697 backboardd: 12 command buffers in 1.11 s, 7.7 ms of the GPU's time (longest 0.8); posted 12 (15 KiB): 12 render passes, 36 draws, 0 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 29 in 1.00 s, 1.0 ms here; 4/0:11x0.9ms 4/0x9:10x0.0ms 4/0x10c:8x0.0ms; asleep for completions: 4/0x107:31x1051.8ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 11 completions over a 1.1 s window, the GPU ran 6.8 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 6 ms, p99 6 ms, max 6 ms, mean 0 ms
+gpu-host: the display: 11 frames to the app in 1.10 s (11 presents asked, 11 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 26937 MercuryPosterEx: 7 in 27.72 s, 0.3 ms here; 4/0x5:3x0.2ms 4/0x8:1x0.1ms 4/0x9:1x0.0ms 4/0x105:1x0.1ms 4/0x10c:1x0.0ms; submits by type 513:1; asleep for completions: 4/0x107:3x29863.1ms
+gpu-host: client 6: op 4 selector 0x107 -> 0xe00002cd
+gpu-host: context 7 closed (2 queues, 5 blocks)
+gpu-host: client 6 gone (26937 MercuryPosterEx)
+gpu-host: calls: 26866 MercuryPosterEx: 13 in 25.78 s, 0.8 ms here; 4/0x5:9x0.6ms 4/0x8:1x0.0ms 4/0x9:1x0.0ms 4/0x105:1x0.1ms 4/0x10c:1x0.0ms; submits by type 513:1; asleep for completions: 4/0x107:3x27420.4ms
+gpu-host: client 4: op 4 selector 0x107 -> 0xe00002cd
+gpu-host: context 5 closed (2 queues, 5 blocks)
+gpu-host: client 4 gone (26866 MercuryPosterEx)
+gpu-host: calls: 27163 MercuryPosterEx: 7 in 24.63 s, 0.3 ms here; 4/0x5:3x0.2ms 4/0x8:1x0.1ms 4/0x9:1x0.0ms 4/0x105:1x0.1ms 4/0x10c:1x0.0ms; submits by type 513:1; asleep for completions: 4/0x107:3x26274.0ms
+gpu-host: client 7: op 4 selector 0x107 -> 0xe00002eb
+gpu-host: calls: 23697 backboardd: 22 in 1.88 s, 17.6 ms here; 4/0:7x0.5ms 4/0x9:8x0.0ms 4/0x105:1x17.1ms 4/0x10c:6x0.0ms; submits by type 536:1; asleep for completions: 4/0x107:23x701.1ms
+gpu-host: context 8 closed (2 queues, 5 blocks)
+gpu-host: client 7 gone (27163 MercuryPosterEx)
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 6 completions over a 1.9 s window, the GPU ran 3.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms
+gpu-host: the GPU: 23697 backboardd: 10 command buffers in 2.21 s, 5.8 ms of the GPU's time (longest 0.7); posted 10 (11 KiB): 9 render passes, 27 draws, 1 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 23697 backboardd: 19 in 1.14 s, 1067.3 ms here; 4/0x5:9x0.7ms 4/0x105:10x1066.6ms; submits by type 525:6 539:4; asleep for completions: 4/0x107:4x1666.4ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 16 completions over a 1.3 s window, the GPU ran 2.8 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 34 ms, p99 34 ms, max 34 ms, mean 3 ms
+gpu-host: the GPU: 23697 backboardd: 16 command buffers in 1.03 s, 2.8 ms of the GPU's time (longest 0.3); posted 18 (3 KiB): 0 render passes, 0 draws, 18 blit and 0 compute encoders, 0 dispatches
+gpu-host: calls: 27201 CollectionsPost: 3 in 37.95 s, 0.1 ms here; 4/0x3:1x0.0ms 4/0x100:1x0.1ms 4/0x10b:1x0.0ms; asleep for completions: 4/0x107:1x37895.1ms
+gpu-host: client 8: op 4 selector 0x107 -> 0xe00002eb
+gpu-host: context 9 closed (0 queues, 0 blocks)
+gpu-host: client 8 gone (27201 CollectionsPost)
+gpu-host: the display: 6 frames to the app in 3.48 s (6 presents asked, 6 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23697 backboardd: 87 in 2.56 s, 427.8 ms here; 4/0:7x0.5ms 4/0x5:58x3.9ms 4/0x9:2x0.0ms 4/0x101:1x0.0ms 4/0x105:17x423.3ms 4/0x10c:2x0.0ms; submits by type 515:1 525:2 536:2 539:12; asleep for completions: 4/0x107:36x1334.8ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 10 completions over a 2.4 s window, the GPU ran 27.2 ms of them, each seen this long after the GPU ended it: p50 1 ms, p95 33 ms, p99 33 ms, max 33 ms, mean 5 ms
+gpu-host: the GPU: 23697 backboardd: 10 command buffers in 2.36 s, 27.2 ms of the GPU's time (longest 14.4); posted 10 (41 KiB): 13 render passes, 269 draws, 7 blit and 2 compute encoders, 8 dispatches
+gpu-host: the display: 2 frames to the app in 2.12 s (2 presents asked, 2 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23697 backboardd: 56 in 1.04 s, 4.7 ms here; 4/0:13x1.0ms 4/0x5:18x1.3ms 4/0x9:14x0.1ms 4/0x102:1x2.4ms 4/0x10c:10x0.0ms; asleep for completions: 4/0x107:45x2768.0ms
+gpu-host: surface 938: block 0x8448000 in place, 5632 KiB at 0x80e0000
+gpu-host: surface 928: block 0x8520000 in place, 4608 KiB at 0x7c5c000
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 19 completions over a 1.8 s window, the GPU ran 49.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 9 ms, p99 9 ms, max 9 ms, mean 1 ms
+gpu-host: the GPU: 23697 backboardd: 19 command buffers in 1.83 s, 49.2 ms of the GPU's time (longest 9.0); posted 17 (55 KiB): 19 render passes, 376 draws, 3 blit and 2 compute encoders, 8 dispatches
+gpu-host: calls: 23697 backboardd: 24 in 1.01 s, 419.5 ms here; 4/0:2x0.2ms 4/0x5:8x0.5ms 4/0x9:1x0.0ms 4/0x101:2x0.1ms 4/0x105:8x401.1ms 4/0x109:2x17.6ms 4/0x10c:1x0.0ms; submits by type 515:2 521:2 525:2 540:2; asleep for completions: 4/0x107:7x1010.8ms
+gpu-host: calls: 27484 CollectionsPost: 3 in 12.71 s, 0.1 ms here; 4/0x3:1x0.0ms 4/0x100:1x0.1ms 4/0x10b:1x0.0ms; asleep for completions: 4/0x107:1x12687.0ms
+gpu-host: client 13: op 4 selector 0x107 -> 0xe00002eb
+gpu-host: context 14 closed (0 queues, 0 blocks)
+gpu-host: client 13 gone (27484 CollectionsPost)
+gpu-host: client 14 opened (26332 iconservicesage)
+gpu-host: client 14: context 15 at unit 13 (1 units)
+gpu-host: calls: 23697 backboardd: 53 in 2.52 s, 16.8 ms here; 4/0:3x1.0ms 4/0x5:28x2.1ms 4/0x8:1x12.6ms 4/0x9:1x0.0ms 4/0x101:7x0.4ms 4/0x105:12x0.6ms 4/0x10c:1x0.0ms; submits by type 513:1 515:7 539:4; asleep for completions: 4/0x107:18x555.0ms
+gpu-host: surface 961: block 0x8448000 in place, 64 KiB at 0x3924000
+gpu-host: surface 962: block 0x8ec0000 in place, 32 KiB at 0x10b8000
+gpu-host: calls: 26332 iconservicesage: 58 in 1.52 s, 360.9 ms here; 4/0x3:1x0.0ms 4/0x5:1x0.0ms 4/0x100:1x0.1ms 4/0x101:9x0.5ms 4/0x102:6x8.4ms 4/0x103:1x2.5ms 4/0x105:35x347.3ms 4/0x106:1x0.0ms 4/0x109:2x2.2ms 4/0x10b:1x0.0ms; submits by type 515:1 521:2 522:4 529:8 530:6 531:12 540:2
+gpu-host: surface 964: block 0x8ec8000 in place, 64 KiB at 0x3d90000
+gpu-host: surface 965: block 0x8ed0000 in place, 16 KiB at 0xb0c000
+gpu-host: client 15 opened (27693 CollectionsPost)
+gpu-host: client 15: context 16 at unit 14 (1 units)
+gpu-host: calls: 27392 CollectionsPost: 3 in 27.44 s, 0.1 ms here; 4/0x3:1x0.0ms 4/0x100:1x0.1ms 4/0x10b:1x0.0ms; asleep for completions: 4/0x107:1x27436.9ms
+gpu-host: client 12: op 4 selector 0x107 -> 0xe00002eb
+gpu-host: context 13 closed (0 queues, 0 blocks)
+gpu-host: client 12 gone (27392 CollectionsPost)
+gpu-host: calls: 26332 iconservicesage: 60 in 2.43 s, 243.5 ms here; 4/0:3x0.5ms 4/0x5:17x1.0ms 4/0x8:4x54.3ms 4/0x9:3x0.0ms 4/0x101:3x0.1ms 4/0x102:5x16.2ms 4/0x104:1x0.1ms 4/0x105:19x164.4ms 4/0x109:2x7.0ms 4/0x10c:3x0.0ms; submits by type 513:4 521:2 526:3 530:3 531:5 540:2; asleep for completions: 4/0x107:7x1946.3ms
+gpu-host: surface 994: block 0x8448000 in place, 64 KiB at 0x390c000
+gpu-host: surface 995: block 0x8ec0000 in place, 32 KiB at 0x3920000
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26332 iconservicesage: 5 completions over a 3.1 s window, the GPU ran 0.7 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 32 ms, p99 32 ms, max 32 ms, mean 7 ms
+gpu-host: the GPU: 26332 iconservicesage: 5 command buffers in 3.14 s, 0.7 ms of the GPU's time (longest 0.3); posted 3 (0 KiB): 0 render passes, 0 draws, 0 blit and 2 compute encoders, 2 dispatches
+gpu-host: surface 997: block 0x8ec8000 in place, 32 KiB at 0x392c000
+gpu-host: surface 998: block 0x8ed0000 in place, 16 KiB at 0xb0c000
+gpu-host: calls: 26332 iconservicesage: 75 in 1.72 s, 27.9 ms here; 4/0:1x0.1ms 4/0x5:17x1.1ms 4/0x8:3x9.6ms 4/0x9:3x0.0ms 4/0x101:3x0.3ms 4/0x102:3x1.7ms 4/0x103:1x2.8ms 4/0x104:1x0.1ms 4/0x105:36x8.7ms 4/0x109:4x3.5ms 4/0x10c:3x0.0ms; submits by type 513:4 515:1 521:4 526:3 529:8 531:12 540:4; asleep for completions: 4/0x107:6x2899.1ms
+gpu-host: calls: 26332 iconservicesage: 2 in 1.18 s, 0.5 ms here; 4/0x5:1x0.1ms 4/0x8:1x0.5ms
+gpu-host: calls: 26332 iconservicesage: 2 in 1.15 s, 0.5 ms here; 4/0x101:1x0.1ms 4/0x102:1x0.5ms
+gpu-host: client 16 opened (27768 CollectionsPost)
+gpu-host: client 16: context 17 at unit 15 (1 units)
+gpu-host: surface 1024: block 0x8448000 in place, 64 KiB at 0x390c000
+gpu-host: surface 1025: block 0x8ec0000 in place, 16 KiB at 0xb0c000
+gpu-host: surface 1031: block 0x8ec8000 in place, 32 KiB at 0x392c000
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26332 iconservicesage: 3 completions over a 3.4 s window, the GPU ran 0.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 6 ms, p99 6 ms, max 6 ms, mean 2 ms
+gpu-host: the GPU: 26332 iconservicesage: 3 command buffers in 3.36 s, 0.5 ms of the GPU's time (longest 0.3); posted 4 (1 KiB): 0 render passes, 0 draws, 0 blit and 3 compute encoders, 3 dispatches
+gpu-host: surface 1032: block 0x8ed0000 in place, 16 KiB at 0x3938000
+gpu-host: calls: 26332 iconservicesage: 75 in 1.10 s, 32.9 ms here; 4/0:2x0.1ms 4/0x5:18x1.1ms 4/0x8:3x16.4ms 4/0x9:3x0.0ms 4/0x101:2x0.1ms 4/0x102:2x1.1ms 4/0x103:1x3.2ms 4/0x104:1x0.1ms 4/0x105:36x8.3ms 4/0x109:4x2.7ms 4/0x10c:3x0.0ms; submits by type 513:4 515:1 521:4 526:3 529:8 531:12 540:4; asleep for completions: 4/0x107:6x3416.7ms
+gpu-host: calls: 27693 CollectionsPost: 3 in 6.42 s, 0.0 ms here; 4/0x3:1x0.0ms 4/0x100:1x0.0ms 4/0x10b:1x0.0ms; asleep for completions: 4/0x107:1x6395.2ms
+gpu-host: client 15: op 4 selector 0x107 -> 0xe00002eb
+gpu-host: context 16 closed (0 queues, 0 blocks)
+gpu-host: client 15 gone (27693 CollectionsPost)
+gpu-host: surface 1058: block 0x8448000 in place, 64 KiB at 0x390c000
+gpu-host: surface 1059: block 0x8ec0000 in place, 16 KiB at 0x392c000
+gpu-host: surface 1061: block 0x8ec8000 in place, 64 KiB at 0x3d90000
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26332 iconservicesage: 3 completions over a 1.9 s window, the GPU ran 0.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 4 ms, p99 4 ms, max 4 ms, mean 1 ms
+gpu-host: the GPU: 26332 iconservicesage: 3 command buffers in 1.86 s, 0.4 ms of the GPU's time (longest 0.2); posted 2 (0 KiB): 0 render passes, 0 draws, 0 blit and 1 compute encoders, 1 dispatches
+gpu-host: calls: 26332 iconservicesage: 43 in 1.02 s, 12.3 ms here; 4/0:1x0.1ms 4/0x5:5x0.3ms 4/0x8:1x0.6ms 4/0x9:1x0.0ms 4/0x101:2x0.1ms 4/0x103:1x2.9ms 4/0x105:28x5.8ms 4/0x109:3x2.5ms 4/0x10c:1x0.0ms; submits by type 521:3 526:2 529:8 531:12 540:3; asleep for completions: 4/0x107:2x1792.8ms
+gpu-host: surface 1062: block 0x8ed0000 in place, 16 KiB at 0x3934000
+gpu-host: calls: 26332 iconservicesage: 33 in 1.42 s, 15.0 ms here; 4/0:2x0.1ms 4/0x5:11x0.6ms 4/0x8:4x11.3ms 4/0x9:2x0.0ms 4/0x101:1x0.1ms 4/0x102:2x0.8ms 4/0x104:1x0.1ms 4/0x105:7x1.1ms 4/0x109:1x0.8ms 4/0x10c:2x0.0ms; submits by type 513:4 521:1 526:1 540:1; asleep for completions: 4/0x107:4x62.7ms
+gpu-host: surface 1068: block 0x8448000 in place, 64 KiB at 0x390c000
+gpu-host: surface 1070: block 0x8ec0000 in place, 32 KiB at 0x3934000
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26332 iconservicesage: 3 completions over a 1.6 s window, the GPU ran 0.4 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 0 ms, p99 0 ms, max 0 ms, mean 0 ms
+gpu-host: the GPU: 26332 iconservicesage: 3 command buffers in 1.53 s, 0.4 ms of the GPU's time (longest 0.2); posted 3 (0 KiB): 0 render passes, 0 draws, 0 blit and 2 compute encoders, 2 dispatches
+gpu-host: surface 1072: block 0x8ec8000 in place, 64 KiB at 0x3d90000
+gpu-host: surface 1073: block 0x8ed0000 in place, 16 KiB at 0x3da4000
+gpu-host: calls: 26332 iconservicesage: 72 in 1.09 s, 30.2 ms here; 4/0:3x0.2ms 4/0x5:16x0.9ms 4/0x8:3x9.4ms 4/0x9:3x0.0ms 4/0x101:1x0.0ms 4/0x102:2x0.9ms 4/0x103:1x4.6ms 4/0x104:1x0.1ms 4/0x105:35x6.7ms 4/0x109:4x7.3ms 4/0x10c:3x0.0ms; submits by type 513:4 521:4 526:3 529:8 531:12 540:4; asleep for completions: 4/0x107:7x1597.2ms
+gpu-host: calls: 23697 backboardd: 18 in 13.43 s, 28.6 ms here; 4/0x5:8x0.4ms 4/0x102:9x27.3ms 4/0x105:1x0.9ms; submits by type 536:1
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 10 completions over a 16.0 s window, the GPU ran 29.3 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 1 ms, p99 1 ms, max 1 ms, mean 0 ms
+gpu-host: the GPU: 23697 backboardd: 10 command buffers in 15.95 s, 29.3 ms of the GPU's time (longest 24.1); posted 10 (10 KiB): 6 render passes, 29 draws, 9 blit and 1 compute encoders, 3 dispatches
+gpu-host: calls: 26332 iconservicesage: 2 in 1.10 s, 0.7 ms here; 4/0x5:1x0.1ms 4/0x8:1x0.6ms
+gpu-host: calls: 23697 backboardd: 25 in 1.07 s, 992.6 ms here; 4/0x5:14x1.4ms 4/0x105:11x991.2ms; submits by type 522:1 525:5 536:4 539:1; asleep for completions: 4/0x107:10x15493.1ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 6 completions over a 1.3 s window, the GPU ran 1.2 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 8 ms, p99 8 ms, max 8 ms, mean 3 ms
+gpu-host: the GPU: 23697 backboardd: 6 command buffers in 1.32 s, 1.2 ms of the GPU's time (longest 0.6); posted 9 (24 KiB): 13 render passes, 113 draws, 8 blit and 2 compute encoders, 9 dispatches
+gpu-host: the display: 15 frames to the app in 19.15 s (15 presents asked, 15 released, 0 dropped, 0 waits for release, 2 held)
+gpu-host: calls: 23697 backboardd: 24 in 1.02 s, 371.4 ms here; 4/0x5:15x0.9ms 4/0x8:1x7.7ms 4/0x9:1x0.0ms 4/0x105:6x362.7ms 4/0x10c:1x0.0ms; submits by type 513:1 525:1 536:2 539:2; asleep for completions: 4/0x107:5x1305.3ms
+gpu-host: calls: 27768 CollectionsPost: 3 in 7.95 s, 0.1 ms here; 4/0x3:1x0.0ms 4/0x100:1x0.1ms 4/0x10b:1x0.0ms; asleep for completions: 4/0x107:1x7948.3ms
+gpu-host: client 16: op 4 selector 0x107 -> 0xe00002eb
+gpu-host: context 17 closed (0 queues, 0 blocks)
+gpu-host: client 16 gone (27768 CollectionsPost)
+gpu-host: the display: the app has no surface
+gpu-host: calls: 23697 backboardd: 3 in 1.42 s, 1243.5 ms here; 4/0x5:1x0.1ms 4/0x105:2x1243.4ms; submits by type 525:2
+gpu-host: the display lets go of surface 2: the app shows nothing
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 4 completions over a 2.3 s window, the GPU ran 28.8 ms of them, each seen this long after the GPU ended it: p50 7 ms, p95 59 ms, p99 59 ms, max 59 ms, mean 19 ms
+gpu-host: the GPU: 23697 backboardd: 4 command buffers in 2.32 s, 28.8 ms of the GPU's time (longest 14.0); posted 17 (28 KiB): 14 render passes, 127 draws, 16 blit and 2 compute encoders, 9 dispatches
+gpu-host: client 17 opened (27836 CollectionsPost)
+gpu-host: client 17: context 18 at unit 16 (1 units)
+gpu-host: calls: 23697 backboardd: 115 in 1.01 s, 86.0 ms here; 4/0:8x0.7ms 4/0x5:70x5.8ms 4/0x9:15x0.1ms 4/0x105:7x79.3ms 4/0x10c:15x0.1ms; submits by type 526:2 536:1 539:4; asleep for completions: 4/0x107:47x3061.5ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 35 completions over a 1.0 s window, the GPU ran 87.8 ms of them, each seen this long after the GPU ended it: p50 9 ms, p95 59 ms, p99 211 ms, max 211 ms, mean 19 ms
+gpu-host: the GPU: 23697 backboardd: 35 command buffers in 1.04 s, 87.8 ms of the GPU's time (longest 14.6); posted 19 (187 KiB): 119 render passes, 844 draws, 1 blit and 17 compute encoders, 39 dispatches
+gpu-host: calls: 26332 iconservicesage: 2 in 5.00 s, 1.7 ms here; 4/0x101:1x0.1ms 4/0x102:1x1.6ms
+gpu-host: surface 1109: block 0x8448000 in place, 128 KiB at 0x3d90000
+gpu-host: surface 1110: block 0x8520000 in place, 32 KiB at 0x390c000
+gpu-host: surface 1111: block 0x8ec0000 in place, 64 KiB at 0x64dc000
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 26332 iconservicesage: 3 completions over a 7.5 s window, the GPU ran 0.5 ms of them, each seen this long after the GPU ended it: p50 0 ms, p95 6 ms, p99 6 ms, max 6 ms, mean 2 ms
+gpu-host: the GPU: 26332 iconservicesage: 3 command buffers in 7.43 s, 0.5 ms of the GPU's time (longest 0.2); posted 4 (1 KiB): 0 render passes, 0 draws, 0 blit and 3 compute encoders, 3 dispatches
+gpu-host: surface 1112: block 0x8ec8000 in place, 16 KiB at 0x3918000
+gpu-host: calls: 23697 backboardd: 16 in 1.22 s, 228.8 ms here; 4/0:1x0.1ms 4/0x5:8x0.7ms 4/0x9:4x0.0ms 4/0x105:1x228.0ms 4/0x10c:2x0.0ms; submits by type 525:1; asleep for completions: 4/0x107:11x155.3ms
+gpu-host: delivery (an upper bound: a buffer split between encoders counts its later parts): 23697 backboardd: 1 completions over a 1.1 s window, the GPU ran 5.3 ms of them, each seen this long after the GPU ended it: p50 5 ms, p95 5 ms, p99 5 ms, max 5 ms, mean 5 ms

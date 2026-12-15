@@ -1,0 +1,567 @@
+--------- beginning of crash
+12-15 18:32:53.200 14392 14400 F libc    : FORTIFY: pthread_mutex_lock called on a destroyed mutex (0x60c1230d98)
+12-15 18:32:53.202 14392 14400 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 14400 (display-link), pid 14392 (binder:14392_2)
+--------- beginning of system
+12-15 19:34:47.637  9450  9450 E ActivityThread: Activity dev.idroid.panel.MainActivity has leaked IntentReceiver android.hardware.SystemSensorManager$4@34e5200 that was originally registered here. Are you missing a call to unregisterReceiver()?
+12-15 19:34:47.637  9450  9450 E ActivityThread: android.app.IntentReceiverLeaked: Activity dev.idroid.panel.MainActivity has leaked IntentReceiver android.hardware.SystemSensorManager$4@34e5200 that was originally registered here. Are you missing a call to unregisterReceiver()?
+12-15 19:34:47.637  9450  9450 E ActivityThread: 	at android.app.LoadedApk$ReceiverDispatcher.<init>(LoadedApk.java:1928)
+12-15 19:34:47.637  9450  9450 E ActivityThread: 	at android.app.LoadedApk.getReceiverDispatcher(LoadedApk.java:1667)
+12-15 19:34:47.637  9450  9450 E ActivityThread: 	at android.app.ContextImpl.registerReceiverInternal(ContextImpl.java:2016)
+12-15 19:34:47.637  9450  9450 E ActivityThread: 	at android.app.ContextImpl.registerReceiver(ContextImpl.java:1975)
+12-15 19:34:47.637  9450  9450 E ActivityThread: 	at android.app.ContextImpl.registerReceiver(ContextImpl.java:1962)
+12-15 19:34:47.637  9450  9450 E ActivityThread: 	at android.content.ContextWrapper.registerReceiver(ContextWrapper.java:784)
+12-15 19:34:47.637  9450  9450 E ActivityThread: 	at android.hardware.SystemSensorManager.setupOpsModeBroadcastReceiver(SystemSensorManager.java:1389)
+12-15 19:34:47.637  9450  9450 E ActivityThread: 	at android.hardware.SystemSensorManager.registerListenerImpl(SystemSensorManager.java:352)
+12-15 19:34:47.637  9450  9450 E ActivityThread: 	at android.hardware.SensorManager.registerListener(SensorManager.java:878)
+12-15 19:34:47.637  9450  9450 E ActivityThread: 	at dev.idroid.panel.MotionSensors.rate(MotionSensors.java:97)
+12-15 19:34:47.637  9450  9450 E ActivityThread: 	at dev.idroid.panel.PanelLink.readLoop(PanelLink.java:318)
+12-15 19:34:47.637  9450  9450 E ActivityThread: 	at dev.idroid.panel.PanelLink.$r8$lambda$bJH5PGlyF8QNxwNEdNsj7VFhJGg(Unknown Source:0)
+12-15 19:34:47.637  9450  9450 E ActivityThread: 	at dev.idroid.panel.PanelLink$0.run(D8$$SyntheticClass:0)
+12-15 19:34:47.637  9450  9450 E ActivityThread: 	at java.lang.Thread.run(Thread.java:1564)
+12-15 19:34:57.967 22537 22537 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 19:34:58.210 22537 22537 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 19:34:58.220 22537 23330 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-15 19:34:58.255 22537 22537 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 19:34:59.263 22537 22537 D ViewRootImpl: setView appearance:0 dev.idroid.panel/dev.idroid.panel.SettingsActivity
+12-15 19:35:00.277 22537 23372 D MbrainDebugManagerImpl: getService failed
+12-15 19:35:08.845 22537 22537 D ViewRootImpl: setView appearance:0 dev.idroid.panel/dev.idroid.panel.SettingsActivity
+12-15 19:35:16.640 22537 22537 D ViewRootImpl: setView appearance:0 dev.idroid.panel/dev.idroid.panel.SettingsActivity
+12-15 19:35:20.142 22537 22537 D ViewRootImpl: setView appearance:0 dev.idroid.panel/dev.idroid.panel.SettingsActivity
+12-15 19:35:24.233 23061 23061 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 19:35:24.277 23061 23061 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 19:35:24.282 23061 23468 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-15 19:35:24.287 23061 23061 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 19:35:24.752 23061 23061 D InsetsController: Setting requestedVisibleTypes to -528 (was -9)
+12-15 19:35:24.753 23061 23061 D ViewRootImpl: setView appearance:0 dev.idroid.panel/dev.idroid.panel.MainActivity
+12-15 19:35:24.919 23061 23527 D MbrainDebugManagerImpl: getService failed
+12-15 19:35:27.761 23061 23497 W HeartRateOximetryLiceFactory: HeartRateOximetryLice is not supported
+12-15 19:35:27.762 23061 23497 D EngineManager: [trustedPrefixes] start ,isPreinstalledPath is false,prefix is com.transsion.,sourceDir is /data/app/~~01CRboD5UeoVyO8_yBGa1w==/dev.idroid.panel-JqrWZ5linNCdc8X2Np4nyg==/base.apk,packageName.startsWith(prefix) is false,packageName is dev.idroid.panel
+12-15 19:35:27.762 23061 23497 D EngineManager: [trustedPrefixes] start ,isPreinstalledPath is false,prefix is tech.palm.,sourceDir is /data/app/~~01CRboD5UeoVyO8_yBGa1w==/dev.idroid.panel-JqrWZ5linNCdc8X2Np4nyg==/base.apk,packageName.startsWith(prefix) is false,packageName is dev.idroid.panel
+12-15 19:35:27.762 23061 23497 D EngineManager: [trustedPrefixes] start ,isPreinstalledPath is false,prefix is com.mediatek.,sourceDir is /data/app/~~01CRboD5UeoVyO8_yBGa1w==/dev.idroid.panel-JqrWZ5linNCdc8X2Np4nyg==/base.apk,packageName.startsWith(prefix) is false,packageName is dev.idroid.panel
+12-15 19:35:27.762 23061 23497 D EngineManager: [trustedPrefixes] start ,isPreinstalledPath is false,prefix is com.android.,sourceDir is /data/app/~~01CRboD5UeoVyO8_yBGa1w==/dev.idroid.panel-JqrWZ5linNCdc8X2Np4nyg==/base.apk,packageName.startsWith(prefix) is false,packageName is dev.idroid.panel
+12-15 19:35:27.763 23061 23497 D EngineManager: [trustedPrefixes] start ,isPreinstalledPath is false,prefix is com.google.,sourceDir is /data/app/~~01CRboD5UeoVyO8_yBGa1w==/dev.idroid.panel-JqrWZ5linNCdc8X2Np4nyg==/base.apk,packageName.startsWith(prefix) is false,packageName is dev.idroid.panel
+12-15 19:35:27.763 23061 23497 D EngineManager: [trustedPrefixes] start ,isPreinstalledPath is false,prefix is android.,sourceDir is /data/app/~~01CRboD5UeoVyO8_yBGa1w==/dev.idroid.panel-JqrWZ5linNCdc8X2Np4nyg==/base.apk,packageName.startsWith(prefix) is false,packageName is dev.idroid.panel
+12-15 19:35:27.776 23061 23497 D EngineManager: No trust condition matched. This is considered a third-party app.
+12-15 19:35:41.319 23061 23622 D os.confront: updateOpsMode -> package = dev.idroid.panel ,opsMode = 0
+12-15 19:37:26.269 23061 23622 D os.confront: updateOpsMode -> package = dev.idroid.panel ,opsMode = 0
+12-15 19:37:36.104 23061 23622 D os.confront: updateOpsMode -> package = dev.idroid.panel ,opsMode = 0
+12-15 19:37:36.928 23061 23622 D os.confront: updateOpsMode -> package = dev.idroid.panel ,opsMode = 0
+12-15 19:37:49.844 23061 23622 D os.confront: updateOpsMode -> package = dev.idroid.panel ,opsMode = 0
+12-15 19:37:50.227 23061 23622 D os.confront: updateOpsMode -> package = dev.idroid.panel ,opsMode = 0
+12-15 19:37:56.143 23061 23622 D os.confront: updateOpsMode -> package = dev.idroid.panel ,opsMode = 0
+12-15 19:37:56.194 23061 23622 D os.confront: updateOpsMode -> package = dev.idroid.panel ,opsMode = 0
+12-15 19:37:56.913 23061 23622 D os.confront: updateOpsMode -> package = dev.idroid.panel ,opsMode = 0
+--------- beginning of main
+12-15 19:38:00.341 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:00.342 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:00.343 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:00.343 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:00.344 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:01.426 23061 23622 D SensorManager: registerListenerImpl sensor={Sensor name="ACCELEROMETER", vendor="icm42631_acc", version=1, type=1, maxRange=78.453606, resolution=0.0012, power=0.001, minDelay=5000} pid=23061 uid=10372 pkgname=dev.idroid.panel listener=dev.idroid.panel.MotionSensors@a4da377
+12-15 19:38:01.426 23061 23622 E SensorManager: start observe ops mode change for app dev.idroid.panel ,sensor = 1
+12-15 19:38:01.438 23061 23622 D os.confront: updateOpsMode -> package = dev.idroid.panel ,opsMode = 0
+12-15 19:38:03.171 23061 23622 D SensorManager: unregisterListenerImpl pid=23061 uid=10372 sensor={Sensor name="ACCELEROMETER", vendor="icm42631_acc", version=1, type=1, maxRange=78.453606, resolution=0.0012, power=0.001, minDelay=5000} pkgName=dev.idroid.panel listener=dev.idroid.panel.MotionSensors@a4da377
+12-15 19:38:03.223 23061 23622 D SensorManager: registerListenerImpl sensor={Sensor name="ACCELEROMETER", vendor="icm42631_acc", version=1, type=1, maxRange=78.453606, resolution=0.0012, power=0.001, minDelay=5000} pid=23061 uid=10372 pkgname=dev.idroid.panel listener=dev.idroid.panel.MotionSensors@a4da377
+12-15 19:38:03.223 23061 23622 E SensorManager: start observe ops mode change for app dev.idroid.panel ,sensor = 1
+12-15 19:38:03.226 23061 23622 D os.confront: updateOpsMode -> package = dev.idroid.panel ,opsMode = 0
+12-15 19:38:06.761 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:06.761 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:06.762 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:06.762 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:06.763 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:08.811 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:08.812 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:08.812 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:08.813 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:08.813 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:10.855 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:10.856 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:10.857 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:10.857 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:10.858 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:17.109 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:17.110 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:17.111 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:17.113 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:17.114 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:19.130 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:19.134 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:19.135 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:19.135 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:19.137 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:21.215 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:21.216 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:21.217 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:21.218 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:21.218 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:23.230 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:23.232 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:23.234 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:23.236 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:23.237 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:27.315 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:27.315 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:27.316 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:27.317 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:27.317 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:29.458 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:29.459 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:29.460 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:29.460 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:29.461 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:30.031 23061 23061 I VRI[MainActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=401.25, y[0]=1737.75, rawx[0]=401.25, rawy[0]=1737.75, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=12044308, downTime=12044308, deviceId=5, source=0x1002, displayId=0, eventId=123859264 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 19:38:30.171 23061 23061 I VRI[MainActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=401.25, y[0]=1737.75, rawx[0]=401.25, rawy[0]=1737.75, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=12044466, downTime=12044308, deviceId=5, source=0x1002, displayId=0, eventId=714184569 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 19:38:31.186 23061 23622 D SensorManager: unregisterListenerImpl pid=23061 uid=10372 sensor={Sensor name="ACCELEROMETER", vendor="icm42631_acc", version=1, type=1, maxRange=78.453606, resolution=0.0012, power=0.001, minDelay=5000} pkgName=dev.idroid.panel listener=dev.idroid.panel.MotionSensors@a4da377
+12-15 19:38:31.211 23061 23622 D SensorManager: registerListenerImpl sensor={Sensor name="ACCELEROMETER", vendor="icm42631_acc", version=1, type=1, maxRange=78.453606, resolution=0.0012, power=0.001, minDelay=5000} pid=23061 uid=10372 pkgname=dev.idroid.panel listener=dev.idroid.panel.MotionSensors@a4da377
+12-15 19:38:31.212 23061 23622 E SensorManager: start observe ops mode change for app dev.idroid.panel ,sensor = 1
+12-15 19:38:31.214 23061 23622 D os.confront: updateOpsMode -> package = dev.idroid.panel ,opsMode = 0
+12-15 19:38:31.658 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:31.659 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:31.659 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:31.660 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:31.661 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:32.132 23061 23622 D SensorManager: unregisterListenerImpl pid=23061 uid=10372 sensor={Sensor name="ACCELEROMETER", vendor="icm42631_acc", version=1, type=1, maxRange=78.453606, resolution=0.0012, power=0.001, minDelay=5000} pkgName=dev.idroid.panel listener=dev.idroid.panel.MotionSensors@a4da377
+12-15 19:38:41.488 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:41.497 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:41.498 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:41.498 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:41.499 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:43.520 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:43.521 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:43.521 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:43.522 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:43.522 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:47.614 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:47.615 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:47.616 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:47.616 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:47.616 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:51.826 23061 23622 D SensorManager: unregisterListenerImpl pid=23061 uid=10372 sensor=NULL pkgName=dev.idroid.panel listener=dev.idroid.panel.MotionSensors$2@157b84d
+12-15 19:38:53.991 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:53.992 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:53.992 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:53.993 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:38:53.993 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:39:12.418 23061 23061 I VRI[MainActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=808.0, y[0]=2118.875, rawx[0]=808.0, rawy[0]=2118.875, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=12086705, downTime=12086705, deviceId=5, source=0x1002, displayId=0, eventId=813831667 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 19:39:12.609 23061 27384 I PowerHalMgrImpl: perfLockAcq is supported. 
+12-15 19:39:12.628 23061 27384 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 19:39:12.632 23061 23061 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 19:39:12.637 23061 27384 E ev.idroid.panel: legacy_receive_flag: 0
+12-15 19:39:12.637 23061 27384 D ev.idroid.panel: /proc/perfmgr_sbe/sbe_ioctl not exists: No such file or directory
+12-15 19:39:12.637 23061 23061 E ev.idroid.panel: legacy_receive_flag: 0
+12-15 19:39:12.698 23061 27384 I PowerHalMgrImpl: hdl:6962, pid:23061 
+12-15 19:39:13.028 23061 23061 I VRI[MainActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=867.5625, y[0]=1443.0, rawx[0]=867.5625, rawy[0]=1443.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=12087322, downTime=12086705, deviceId=5, source=0x1002, displayId=0, eventId=387261982 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 26
+12-15 19:39:13.029 23061 23061 I ScrollIdentify: on fling
+12-15 19:39:13.328 23061 23455 I ev.idroid.panel: Background concurrent mark compact GC freed 2624KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 2706KB/5413KB, paused 1.319ms,4.716ms total 309.460ms
+12-15 19:39:13.337 23061 23061 I VRI[MainActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=829.5, y[0]=2010.625, rawx[0]=829.5, rawy[0]=2010.625, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=12087632, downTime=12087632, deviceId=5, source=0x1002, displayId=0, eventId=788630660 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 19:39:13.430 23061 27384 I PowerHalMgrImpl: hdl:6966, pid:23061 
+12-15 19:39:13.470 23061 23061 I VRI[MainActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=859.875, y[0]=1462.625, rawx[0]=859.875, rawy[0]=1462.625, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=12087763, downTime=12087632, deviceId=5, source=0x1002, displayId=0, eventId=113302630 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 7
+12-15 19:39:13.474 23061 23061 I ScrollIdentify: on fling
+12-15 19:39:14.213 23061 23061 I VRI[MainActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=652.25, y[0]=2398.5, rawx[0]=652.25, rawy[0]=2398.5, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=12088303, downTime=12088303, deviceId=5, source=0x1002, displayId=0, eventId=219871516 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 19:39:14.217 23061 23061 I VRI[MainActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=678.125, y[0]=1988.5, rawx[0]=678.125, rawy[0]=1988.5, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=12088508, downTime=12088303, deviceId=5, source=0x1002, displayId=0, eventId=241431951 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 19:39:15.262 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:39:15.267 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:39:15.270 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:39:15.281 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:39:15.285 23565 24662 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 19:39:16.907 23061 23468 E BufferQueueProducer: [3f7cea6 SurfaceView[dev.idroid.panel/dev.idroid.panel.MainActivity]#1(BLAST Consumer)1](id:5a1500000001,api:0,p:-1,c:23061) disconnect: not connected (req=1)
+12-15 19:39:16.908 23061 23468 W libEGL  : EGLNativeWindowType 0xb400006ff4437a60 disconnect failed
+12-15 19:39:16.919 23061 23061 D BLASTBufferQueue: [3f7cea6 SurfaceView[dev.idroid.panel/dev.idroid.panel.MainActivity]#1](f:0,a:3) destructor()
+12-15 19:39:16.919 23061 23061 D BufferQueueConsumer: [3f7cea6 SurfaceView[dev.idroid.panel/dev.idroid.panel.MainActivity]#1(BLAST Consumer)1](id:5a1500000001,api:0,p:-1,c:23061) disconnect
+12-15 19:39:17.055 23061 23061 I iDroidCamera: paused, no stream
+12-15 19:39:17.097 23061 23622 D SensorManager: unregisterListenerImpl pid=23061 uid=10372 sensor=NULL pkgName=dev.idroid.panel listener=dev.idroid.panel.MotionSensors@a4da377
+12-15 19:39:17.097 23061 23622 D SensorManager: unregisterListenerImpl pid=23061 uid=10372 sensor=NULL pkgName=dev.idroid.panel listener=dev.idroid.panel.MotionSensors$2@157b84d
+12-15 19:39:17.097 23061 23622 D SensorManager: unregisterListenerImpl pid=23061 uid=10372 sensor=NULL pkgName=dev.idroid.panel listener=dev.idroid.panel.MotionSensors$3@50f1f02
+12-15 19:39:17.118 23061 23624 I AudioTrack: stop(160): 0xb400006ff44651c0, prior state:STATE_STOPPED, packageName: dev.idroid.panel
+12-15 19:39:17.125 23061 23061 D SensorManager: unregisterListenerImpl pid=23061 uid=10372 sensor=NULL pkgName=dev.idroid.panel listener=dev.idroid.panel.MotionSensors@a4da377
+12-15 19:39:17.125 23061 23061 D SensorManager: unregisterListenerImpl pid=23061 uid=10372 sensor=NULL pkgName=dev.idroid.panel listener=dev.idroid.panel.MotionSensors$2@157b84d
+12-15 19:39:17.125 23061 23061 D SensorManager: unregisterListenerImpl pid=23061 uid=10372 sensor=NULL pkgName=dev.idroid.panel listener=dev.idroid.panel.MotionSensors$3@50f1f02
+12-15 19:39:17.136 23061 23624 D AudioTrack: ~AudioTrack(160): 0xb400006ff44651c0
+12-15 19:39:17.144 23061 23624 I AudioTrack: stop(160): 0xb400006ff44651c0, prior state:STATE_STOPPED, packageName: dev.idroid.panel
+12-15 19:39:17.144 23061 23624 D AudioTrackShared: this(0xb400006f3440ac70), mCblk(0x71a6f30000), front(0), mIsOut 1, interrupt() FUTEX_WAKE
+12-15 19:39:17.178 23061 23468 D BLASTBufferQueue: [VRI[MainActivity]#0](f:0,a:3) destructor()
+12-15 19:39:17.178 23061 23468 D BufferQueueConsumer: [VRI[MainActivity]#0(BLAST Consumer)0](id:5a1500000000,api:0,p:-1,c:23061) disconnect
+12-15 19:39:25.017 23382 23382 I ev.idroid.panel: Late-enabling -Xcheck:jni
+12-15 19:39:25.066 23382 23382 I ev.idroid.panel: Using CollectorTypeCMC GC.
+12-15 19:39:25.079 23382 23382 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-15 19:39:25.088 23382 27971 W System  : ClassLoader referenced unknown path: /system/framework/transsion_scaler.jar
+12-15 19:39:25.089 23382 27971 E SurfaceFactory: getInstance: java.lang.ClassNotFoundException: com.transsion.rt.SurfaceFactoryImpl
+12-15 19:39:25.089 23382 27971 I SurfaceFactory: [static] sSurfaceFactory = com.transsion.scaler.view.SurfaceFactory@d9af868
+12-15 19:39:25.135 23382 23382 D nativeloader: Configuring clns-9 for other apk /data/app/~~01CRboD5UeoVyO8_yBGa1w==/dev.idroid.panel-JqrWZ5linNCdc8X2Np4nyg==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~01CRboD5UeoVyO8_yBGa1w==/dev.idroid.panel-JqrWZ5linNCdc8X2Np4nyg==/lib/arm64:/data/app/~~01CRboD5UeoVyO8_yBGa1w==/dev.idroid.panel-JqrWZ5linNCdc8X2Np4nyg==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/dev.idroid.panel
+12-15 19:39:25.145 23382 23382 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 19:39:25.145 23382 23382 I ev.idroid.panel: AssetManager2(0xb400006fa43fc198) locale list changing from [] to [en-US]
+12-15 19:39:25.151 23382 23382 V GraphicsEnvironment: Currently set values for:
+12-15 19:39:25.151 23382 23382 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-15 19:39:25.151 23382 23382 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-15 19:39:25.151 23382 23382 V GraphicsEnvironment: dev.idroid.panel is not listed in per-application setting
+12-15 19:39:25.154 23382 23382 V GraphicsEnvironment: ANGLE allowlist from config: 
+12-15 19:39:25.154 23382 23382 V GraphicsEnvironment: dev.idroid.panel is not listed in ANGLE allowlist or settings, returning default
+12-15 19:39:25.154 23382 23382 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-15 19:39:25.157 23382 23382 I SmartGC : SmartGC disable
+12-15 19:39:25.158 23382 23382 I LoadedApk: No resource references to update in package com.transsion.thub.res
+12-15 19:39:25.159 23382 23382 I LoadedApk: No resource references to update in package com.transsion.theme.icon
+12-15 19:39:25.159 23382 23382 I LoadedApk: No resource references to update in package com.transsionui
+12-15 19:39:26.378 23382 23382 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 19:39:26.381 23382 27977 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-15 19:39:26.383 23382 27977 D libMEOW : meow new tls: 0xb400007094459080
+12-15 19:39:26.388 23382 23382 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 19:39:26.388 23382 23382 I ev.idroid.panel: AssetManager2(0xb400006fa43f95d8) locale list changing from [] to [en-US]
+12-15 19:39:26.389 23382 27977 D libMEOW : meow reload base cfg path: na
+12-15 19:39:26.389 23382 27977 D libMEOW : meow reload overlay cfg path: na
+12-15 19:39:26.394 23382 27977 W QT      : qt_process_init() called
+12-15 19:39:26.395 23382 27977 W QT      : Support!!
+12-15 19:39:26.404 23382 27977 I libMEOW_gift: open /data/performance/gift/arc.ini
+12-15 19:39:26.404 23382 27977 D libMEOW : applied 1 plugins for [dev.idroid.panel]:
+12-15 19:39:26.404 23382 27977 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb4000070e43ed010
+12-15 19:39:26.404 23382 27977 D libMEOW : rebuild call chain: 0xb400007094469090
+12-15 19:39:26.407 23382 23382 D ActivityThread: ++ activityComponent:dev.idroid.panel/dev.idroid.panel.SettingsActivity counts:1 ALEAK_CLEAR_SUPPORT:true
+12-15 19:39:26.424 23382 23382 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-15 19:39:26.510 23382 23382 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+12-15 19:39:26.513 23382 23382 D os.SingleLiceFactory: instance successfully. com.transsion.widget.floatingtoolbar.stable.Lice@217761 from com.android.internal.IInternalViewLice
+12-15 19:39:26.513 23382 23382 D os.SingleLice: instance successfully. com.transsion.whitenavigation.v1.WhiteNavigationLice@6a59286 from com.transsion.whitenavigation.WhiteNavigationLiceFactory
+12-15 19:39:26.513 23382 23382 D os.SingleLiceFactory: instance successfully. com.transsion.whitenavigation.v1.WhiteNavigationLice@6a59286 from com.android.internal.IInternalViewLice
+12-15 19:39:26.513 23382 23382 D os.SingleLice: instance successfully. com.transsion.lightstatusbar.LightStatusbarLice@c86747 from com.transsion.lightstatusbar.LightStatusbarLiceFactory
+12-15 19:39:26.513 23382 23382 D os.SingleLiceFactory: instance successfully. com.transsion.lightstatusbar.LightStatusbarLice@c86747 from com.android.internal.IInternalViewLice
+12-15 19:39:26.514 23382 23382 D os.SingleLice: instance successfully. com.transsion.screenshothelper.v1.ScreenShotHelperImplLice@cb5cb74 from com.transsion.screenshothelper.ScreenShotHelperImplLiceFactory
+12-15 19:39:26.514 23382 23382 D os.SingleLiceFactory: instance successfully. com.transsion.screenshothelper.v1.ScreenShotHelperImplLice@cb5cb74 from com.android.internal.IInternalViewLice
+12-15 19:39:26.514 23382 23382 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@d1d289d instead of com.transsion.flamboyant.FlamboyantLiceFactory  from com.android.internal.IInternalViewLice
+12-15 19:39:26.514 23382 23382 D os.LiceInfo: instance successfully. com.transsion.internal.InternalViewLice@e385112 from com.android.internal.IInternalViewLice
+12-15 19:39:26.782 23382 27970 D ActivityThreadLice: received OSMessage 110001
+12-15 19:39:26.783 23382 27970 D ActivityThreadLice: send OSMessage 110001 to [-1]
+12-15 19:39:26.784 23382 23382 E RianixiaAio: onTaskStackChanged Hook REACHED!
+12-15 19:39:26.785 23382 27970 D OSServiceManager: update local os service os.activity from null to android.os.BinderProxy@497d785
+12-15 19:39:26.817 23382 23382 W OemPorts10TUtils: No PKGNAMES for profile default
+12-15 19:39:26.822 23382 23382 W OemPorts10TUtils: No PKGNAMES for profile performance
+12-15 19:39:26.825 23382 23382 E RianixiaAio: AioThermalBridge.setMode called with: default
+12-15 19:39:26.827 23382 23382 E ServiceManager: error in isDeclared
+12-15 19:39:26.827 23382 23382 E ServiceManager: java.lang.SecurityException: SELinux denied for service.
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3356)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.os.Parcel.createException(Parcel.java:3340)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.os.Parcel.readException(Parcel.java:3323)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.os.Parcel.readException(Parcel.java:3265)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.os.IServiceManager$Stub$Proxy.isDeclared(IServiceManager.java:656)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.os.ServiceManagerProxy.isDeclared(ServiceManagerNative.java:104)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.os.ServiceManager.isDeclared(ServiceManager.java:297)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.os.ServiceManager.waitForDeclaredService(ServiceManager.java:353)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at com.android.internal.util.danda.AioThermalBridge.setMode(Unknown Source:50)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at com.android.internal.util.danda.OemPorts10TUtils.onTaskStackChanged(Unknown Source:420)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.app.Instrumentation.callActivityOnResume(Unknown Source:0)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.app.Activity.performResume(Activity.java:9348)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.app.ActivityThread.performResumeActivity(ActivityThread.java:5821)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.app.ActivityThread.handleResumeActivity(ActivityThread.java:5882)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.app.servertransaction.ResumeActivityItem.execute(ResumeActivityItem.java:90)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.app.servertransaction.ActivityTransactionItem.execute(ActivityTransactionItem.java:63)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.app.servertransaction.TransactionExecutor.executeLifecycleItem(TransactionExecutor.java:169)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:101)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:80)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2957)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.os.Looper.loopOnce(Looper.java:331)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.os.Looper.loop(Looper.java:440)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at android.app.ActivityThread.main(ActivityThread.java:9396)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:629)
+12-15 19:39:26.827 23382 23382 E ServiceManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1024)
+12-15 19:39:26.827 23382 23382 E RianixiaAio: Failed to find AIO daemon (waitForDeclaredService returned null)
+12-15 19:39:26.832 23382 23382 I TranVersion: TranVersion static initializer: default = 36.4.7.1
+12-15 19:39:26.832 23382 23382 I TranVersion:  debug = false, debug_version = 36.4.7.1
+12-15 19:39:26.833 23382 23382 W libc    : Access denied finding property "qemu.hw.mainkeys"
+12-15 19:39:26.848 23382 23382 D nativeloader: Load libpowerhalwrap_jni.so using system ns (caller=/system_ext/framework/mediatek-framework.jar): ok
+12-15 19:39:26.848 23382 23382 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 19:39:26.848 23382 23382 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 19:39:26.849 23382 23382 I M-ProMotion: M-ProMotion is disabled
+12-15 19:39:26.853 23382 27994 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 19:39:26.855 23382 23382 D os.SingleLiceFactory: instance successfully. com.transsion.widget.floatingtoolbar.stable.Lice@217761 from android.view.inputmethod.IRemoteInputConnectionImplLice
+12-15 19:39:26.855 23382 23382 D os.LiceInfo: instance successfully. com.transsion.view.inputmethod.RemoteInputConnectionImplLice@23e723d from android.view.inputmethod.IRemoteInputConnectionImplLice
+12-15 19:39:26.881 23382 23382 D os.SingleLiceFactory: instance successfully. com.transsion.displaycutout.stable.Lice@7ca0d8a from android.view.IViewRootImplLice
+12-15 19:39:26.881 23382 23382 W os.SingleLiceFactory: instance failed. com.transsion.triplefingerscreenshot.TripleFingerScreenshotLiceFactory  from android.view.IViewRootImplLice
+12-15 19:39:26.881 23382 23382 D os.SingleLiceFactory: using android.view.IViewRootImplLice$DefaultImpl@3e3fffb instead of com.transsion.triplefingerscreenshot.TripleFingerScreenshotLiceFactory  from android.view.IViewRootImplLice
+12-15 19:39:26.881 23382 23382 W os.SingleLiceFactory: instance failed. com.transsion.server.threefingerslideup.ThreeFingerSlideUpServiceLiceFactory  from android.view.IViewRootImplLice
+12-15 19:39:26.881 23382 23382 D os.SingleLiceFactory: using android.view.IViewRootImplLice$DefaultImpl@3e3fffb instead of com.transsion.server.threefingerslideup.ThreeFingerSlideUpServiceLiceFactory  from android.view.IViewRootImplLice
+12-15 19:39:26.881 23382 23382 D os.LiceInfo: instance successfully. com.transsion.view.ViewRootImplLice@734a818 from android.view.IViewRootImplLice
+12-15 19:39:26.888 23382 23382 D VRI[SettingsActivity]: hardware acceleration = true, forceHwAccelerated = false
+12-15 19:39:26.889 23382 23382 D ViewRootImpl: setView appearance:0 dev.idroid.panel/dev.idroid.panel.SettingsActivity
+12-15 19:39:26.896 23382 23382 D InputEventReceiver: Input log is disabled in InputEventReceiver.
+12-15 19:39:26.905 23382 23382 D os.SingleLiceFactory: instance successfully. com.transsion.widget.floatingtoolbar.stable.Lice@217761 from android.view.IViewLice
+12-15 19:39:26.908 23382 23382 D os.SingleLice: instance successfully. com.transsion.dragdrop.v1.DragDropLice@e0c6230 from com.transsion.dragdrop.DragDropLiceFactory
+12-15 19:39:26.908 23382 23382 D os.SingleLiceFactory: instance successfully. com.transsion.dragdrop.v1.DragDropLice@e0c6230 from android.view.IViewLice
+12-15 19:39:26.908 23382 23382 D os.LiceInfo: instance successfully. com.transsion.view.ViewLice@2509ea9 from android.view.IViewLice
+12-15 19:39:27.079 23382 23382 E ev.idroid.panel: [perfctl] 23382 23382 FPSGO ver:0
+12-15 19:39:27.079 23382 23382 E ev.idroid.panel: [perfctl] 0 0 0 0
+12-15 19:39:27.079 23382 23382 D BufferQueueConsumer: [](id:5b5600000000,api:0,p:-1,c:23382) connect: controlledByApp=false
+12-15 19:39:27.081 23382 23382 D BLASTBufferQueue: [VRI[SettingsActivity]#0](f:0,a:0) constructor()
+12-15 19:39:27.082 23382 23382 D BLASTBufferQueue: [VRI[SettingsActivity]#0](f:0,a:0) update width=1080 height=2400 format=-1 mTransformHint=0
+12-15 19:39:27.488 23382 27977 I GrallocExtra: gralloc_extra_query:is_SW3D 0
+12-15 19:39:27.488 23382 27977 D BLASTBufferQueue: [VRI[SettingsActivity]#0](f:0,a:1) acquireNextBufferLocked size=1080x2400 mFrameNumber=1 applyTransaction=true mTimestamp=12101783956874(auto) mPendingTransactions.size=0 graphicBufferId=100424925315077 transform=0
+12-15 19:39:27.489 23382 27977 D GameStrategyHelper: mTimedRenderingEnabled: true
+12-15 19:39:27.492 23382 23382 W DisplayEventDispatcher: Vsync time out! vsyncScheduleDelay=591ms
+12-15 19:39:27.492 23382 23382 W Choreographer: Already have a pending vsync event.  There should only be one at a time.
+12-15 19:39:27.493 23382 23382 W Choreographer: Already have a pending vsync event.  There should only be one at a time.
+12-15 19:39:27.493 23382 23382 I Choreographer: Skipped 34 frames!  The application may be doing too much work on its main thread.
+12-15 19:39:27.510 23382 28001 D LibMBrainProxy: Init Paramters
+12-15 19:39:27.512 23382 28001 W ServiceManagerCppClient: Failed to get isDeclared for vendor.mediatek.hardware.mbrain.IMBrain/default: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+12-15 19:39:27.524 23382 28002 D MbrainDebugManagerImpl: getService failed
+12-15 19:39:27.583 23382 23382 D os.SingleLiceFactory: instance successfully. com.transsion.widget.floatingtoolbar.stable.Lice@217761 from android.view.IInsetsControllerLice
+12-15 19:39:27.583 23382 23382 D os.LiceInfo: instance successfully. com.transsion.view.InsetsControllerLice@23774f1 from android.view.IInsetsControllerLice
+12-15 19:39:27.583 23382 23382 D InsetsController: hide(ime(), fromIme=false)
+12-15 19:39:27.584 23382 23382 I ImeTracker: dev.idroid.panel:a2a2bab: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-15 19:39:27.814 23382 27963 I ev.idroid.panel: Compiler allocated 6869KB to compile void android.view.ViewRootImpl.performTraversals()
+12-15 19:39:28.673 23382 23382 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=270.75, y[0]=1895.125, rawx[0]=270.75, rawy[0]=1895.125, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=12102966, downTime=12102966, deviceId=5, source=0x1002, displayId=0, eventId=331683454 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 19:39:28.703 23382 28013 I PowerHalMgrImpl: perfLockAcq is supported. 
+12-15 19:39:28.704 23382 28013 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 19:39:28.705 23382 28013 E ev.idroid.panel: legacy_receive_flag: 0
+12-15 19:39:28.705 23382 28013 D ev.idroid.panel: /proc/perfmgr_sbe/sbe_ioctl not exists: No such file or directory
+12-15 19:39:28.715 23382 23382 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 19:39:28.728 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.728 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.728 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.728 23382 23382 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=142.75, y[0]=1386.5, rawx[0]=142.75, rawy[0]=1386.5, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=12103023, downTime=12102966, deviceId=5, source=0x1002, displayId=0, eventId=55276972 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 3
+12-15 19:39:28.729 23382 23382 I ScrollIdentify: on fling
+12-15 19:39:28.734 23382 23382 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=dev.idroid.panel
+12-15 19:39:28.743 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.743 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.743 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.761 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.762 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.762 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.770 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:28.777 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.777 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.777 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.784 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:28.795 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.795 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.795 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.804 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:28.812 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.812 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.812 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.819 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:28.827 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.827 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.827 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.836 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:28.845 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.845 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.845 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.853 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:28.862 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.862 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.862 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.869 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:28.879 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.879 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.879 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.894 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.894 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.894 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.910 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:28.912 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.912 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.912 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.917 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:28.926 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.926 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.926 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.936 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:28.947 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.947 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.947 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.951 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:28.961 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.961 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.961 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.971 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:28.977 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.977 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.977 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.985 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:28.995 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.995 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:28.995 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.001 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.012 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.012 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.012 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.022 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.029 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.029 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.029 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.034 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.045 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.046 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.046 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.053 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.061 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.061 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.061 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.068 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.078 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.078 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.078 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.086 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.096 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.096 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.096 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.103 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.112 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.112 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.112 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.117 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.128 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.129 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.129 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.136 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.145 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.145 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.145 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.151 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.163 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.163 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.163 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.172 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.178 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.178 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.178 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.184 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.196 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.196 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.196 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.202 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.213 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.213 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.213 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.217 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.228 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.228 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.228 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.236 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.240 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.240 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.240 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.253 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.262 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.262 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.262 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.267 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.277 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.277 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.277 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.284 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.295 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.295 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.295 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.300 23382 28013 E Surface : IGraphicBufferProducer::setMaxDequeuedBufferCount(2) returned Invalid argument
+12-15 19:39:29.302 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.311 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.311 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.312 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.318 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.329 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.329 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.329 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.334 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.344 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.344 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.344 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.351 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.356 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.356 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.356 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.369 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.377 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.377 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.377 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.384 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.401 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.416 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.434 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.451 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.467 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.484 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.500 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.517 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.534 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.551 23382 27977 E BLASTBufferQueue: [VRI[SettingsActivity]#0](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+12-15 19:39:29.649 23382 23382 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=188.75, y[0]=1140.0, rawx[0]=188.75, rawy[0]=1140.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=12103943, downTime=12103943, deviceId=5, source=0x1002, displayId=0, eventId=349559861 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 19:39:29.734 23382 28013 I PowerHalMgrImpl: hdl:7010, pid:23382 
+12-15 19:39:29.741 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.741 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.741 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.759 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.759 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.759 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.778 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.778 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.778 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.791 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.792 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.792 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.807 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.807 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.807 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.828 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.828 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.828 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.847 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.847 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.847 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.859 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.859 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.859 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.877 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.877 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.877 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.893 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.893 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.893 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.912 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.912 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.912 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.922 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.922 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.922 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.944 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.944 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.944 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.958 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.958 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.958 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.977 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.977 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.977 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.991 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.991 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:29.991 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.011 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.011 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.011 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.024 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.024 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.024 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.040 23382 23382 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=278.4375, y[0]=1646.75, rawx[0]=278.4375, rawy[0]=1646.75, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=12104335, downTime=12103943, deviceId=5, source=0x1002, displayId=0, eventId=643100299 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 23
+12-15 19:39:30.044 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.044 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.044 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.061 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.061 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.061 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.080 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.080 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.080 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.090 23382 27970 D FdLeakLice: FdLeakCheck app is not systemapp!!!
+12-15 19:39:30.433 23382 23382 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=237.625, y[0]=1073.625, rawx[0]=237.625, rawy[0]=1073.625, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=12104727, downTime=12104727, deviceId=5, source=0x1002, displayId=0, eventId=229694781 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 19:39:30.472 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.472 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.472 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.489 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.489 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.489 23382 27969 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.492 23382 23382 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=237.625, y[0]=1073.625, rawx[0]=237.625, rawy[0]=1073.625, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=12104787, downTime=12104727, deviceId=5, source=0x1002, displayId=0, eventId=392113837 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 2
+12-15 19:39:30.505 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.505 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.505 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.522 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.522 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 19:39:30.522 23382 27972 D ev.idroid.panel: fbcNotifyBufferUX ret=-1

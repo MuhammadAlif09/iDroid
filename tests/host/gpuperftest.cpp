@@ -423,6 +423,47 @@ void test_frame_thread_names() {
   check(!GpuPerf::is_frame_thread("gpu-host") && !GpuPerf::is_frame_thread(""), "and nothing else");
 }
 
+void test_compile_thread_placement() {
+  check(GpuPerf::is_compile_thread("rvg-compile"), "exact compile worker name");
+  check(GpuPerf::is_compile_thread("rvg-compile-0"), "numbered compile worker");
+  check(GpuPerf::is_compile_thread("rvg-compile-3\n"), "compile worker with trailing newline");
+  check(!GpuPerf::is_compile_thread("rvg-compile-"), "trailing dash alone is not a compile worker");
+  check(!GpuPerf::is_compile_thread("rvg-compiler"), "other prefix match is not a compile worker");
+  check(!GpuPerf::is_compile_thread("rvg-lane-0"), "frame worker is not a compile worker");
+
+  {
+    Fake fake;
+    g = &fake;
+    fake.policies = sm8735();
+    fake.allowed = {0, 1, 2, 3, 4, 5, 6, 7};
+    fake.threads = {{100, "gpu-host"}, {101, "m2v-submit"}, {102, "rvg-compile-0"},
+                    {103, "rvg-compile-1"}};
+    GpuPerf perf(seam_say, test_seams());
+    perf.init();
+    fake.now = std::chrono::steady_clock::time_point(std::chrono::seconds(10));
+    perf.apply_placement();
+    check(fake.nices == std::vector<std::pair<int32_t, int>>({{101, -8}, {102, 5}, {103, 5}}),
+          "compile workers get nice 5 while frame threads keep nice -8");
+    check(fake.pins.size() == 3 && joined(fake.pins[1].second) == "0,1,2,3,4,5" &&
+              joined(fake.pins[2].second) == "0,1,2,3,4,5",
+          "compile workers are pinned to the P set on heterogeneous CPUs");
+  }
+  {
+    Fake fake;
+    g = &fake;
+    fake.policies = {{2000000, {0, 1, 2, 3}}, {2100000, {4, 5, 6, 7}}};
+    fake.allowed = {0, 1, 2, 3, 4, 5, 6, 7};
+    fake.threads = {{101, "m2v-submit"}, {102, "rvg-compile-0"}};
+    GpuPerf perf(seam_say, test_seams());
+    perf.init();
+    fake.now = std::chrono::steady_clock::time_point(std::chrono::seconds(10));
+    perf.apply_placement();
+    check(fake.nices == std::vector<std::pair<int32_t, int>>({{101, -8}}),
+          "compile workers are left alone on symmetric CPUs");
+    check(fake.pins.empty(), "and no affinity is set on symmetric CPUs");
+  }
+}
+
 }  // namespace
 
 int main() {
@@ -439,6 +480,7 @@ int main() {
   test_scan_without_init();
   test_no_plan_no_scan();
   test_frame_thread_names();
+  test_compile_thread_placement();
   printf("%s: %d failure(s)\n", failures ? "FAIL" : "ok", failures);
   return failures != 0;
 }

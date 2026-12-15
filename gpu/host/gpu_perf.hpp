@@ -255,11 +255,13 @@ class GpuPerf {
     std::unordered_set<int32_t> live;
     for (const Thread& t : seams_.threads()) {
       live.insert(t.tid);
-      if (!is_frame_thread(t.comm)) continue;
+      const bool frame = is_frame_thread(t.comm);
+      const bool compile = !frame && plan_.has_p_cores && is_compile_thread(t.comm);
+      if (!frame && !compile) continue;
       auto it = boosted_.find(t.tid);
       if (it != boosted_.end() && it->second == t.comm) continue;
       Refusal refused;
-      if (boost_tid(t.tid, -8, true, &refused)) {
+      if (boost_tid(t.tid, frame ? -8 : 5, true, &refused)) {
         boosted_[t.tid] = t.comm;
       } else if (refused.refused) {
         // Once or twice only: a refusal is what a restricted process does every time, and the
@@ -285,6 +287,17 @@ class GpuPerf {
     const auto kind = FrameHint::classify_comm(comm.c_str());
     return kind == FrameHint::ThreadKind::kWindow || kind == FrameHint::ThreadKind::kFrame ||
            kind == FrameHint::ThreadKind::kVgpu || comm.compare(0, 11, "gpu-client-") == 0;
+  }
+
+  // Background shader/pipeline compile workers (`rvg-compile-N`). Kept out of `is_frame_thread`
+  // (and ADPF FrameHint) so compile bursts do not distort frame timing, while pinning them to the
+  // performance cores at lower priority (nice 5) so synchronous pipeline creation does not stall
+  // the compositor on slow efficiency cores.
+  static bool is_compile_thread(const std::string& comm) {
+    size_t n = comm.size();
+    while (n > 0 && (comm[n - 1] == '\n' || comm[n - 1] == '\r')) --n;
+    return (n == 11 && comm.compare(0, 11, "rvg-compile") == 0) ||
+           (n > 12 && comm.compare(0, 12, "rvg-compile-") == 0);
   }
 
   const GpuPlan& plan() const { return plan_; }

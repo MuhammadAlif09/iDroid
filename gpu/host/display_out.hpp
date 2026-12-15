@@ -129,7 +129,7 @@ class DisplayOut {
     AImageReader* discard = next;
     std::vector<AHardwareBuffer*> drop;
     {
-      std::lock_guard<std::mutex> hold(lock_);
+      std::unique_lock<std::mutex> hold(lock_);
       next_reader_ = nullptr;
       if (replaced) {
         discard = reader_;
@@ -138,6 +138,7 @@ class DisplayOut {
         retired_ = false;
       }
       drop = take_fallback_buffers_locked(discard);
+      poll_done_.wait(hold, [&] { return polling_ == 0; });
     }
     if (!get_id_) AImageReader_setBufferRemovedListener(discard, nullptr);
     release_buffers(drop);
@@ -220,22 +221,32 @@ class DisplayOut {
       return;
     }
     // PanVK's acquire fence is not always signalled cleanly across MediaTek SurfaceFlinger;
-    // wait here and publish without a fence only once the fence has signalled.
+    // wait here without holding lock_ so release packets from link_loop() do not stall behind it,
+    // then publish without a fence once it has signalled.
     if (panvk_ && fence >= 0) {
+      ++polling_;
+      hold.unlock();
       pollfd p = {fence, POLLIN, 0};
       int waited;
       do {
         p.revents = 0;
         waited = poll(&p, 1, 200);
       } while (waited < 0 && errno == EINTR);
-      if (waited <= 0 || !(p.revents & POLLIN)) {
-        if (++failures_ <= 5) say_("the display: PanVK acquire fence did not signal (%d)", waited);
-        AImage_deleteAsync(image, fence);
+      hold.lock();
+      const bool ok_fence = waited > 0 && (p.revents & POLLIN);
+      const bool stale = source != next_reader_ && (source != reader_ || retired_);
+      if (!ok_fence || stale) {
+        if (!ok_fence && ++failures_ <= 5)
+          say_("the display: PanVK acquire fence did not signal (%d)", waited);
+        AImage_deleteAsync(image, ok_fence ? -1 : fence);
+        if (ok_fence) close(fence);
         ++dropped_;
+        if (--polling_ == 0) poll_done_.notify_all();
         return;
       }
       close(fence);
       fence = -1;
+      if (--polling_ == 0) poll_done_.notify_all();
     }
     AHardwareBuffer* buffer = nullptr;
     if (link_ < 0 || !showing_ || AImage_getHardwareBuffer(image, &buffer) != AMEDIA_OK || !buffer) {
@@ -437,6 +448,8 @@ class DisplayOut {
   AImageReader* reader_ = nullptr;
   AImageReader* next_reader_ = nullptr;
   std::condition_variable image_released_;
+  std::condition_variable poll_done_;
+  int polling_ = 0;
   int link_ = -1;
   bool showing_ = false;
   bool release_fences_ = false;

@@ -1,0 +1,38 @@
+ikernel: battery: 33%, on battery, status 3, 3755 mV, -770 mA, 1650 mAh, 1 cycles
+ikernel: wifi: on, associated, sec=3, rssi=-57 dBm, freq=2427 MHz, 156 Mbps, en0 IPv4=present
+[pid 6 fd 2] Obliterator: In INIT check
+[pid 6 fd 2] Obliterator: No obliteration needed, continue booting, returning 0
+[pid 7 fd 2] create_and_register_exclave_path_if_needed:890: Skipping the registration of the exclaves writable storage
+[pid 8 fd 2] MSUEarlyBootTask: Set up ACL on log folder
+[pid 10 fd 2] About to call the FIPS_POST function in the corecrypto.dylib
+ikernel: torch: flash present, available=1, on=0, max_strength=1
+ikernel: panel link on /data/user/0/dev.idroid.panel/files/panel.sock
+ikernel: audio link on /data/user/0/dev.idroid.panel/files/audio.sock
+ikernel: speaker: 48000 Hz, 2 channels, 16 bits
+ikernel: volume link on /data/user/0/dev.idroid.panel/files/volume.sock
+ikernel: pid 156 (/private/var/containers/Bundle/Application/EDA3D4B0-516B-47A2-B0A3-1A7997318BAE/Stocks.app/PlugIns/StocksWidget.appex/StocksWidget, host 25925) ended without notice: host signal 9
+ikernel: pid 168 (/private/var/containers/Bundle/Application/FC13485C-74C5-4422-9A8F-2057044BCD24/MobileNotes.app/PlugIns/com.apple.mobilenotes.WidgetExtension.appex/com.apple.mobilenotes.WidgetExtension, host 26076) ended without notice: host signal 9
+ikernel: pid 183 (/Applications/WidgetRenderer_Default.app/WidgetRenderer_Default, host 26469) ended without notice: host signal 9
+ikernel: pid 191 (/Applications/WidgetRenderer_Default.app/WidgetRenderer_Default, host 26674) ended without notice: host signal 9
+ikernel: pid 186 (/private/var/containers/Bundle/Application/FC13485C-74C5-4422-9A8F-2057044BCD24/MobileNotes.app/PlugIns/com.apple.mobilenotes.WidgetExtension.appex/com.apple.mobilenotes.WidgetExtension, host 26560) ended without notice: host signal 9
+ikernel: pid 187 (/private/var/containers/Bundle/Application/EDA3D4B0-516B-47A2-B0A3-1A7997318BAE/Stocks.app/PlugIns/StocksWidget.appex/StocksWidget, host 26583) ended without notice: host signal 9
+ikernel: pid 175 (/private/var/containers/Bundle/Application/4D14AE77-8D1A-4A30-9936-57AC213880E0/Weather.app/PlugIns/WeatherWidget.appex/WeatherWidget, host 26204) ended without notice: host signal 9
+ikernel: pid 198 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 26880) ended without notice: host signal 9
+ikernel: pid 199 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 26887) ended without notice: host signal 9
+ikernel: pid 200 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 26916) ended without notice: host signal 9
+ikernel: pid 202 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 26935) ended without notice: host signal 9
+ikernel: pid 201 (/private/var/containers/Bundle/Application/FC13485C-74C5-4422-9A8F-2057044BCD24/MobileNotes.app/PlugIns/com.apple.mobilenotes.WidgetExtension.appex/com.apple.mobilenotes.WidgetExtension, host 26924) ended without notice: host signal 9
+ikernel: pid 204 (/private/var/containers/Bundle/Application/EDA3D4B0-516B-47A2-B0A3-1A7997318BAE/Stocks.app/PlugIns/StocksWidget.appex/StocksWidget, host 26944) ended without notice: host signal 9
+ikernel: pid 211 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 27212) ended without notice: host signal 9
+ikernel: pid 210 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 27209) ended without notice: host signal 9
+ikernel: pid 205 (/private/var/containers/Bundle/Application/4D14AE77-8D1A-4A30-9936-57AC213880E0/Weather.app/PlugIns/WeatherWidget.appex/WeatherWidget, host 26977) ended without notice: host signal 9
+ikernel: pid 212 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 27354) ended without notice: host signal 9
+ikernel: pid 203 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 26937) ended without notice: host signal 9
+ikernel: pid 207 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 27163) ended without notice: host signal 9
+ikernel: pid 197 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 26866) ended without notice: host signal 9
+ikernel: pid 209 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 27201) ended without notice: host signal 9
+ikernel: pid 218 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 27484) ended without notice: host signal 9
+ikernel: pid 214 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 27392) ended without notice: host signal 9
+ikernel: pid 217 (/private/var/containers/Bundle/Application/4D14AE77-8D1A-4A30-9936-57AC213880E0/Weather.app/PlugIns/WeatherWidget.appex/WeatherWidget, host 27440) ended without notice: host signal 9
+ikernel: pid 223 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 27693) ended without notice: host signal 9
+ikernel: pid 226 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 27768) ended without notice: host signal 9

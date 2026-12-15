@@ -57,6 +57,8 @@ final class Gpu {
     private static final String SHIM = "libidroid_vulkan.so";
     /** Beside the root: the driver the last host that took a device had ("system", "turnip", "panvk", ...). */
     private static final String DRIVER = "gpu-driver";
+    /** Beside the root: records when that driver needed M2V_SMALL_FLOOR so reboots skip the doomed full-floor launch. */
+    private static final String SMALL = "gpu-small";
 
     enum Driver {
         SYSTEM("system", "the device's driver"),
@@ -178,7 +180,7 @@ final class Gpu {
                 // It listens once it has its device: a moment where there is one.
                 if (listens(p, log, from, SOCKET)) {
                     Log.i(TAG, "the GPU's host is up (" + a.name() + ", " + a.probe + ")");
-                    remember(c, home, a.driver);
+                    remember(c, home, a.driver, a.small);
                     if (device == Device.PHONE || device == Device.PAD) {
                         try {
                             File root = new File(home, "root");
@@ -273,7 +275,7 @@ final class Gpu {
                 boolean up = listens(p, log, from, SOCKET + "-probe");
                 boolean ended = end(p);
                 if (up) {
-                    remember(c, home, a.driver);
+                    remember(c, home, a.driver, a.small);
                     return a.probe;
                 }
                 if (!ended) break;
@@ -314,7 +316,30 @@ final class Gpu {
     private static List<Attempt> attempts(Context c, File home, Device device) {
         boolean shim = new File(c.getApplicationInfo().nativeLibraryDir, SHIM).isFile();
         boolean appsOnly = device != Device.MAC && new File(home, "gpu-apps-only").exists();
-        return attempts(device, drivers(c, home), shim, appsOnly);
+        List<Attempt> order = attempts(device, drivers(c, home), shim, appsOnly);
+        prioritizeRememberedSmall(order, home, stamp(c));
+        return order;
+    }
+
+    private static void prioritizeRememberedSmall(List<Attempt> order, File home, String currentStamp) {
+        if (home == null) return;
+        List<String> saved = Kernel.lines(new File(home, SMALL));
+        if (saved.size() != 2 || !currentStamp.equals(saved.get(1))) return;
+        String id = saved.get(0);
+        int firstForDriver = -1, smallIndex = -1;
+        for (int i = 0; i < order.size(); i++) {
+            Attempt a = order.get(i);
+            if (!id.equals(a.driver.id)) continue;
+            if (firstForDriver < 0) firstForDriver = i;
+            if (a.small && !a.adapt) {
+                smallIndex = i;
+                break;
+            }
+        }
+        if (smallIndex > firstForDriver && firstForDriver >= 0) {
+            Attempt a = order.remove(smallIndex);
+            order.add(firstForDriver, a);
+        }
     }
 
     static List<Attempt> attempts(Device device, List<Driver> drivers, boolean shim, boolean appsOnly) {
@@ -460,13 +485,23 @@ final class Gpu {
     }
 
     /** Records the driver that took the device, with this package's and this system's stamp. */
-    private static void remember(Context c, File home, Driver drv) {
+    private static void remember(Context c, File home, Driver drv, boolean small) {
         if (home == null) return;
         String record = drv.id + "\n" + stamp(c) + "\n";
         try (OutputStream out = new FileOutputStream(new File(home, DRIVER))) {
             out.write(record.getBytes(java.nio.charset.StandardCharsets.UTF_8));
         } catch (IOException e) {
             Log.w(TAG, "cannot record the GPU's driver", e);
+        }
+        File smallFile = new File(home, SMALL);
+        if (small) {
+            try (OutputStream out = new FileOutputStream(smallFile)) {
+                out.write(record.getBytes(java.nio.charset.StandardCharsets.UTF_8));
+            } catch (IOException e) {
+                Log.w(TAG, "cannot record the GPU's floor", e);
+            }
+        } else {
+            smallFile.delete();
         }
     }
 
