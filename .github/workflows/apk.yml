@@ -34,6 +34,11 @@ on:
   pull_request:
     paths-ignore: ['site/**', '**/*.md', '.github/workflows/site.yml', '.github/workflows/issues.yml', '.github/workflows/pr-review.yml', '.github/workflows/docker.yml', '.github/ISSUE_TEMPLATE/**', '.github/scripts/**', '.github/prompts/**']
   workflow_dispatch:
+    inputs:
+      panvk_g77_url:
+        description: 'Optional direct URL to PanVK Mali-G77 .adpkg.zip or .so driver'
+        required: false
+        default: ''
 
 # A pull request's newer push ends its older run. A run on main or a tag goes to its end: it is
 # the one whose kept builds (the caches below) every pull request reads, and ended early it keeps
@@ -316,6 +321,19 @@ jobs:
             echo "::error::a release needs the project's key (secret ANDROID_KEYSTORE)"; exit 1
           else
             echo "::warning::no ANDROID_KEYSTORE secret: signed with a key made for this run"
+          fi
+
+      - name: Optional PanVK Mali-G77 driver
+        env:
+          PANVK_G77_URL: ${{ inputs.panvk_g77_url || vars.PANVK_G77_URL }}
+        run: |
+          if [ -n "$PANVK_G77_URL" ] && ! ls gpu/drivers/*.zip gpu/drivers/*.so >/dev/null 2>&1; then
+            mkdir -p gpu/drivers
+            case "$PANVK_G77_URL" in
+              *.so) curl -fsSL "$PANVK_G77_URL" -o gpu/drivers/libvulkan_g77_p5r.so ;;
+              *)    curl -fsSL "$PANVK_G77_URL" -o gpu/drivers/panvk_g77_p5r_opt_v1.1.8_r2.adpkg.zip ;;
+            esac
+            ls -lh gpu/drivers/
           fi
 
       - name: APK

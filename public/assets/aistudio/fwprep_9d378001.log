@@ -1,0 +1,5 @@
+fwprep: system took 2m37.065s
+fwprep: cryptex took 1m26.318s
+fwprep: cache took 452ms
+fwprep: registry took 81ms
+fwprep: data took 3.928s

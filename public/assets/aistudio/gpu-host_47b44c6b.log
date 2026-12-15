@@ -1,0 +1,43 @@
+gpu-host: the display: the app shows it
+reims-vgpu: Mali-G77 MC9: the device is below the runtime's floor: it lacks Vulkan 1.1.177, below 1.3
+reims-vgpu: MTLCreateSystemDefaultDevice: metal2vulkan-runtime refused it (Mali-G77 MC9: the device is below the runtime's floor: it lacks Vulkan 1.1.177, below 1.3); refused (rt-refused-no-device), the first of its kind
+gpu-host: no graphics device (status 5)
+reims-vgpu: rt-diag exported-block makes: 0 calls, 0 over 5 ms, longest 0.000 ms of 0 bytes (an allocation of its own)
+reims-vgpu: rt-diag completed handlers on rt's completion thread: 0 run, p50 0.000 ms, p99 0.000 ms, max 0.000 ms, over 1 ms 0, over 16 ms 0; the longest's releases: none
+reims-vgpu: rt-diag plane-passes: 0 in all; one plane alone 0; both planes of one picture 0; with a depth or stencil attachment 0; with a colour attachment not a plane 0; a plane as a resolve target 0; planes of more than one picture 0
+reims-vgpu: degradation counts: rt-refused-no-device 1
+gpu-host: Vulkan through the driver in /data/app/~~w5-1wI4TsueU39h50SUMFQ==/dev.idroid.panel-tvrDxe7Dnfa1ztqvu7sHxg==/lib/arm64/
+libidroid_vulkan: the driver /data/app/~~w5-1wI4TsueU39h50SUMFQ==/dev.idroid.panel-tvrDxe7Dnfa1ztqvu7sHxg==/lib/arm64/libvulkan_freedreno.so
+reims-vgpu: the loader lists no physical device
+reims-vgpu: MTLCreateSystemDefaultDevice: metal2vulkan-runtime refused it (the loader lists no physical device); refused (rt-refused-no-device), the first of its kind
+gpu-host: no graphics device (status 5)
+reims-vgpu: rt-diag exported-block makes: 0 calls, 0 over 5 ms, longest 0.000 ms of 0 bytes (an allocation of its own)
+reims-vgpu: rt-diag completed handlers on rt's completion thread: 0 run, p50 0.000 ms, p99 0.000 ms, max 0.000 ms, over 1 ms 0, over 16 ms 0; the longest's releases: none
+reims-vgpu: rt-diag plane-passes: 0 in all; one plane alone 0; both planes of one picture 0; with a depth or stencil attachment 0; with a colour attachment not a plane 0; a plane as a resolve target 0; planes of more than one picture 0
+reims-vgpu: degradation counts: rt-refused-no-device 1
+gpu-host: Vulkan through the 1.3 adapter
+vulkan_adapt: on: Vulkan 1.1 and 1.2 devices are shown as 1.3
+vulkan_adapt: Mali-G77 MC9: Vulkan 1.1.177, shown as 1.3
+reims-vgpu: Mali-G77 MC9: the device is below the runtime's floor: it lacks VkPhysicalDeviceFeatures.shaderInt64; VkPhysicalDeviceVulkan13Features.shaderDemoteToHelperInvocation; VkPhysicalDeviceVulkan13Features.pipelineCreationCacheControl
+reims-vgpu: MTLCreateSystemDefaultDevice: metal2vulkan-runtime refused it (Mali-G77 MC9: the device is below the runtime's floor: it lacks VkPhysicalDeviceFeatures.shaderInt64; VkPhysicalDeviceVulkan13Features.shaderDemoteToHelperInvocation; VkPhysicalDeviceVulkan13Features.pipelineCreationCacheControl); refused (rt-refused-no-device), the first of its kind
+gpu-host: no graphics device (status 5)
+reims-vgpu: rt-diag exported-block makes: 0 calls, 0 over 5 ms, longest 0.000 ms of 0 bytes (an allocation of its own)
+reims-vgpu: rt-diag completed handlers on rt's completion thread: 0 run, p50 0.000 ms, p99 0.000 ms, max 0.000 ms, over 1 ms 0, over 16 ms 0; the longest's releases: none
+reims-vgpu: rt-diag plane-passes: 0 in all; one plane alone 0; both planes of one picture 0; with a depth or stencil attachment 0; with a colour attachment not a plane 0; a plane as a resolve target 0; planes of more than one picture 0
+reims-vgpu: degradation counts: rt-refused-no-device 1
+reims-vgpu: Mali-G77 MC9: the device is below the runtime's floor: it lacks Vulkan 1.1.177, below 1.3
+reims-vgpu: MTLCreateSystemDefaultDevice: metal2vulkan-runtime refused it (Mali-G77 MC9: the device is below the runtime's floor: it lacks Vulkan 1.1.177, below 1.3); refused (rt-refused-no-device), the first of its kind
+gpu-host: no graphics device (status 5)
+reims-vgpu: rt-diag exported-block makes: 0 calls, 0 over 5 ms, longest 0.000 ms of 0 bytes (an allocation of its own)
+reims-vgpu: rt-diag completed handlers on rt's completion thread: 0 run, p50 0.000 ms, p99 0.000 ms, max 0.000 ms, over 1 ms 0, over 16 ms 0; the longest's releases: none
+reims-vgpu: rt-diag plane-passes: 0 in all; one plane alone 0; both planes of one picture 0; with a depth or stencil attachment 0; with a colour attachment not a plane 0; a plane as a resolve target 0; planes of more than one picture 0
+reims-vgpu: degradation counts: rt-refused-no-device 1
+gpu-host: Vulkan through the driver in /data/app/~~w5-1wI4TsueU39h50SUMFQ==/dev.idroid.panel-tvrDxe7Dnfa1ztqvu7sHxg==/lib/arm64/
+libidroid_vulkan: the driver /data/app/~~w5-1wI4TsueU39h50SUMFQ==/dev.idroid.panel-tvrDxe7Dnfa1ztqvu7sHxg==/lib/arm64/libvulkan_freedreno.so
+reims-vgpu: the loader lists no physical device
+reims-vgpu: MTLCreateSystemDefaultDevice: metal2vulkan-runtime refused it (the loader lists no physical device); refused (rt-refused-no-device), the first of its kind
+gpu-host: no graphics device (status 5)
+reims-vgpu: rt-diag exported-block makes: 0 calls, 0 over 5 ms, longest 0.000 ms of 0 bytes (an allocation of its own)
+reims-vgpu: rt-diag completed handlers on rt's completion thread: 0 run, p50 0.000 ms, p99 0.000 ms, max 0.000 ms, over 1 ms 0, over 16 ms 0; the longest's releases: none
+reims-vgpu: rt-diag plane-passes: 0 in all; one plane alone 0; both planes of one picture 0; with a depth or stencil attachment 0; with a colour attachment not a plane 0; a plane as a resolve target 0; planes of more than one picture 0
+reims-vgpu: degradation counts: rt-refused-no-device 1

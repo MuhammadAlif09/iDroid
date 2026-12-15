@@ -1,0 +1,29 @@
+ikernel: battery: 34%, on battery, status 3, 3756 mV, -748 mA, 1700 mAh, 1 cycles
+ikernel: wifi: on, associated, sec=3, rssi=-57 dBm, freq=2427 MHz, 104 Mbps, en0 IPv4=present
+ikernel: CoreVideo aligns its buffers' rows to 64 bytes (corevideo_minimum_alignment)
+ikernel: 31 cache words applied (/data/data/dev.idroid.panel/files/root/private/preboot/Cryptexes/OS/System/Library/Caches/com.apple.dyld/idroid-cpu)
+[pid 6 fd 2] Obliterator: In INIT check
+[pid 6 fd 2] Obliterator: No obliteration needed, continue booting, returning 0
+[pid 7 fd 2] create_and_register_exclave_path_if_needed:890: Skipping the registration of the exclaves writable storage
+[pid 8 fd 2] MSUEarlyBootTask: Set up ACL on log folder
+[pid 10 fd 2] About to call the FIPS_POST function in the corecrypto.dylib
+ikernel: torch: flash present, available=1, on=0, max_strength=1
+ikernel: panel link on /data/user/0/dev.idroid.panel/files/panel.sock
+ikernel: audio link on /data/user/0/dev.idroid.panel/files/audio.sock
+ikernel: speaker: 48000 Hz, 2 channels, 16 bits
+ikernel: volume link on /data/user/0/dev.idroid.panel/files/volume.sock
+ikernel: pid 161 (/System/Library/CoreServices/AccessibilityUIServer.app/PlugIns/AccessibilityControlsExtension.appex/AccessibilityControlsExtension, host 31108) ended without notice: host signal 9
+ikernel: pid 181 (/private/var/containers/Bundle/Application/5A7CAC0B-7A81-4DF5-8D26-2FF91DBBEB42/Passbook.app/PlugIns/PassbookWidgetsExtension-iPhone.appex/PassbookWidgetsExtension-iPhone, host 31455) ended without notice: host signal 9
+ikernel: pid 220 (/System/Library/CoreServices/AccessibilityUIServer.app/PlugIns/AccessibilityControlsExtension.appex/AccessibilityControlsExtension, host 32014) ended without notice: host signal 9
+ikernel: pid 221 (/private/var/containers/Bundle/Application/5A7CAC0B-7A81-4DF5-8D26-2FF91DBBEB42/Passbook.app/PlugIns/PassbookWidgetsExtension-iPhone.appex/PassbookWidgetsExtension-iPhone, host 32080) ended without notice: host signal 9
+ikernel: pid 225 (/Applications/WidgetRenderer_Default.app/WidgetRenderer_Default, host 32360) ended without notice: host signal 9
+ikernel: pid 236 (/Applications/WidgetRenderer_Default.app/WidgetRenderer_Default, host 32727) ended without notice: host signal 9
+ikernel: pid 245 (/var/containers/Bundle/Application/710A1BDA-93FB-4C0F-8AB1-585769640F14/MobileCal.app/MobileCal, host 399) ended without notice: host signal 9
+ikernel: pid 255 (/Applications/WidgetRenderer_Default.app/WidgetRenderer_Default, host 1006) ended without notice: host signal 9
+ikernel: pid 276 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 2225) ended without notice: host signal 9
+ikernel: pid 277 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 2226) ended without notice: host signal 9
+ikernel: pid 278 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 2241) ended without notice: host signal 9
+ikernel: pid 280 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 2682) ended without notice: host signal 9
+ikernel: pid 279 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 2677) ended without notice: host signal 9
+ikernel: pid 281 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 2701) ended without notice: host signal 9
+ikernel: pid 211 (/private/var/containers/Bundle/Application/DDE93AD1-1419-4F14-A64F-D3B4BDC34E18/Health.app/PlugIns/HealthBalanceWidgetExtension.appex/HealthBalanceWidgetExtension, host 31780) ended without notice: host signal 9

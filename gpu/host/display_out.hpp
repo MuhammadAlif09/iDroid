@@ -48,8 +48,11 @@ class DisplayOut {
 
   bool start(uint32_t width, uint32_t height, const std::string& relay) {
     width_ = width, height_ = height, relay_ = relay;
-    const char* drv = getenv("IDROID_VULKAN_DRIVER_NAME");
-    panvk_ = drv && strcmp(drv, "libvulkan_panfrost.so") == 0;
+    const auto is_panvk = [](const char* s) {
+      return s && (strstr(s, "panfrost") != nullptr || strstr(s, "panvk") != nullptr ||
+                   strstr(s, "g77_p5r") != nullptr);
+    };
+    panvk_ = is_panvk(getenv("IDROID_VULKAN_DRIVER_NAME")) || is_panvk(getenv("IDROID_VK_DRIVER"));
     reader_ = make_reader(&window_);
     if (!reader_) return false;
     std::thread([this] { link_loop(); }).detach();

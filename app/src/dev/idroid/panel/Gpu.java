@@ -144,8 +144,10 @@ final class Gpu {
                 if (!hasMacBundle) return Collections.emptyList();
             }
             // Inspect the previous boot's log before clearing it (preferTurnip).
+            List<Driver> selected = drivers(c, home);
             List<Attempt> order = attempts(c, home, device);
             log.delete();
+            writeDiagnosticHeader(log, "start", libs, home, selected);
             for (Attempt a : order) {
                 // The frames go to this app's window through the relay the package carries for a
                 // host of another user (the development boot's): for this one it only connects.
@@ -254,20 +256,7 @@ final class Gpu {
         log.delete();
         try {
             List<Driver> selected = drivers(c, home);
-            StringBuilder info = new StringBuilder("gpu-host: probe g77=");
-            info.append(new File(libs, PANVK_G77).exists())
-                    .append(" vkshim=").append(new File(libs, VKSHIM).exists())
-                    .append(" shim=").append(new File(libs, SHIM).exists())
-                    .append(" no-panvk=").append(panvkG77Disabled(home))
-                    .append(" drivers=");
-            for (int i = 0; i < selected.size(); i++) {
-                if (i > 0) info.append(',');
-                info.append(selected.get(i).id);
-            }
-            info.append('\n');
-            try (OutputStream out = new FileOutputStream(log, true)) {
-                out.write(info.toString().getBytes(java.nio.charset.StandardCharsets.UTF_8));
-            }
+            writeDiagnosticHeader(log, "probe", libs, home, selected);
             for (Attempt a : attempts(c, home, Device.current(c))) {
                 List<String> cmd = a.command(c, host);
                 Collections.addAll(cmd, "-v", SOCKET + "-probe");
@@ -448,6 +437,7 @@ final class Gpu {
             Collections.addAll(o,
                     "--env", "IDROID_VULKAN_DRIVER_NAME=" + PANVK_G77,
                     "--env", "PAN_I_WANT_A_BROKEN_VULKAN_DRIVER=1",
+                    "--env", "MESA_VK_ENABLE_SUBMIT_THREAD=1",
                     "--driver", libs);
         } else if (drv == Driver.PANVK) {
             Collections.addAll(o,
@@ -522,9 +512,28 @@ final class Gpu {
             b.environment().put("IDROID_VK_SHIM", shimPath);
             b.environment().put("IDROID_VK_DRIVER", driverPath);
             b.environment().put("PAN_I_WANT_A_BROKEN_VULKAN_DRIVER", "1");
+            b.environment().put("MESA_VK_ENABLE_SUBMIT_THREAD", "1");
         }
         b.environment().put("TMPDIR", new File(dir, "tmp").getPath());
         return b.start();
+    }
+
+    private static void writeDiagnosticHeader(File log, String phase, String libs, File home,
+                                              List<Driver> selected) throws IOException {
+        StringBuilder info = new StringBuilder("gpu-host: ").append(phase).append(" g77=");
+        info.append(new File(libs, PANVK_G77).exists())
+                .append(" vkshim=").append(new File(libs, VKSHIM).exists())
+                .append(" shim=").append(new File(libs, SHIM).exists())
+                .append(" no-panvk=").append(panvkG77Disabled(home))
+                .append(" drivers=");
+        for (int i = 0; i < selected.size(); i++) {
+            if (i > 0) info.append(',');
+            info.append(selected.get(i).id);
+        }
+        info.append('\n');
+        try (OutputStream out = new FileOutputStream(log, true)) {
+            out.write(info.toString().getBytes(java.nio.charset.StandardCharsets.UTF_8));
+        }
     }
 
     /**
