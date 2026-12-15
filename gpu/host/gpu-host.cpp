@@ -3465,7 +3465,10 @@ int main(int argc, char** argv) {
   static Host host;
   static DisplayOut display(say);
   if (relay && !display.start(mode_width, mode_height, relay)) relay = nullptr;
-  if (!host.start(relay ? &display : nullptr, surface_ram_mib << 20)) return 1;
+  if (!host.start(relay ? &display : nullptr, surface_ram_mib << 20)) {
+    fflush(nullptr);
+    _exit(1);
+  }
   started.store(true);
   std::thread([dump_set] {
     for (int sig;;)

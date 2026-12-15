@@ -51,10 +51,12 @@ public class GpuDriverTest {
         List<Gpu.Attempt> phoneG77 = Gpu.attempts(Device.PHONE, withG77, true, false);
         checkAttempt(phoneG77.get(0), Gpu.Driver.PANVK_G77, false, false, Gpu.Probe.EXPERIMENTAL);
         checkAttempt(phoneG77.get(1), Gpu.Driver.PANVK_G77_SHIM, false, false, Gpu.Probe.EXPERIMENTAL);
-        checkAttempt(phoneG77.get(2), Gpu.Driver.PANVK_G77, true, false, Gpu.Probe.EXPERIMENTAL);
-        checkAttempt(phoneG77.get(3), Gpu.Driver.PANVK_G77_SHIM, true, false, Gpu.Probe.EXPERIMENTAL);
+        checkAttempt(phoneG77.get(2), Gpu.Driver.PANVK_G77, true, false, Gpu.Probe.APPS);
+        checkAttempt(phoneG77.get(3), Gpu.Driver.PANVK_G77_SHIM, true, false, Gpu.Probe.APPS);
         checkAttempt(phoneG77.get(4), Gpu.Driver.SYSTEM, false, false, Gpu.Probe.YES);
         checkAttempt(phoneG77.get(5), Gpu.Driver.TURNIP, false, false, Gpu.Probe.YES);
+        List<Gpu.Attempt> macG77 = Gpu.attempts(Device.MAC, withG77, true, false);
+        checkAttempt(macG77.get(2), Gpu.Driver.PANVK_G77, true, false, Gpu.Probe.EXPERIMENTAL);
     }
 
     public static void main(String[] args) throws Exception {

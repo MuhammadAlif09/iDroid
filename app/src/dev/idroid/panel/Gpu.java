@@ -323,7 +323,10 @@ final class Gpu {
             order.add(new Attempt(driver, false, false, appsOnly ? Probe.APPS : Probe.EXPERIMENTAL));
         }
         for (Driver driver : customPanvk) {
-            Probe smallMode = device == Device.WATCH || appsOnly ? Probe.APPS : Probe.EXPERIMENTAL;
+            // The small floor cannot promise the iOS compositor's blends: Mali-G77 PanVK lacks
+            // native R32Float blending and ordered attachment reads, so backboardd's path shaders
+            // (path_rect_frag_lph / path_cubic_frag_lph) are refused and abort into a respring loop.
+            Probe smallMode = device == Device.MAC ? Probe.EXPERIMENTAL : Probe.APPS;
             order.add(new Attempt(driver, true, false, smallMode));
         }
         for (Driver driver : standard) {

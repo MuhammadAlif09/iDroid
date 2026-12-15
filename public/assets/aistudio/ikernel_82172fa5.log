@@ -1,0 +1,173 @@
+ikernel: battery: 37%, external power, status 2, 3929 mV, 355 mA, 1850 mAh, 1 cycles
+ikernel: wifi: on, associated, sec=3, rssi=-55 dBm, freq=2427 MHz, 156 Mbps, en0 IPv4=present
+[pid 6 fd 2] Obliterator: In INIT check
+[pid 6 fd 2] Obliterator: No obliteration needed, continue booting, returning 0
+[pid 7 fd 2] create_and_register_exclave_path_if_needed:890: Skipping the registration of the exclaves writable storage
+[pid 8 fd 2] MSUEarlyBootTask: Set up ACL on log folder
+[pid 10 fd 2] About to call the FIPS_POST function in the corecrypto.dylib
+ikernel: torch: flash present, available=1, on=0, max_strength=1
+ikernel: panel link on /data/user/0/dev.idroid.panel/files/panel.sock
+ikernel: audio link on /data/user/0/dev.idroid.panel/files/audio.sock
+ikernel: speaker: 48000 Hz, 2 channels, 16 bits
+ikernel: volume link on /data/user/0/dev.idroid.panel/files/volume.sock
+ikernel: pid 152 (/System/Library/CoreServices/AccessibilityUIServer.app/PlugIns/AccessibilityControlsExtension.appex/AccessibilityControlsExtension, host 16777) ended without notice: host signal 9
+ikernel: pid 190 (/System/Library/CoreServices/AccessibilityUIServer.app/PlugIns/AccessibilityControlsExtension.appex/AccessibilityControlsExtension, host 17341) ended without notice: host signal 9
+ikernel: pid 197 (/usr/libexec/idroid-installd, host 17469) ended without notice: host signal 9
+ikernel: pid 196 (/Applications/WidgetRenderer_Default.app/WidgetRenderer_Default, host 17435) ended without notice: host signal 9
+ikernel: pid 160 (/private/var/containers/Bundle/Application/4D14AE77-8D1A-4A30-9936-57AC213880E0/Weather.app/PlugIns/WeatherWidget.appex/WeatherWidget, host 16893) ended without notice: host signal 9
+ikernel: pid 161 (/private/var/containers/Bundle/Application/EDA3D4B0-516B-47A2-B0A3-1A7997318BAE/Stocks.app/PlugIns/StocksWidget.appex/StocksWidget, host 16928) ended without notice: host signal 9
+ikernel: pid 203 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 17756) ended without notice: host signal 9
+ikernel: pid 205 (/Applications/WidgetRenderer_Default.app/WidgetRenderer_Default, host 17844) ended without notice: host signal 9
+ikernel: pid 207 (/private/var/containers/Bundle/Application/EDA3D4B0-516B-47A2-B0A3-1A7997318BAE/Stocks.app/PlugIns/StocksWidget.appex/StocksWidget, host 17888) ended without notice: host signal 9
+ikernel: abort_with_payload (pid 38 /usr/libexec/backboardd) namespace 13 code 0x4: Metal failed to build render pipeline
+  frame  0 0x23c573750
+  frame  1 0x184412d28
+  frame  2 0x184379824
+  frame  3 0x18443513c
+  frame  4 0x184421fd0
+  frame  5 0x1844220a4
+  frame  6 0x184432cf4
+  frame  7 0x184433194
+  frame  8 0x18437ea7c
+  frame  9 0x18437e198
+  frame 10 0x18437d634
+  frame 11 0x18437ea98
+  frame 12 0x18437e198
+  frame 13 0x18437d634
+  frame 14 0x18437ea98
+  frame 15 0x18437e198
+  frame 16 0x18437d634
+  frame 17 0x18437ea98
+  frame 18 0x18437e198
+  frame 19 0x18437d634
+  frame 20 0x18437ea98
+  frame 21 0x18437e198
+  frame 22 0x18437d634
+  frame 23 0x18437ea98
+  frame 24 0x18437e198
+  frame 25 0x18437d634
+  frame 26 0x18433ef94
+  frame 27 0x18449ee60
+  frame 28 0x18449ebdc
+  frame 29 0x1844987d0
+  frame 30 0x1844981a4
+  frame 31 0x1842eb29c
+ikernel: pid 218 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 18188) ended without notice: host signal 9
+ikernel: pid 221 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 18260) ended without notice: host signal 9
+ikernel: pid 220 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 18218) ended without notice: host signal 9
+ikernel: pid 204 (/private/var/containers/Bundle/Application/4D14AE77-8D1A-4A30-9936-57AC213880E0/Weather.app/PlugIns/WeatherWidget.appex/WeatherWidget, host 17830) ended without notice: host signal 9
+ikernel: pid 182 (/private/var/containers/Bundle/Application/6867B3C8-1CE8-4316-BC83-F1A890CFAA64/FindMy.app/PlugIns/FindMyWidgetItems.appex/FindMyWidgetItems, host 17263) ended without notice: host signal 9
+ikernel: pid 165 (/System/Library/ExtensionKit/Extensions/ClockPosterExtension.appex/ClockPosterExtension, host 16968) ended without notice: host signal 9
+ikernel: pid 201 (/Applications/HearingApp.app/PlugIns/HearingWidgetExtension.appex/HearingWidgetExtension, host 17574) ended without notice: host signal 9
+ikernel: pid 184 (/Applications/PeopleViewService.app/PlugIns/PeopleWidget_iOSExtension.appex/PeopleWidget_iOSExtension, host 17284) ended without notice: host signal 9
+ikernel: pid 189 (/Applications/AdaptiveMusicApp.app/PlugIns/AdaptiveMusicWidget.appex/AdaptiveMusicWidget, host 17328) ended without notice: host signal 9
+ikernel: pid 226 (/private/var/containers/Bundle/Application/4D14AE77-8D1A-4A30-9936-57AC213880E0/Weather.app/PlugIns/WeatherWidget.appex/WeatherWidget, host 18499) ended without notice: host signal 9
+ikernel: pid 167 (/Applications/Screen Time.app/PlugIns/ScreenTimeWidgetExtension.appex/ScreenTimeWidgetExtension, host 17013) ended without notice: host signal 9
+ikernel: pid 173 (/System/Library/ExtensionKit/Extensions/AmbientPhotoFramePosterProvider.appex/AmbientPhotoFramePosterProvider, host 17063) ended without notice: host signal 9
+ikernel: pid 208 (/private/var/containers/Bundle/Application/10EB2F47-5593-4A3C-93F2-4BC87DEE7D75/Journal.app/PlugIns/JournalWidgets.appex/JournalWidgets, host 17981) ended without notice: host signal 9
+ikernel: recovered a lock whose owner (thread 18066) died
+ikernel: pid 171 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 17054) ended without notice: host signal 9
+ikernel: pid 191 (/System/Library/ExtensionKit/Extensions/HomeWidgetIntentsExtension.appex/HomeWidgetIntentsExtension, host 17370) ended without notice: host signal 9
+ikernel: pid 209 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 18053) ended without notice: host signal 9
+ikernel: pid 224 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 18433) ended without notice: host signal 9
+ikernel: pid 195 (/private/var/containers/Bundle/Application/72DD814D-05F5-44AA-AC06-C84081782652/MobileTimer.app/PlugIns/WorldClockWidget.appex/WorldClockWidget, host 17431) ended without notice: host signal 9
+ikernel: pid 215 (/private/var/containers/Bundle/Application/EDA3D4B0-516B-47A2-B0A3-1A7997318BAE/Stocks.app/PlugIns/StocksWidget.appex/StocksWidget, host 18133) ended without notice: host signal 9
+ikernel: pid 216 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 18174) ended without notice: host signal 9
+ikernel: pid 225 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 18482) ended without notice: host signal 9
+ikernel: pid 148 (/Applications/PosterBoard.app/PosterBoard, host 16644) ended without notice: host signal 9
+ikernel: pid 213 (/private/var/containers/Bundle/Application/DDE93AD1-1419-4F14-A64F-D3B4BDC34E18/Health.app/PlugIns/HealthBalanceWidgetExtension.appex/HealthBalanceWidgetExtension, host 18108) ended without notice: host signal 9
+ikernel: pid 135 (/Applications/InputUI.app/InputUI, host 16332) ended without notice: host signal 9
+ikernel: pid 158 (/private/var/containers/Bundle/Application/2A8C191E-E186-4586-8B5A-B634E3EEE3F6/Home.app/PlugIns/HomeWidgetLockScreen.appex/HomeWidgetLockScreen, host 16884) ended without notice: host signal 9
+ikernel: pid 185 (/private/var/containers/Bundle/Application/2A8C191E-E186-4586-8B5A-B634E3EEE3F6/Home.app/PlugIns/HomeWidget.appex/HomeWidget, host 17297) ended without notice: host signal 9
+ikernel: pid 199 (/private/var/containers/Bundle/Application/76362B95-341B-4BBB-83FA-A1C4259C9E58/Reminders.app/PlugIns/RemindersWidgetExtension.appex/RemindersWidgetExtension, host 17536) ended without notice: host signal 9
+ikernel: pid 223 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 18426) ended without notice: host signal 9
+ikernel: pid 169 (/private/var/containers/Bundle/Application/710A1BDA-93FB-4C0F-8AB1-585769640F14/MobileCal.app/PlugIns/CalendarWidgetExtension.appex/CalendarWidgetExtension, host 17022) ended without notice: host signal 9
+ikernel: pid 170 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 17031) ended without notice: host signal 9
+ikernel: pid 151 (/private/var/containers/Bundle/Application/5A7CAC0B-7A81-4DF5-8D26-2FF91DBBEB42/Passbook.app/PlugIns/PassbookWidgetsExtension-iPhone.appex/PassbookWidgetsExtension-iPhone, host 16775) ended without notice: host signal 9
+ikernel: pid 194 (/Applications/SleepWidgetContainer.app/PlugIns/SleepWidgetExtension.appex/SleepWidgetExtension, host 17410) ended without notice: host signal 9
+ikernel: pid 156 (/private/var/containers/Bundle/Application/2A8C191E-E186-4586-8B5A-B634E3EEE3F6/Home.app/PlugIns/HomeEnergyWidgetsExtension.appex/HomeEnergyWidgetsExtension, host 16832) ended without notice: host signal 9
+ikernel: pid 159 (/private/var/containers/Bundle/Application/FC13485C-74C5-4422-9A8F-2057044BCD24/MobileNotes.app/PlugIns/com.apple.mobilenotes.WidgetExtension.appex/com.apple.mobilenotes.WidgetExtension, host 16887) ended without notice: host signal 9
+ikernel: pid 162 (/private/var/containers/Bundle/Application/433E2D7C-0BCF-4D2C-AE3D-DDFB201C4CD8/Photos.app/PlugIns/PhotosReliveWidget.appex/PhotosReliveWidget, host 16942) ended without notice: host signal 9
+ikernel: pid 163 (/System/Library/ExtensionKit/Extensions/PhotosPosterProvider.appex/PhotosPosterProvider, host 16958) ended without notice: host signal 9
+ikernel: pid 175 (/System/Library/PrivateFrameworks/AmbientUI.framework/PlugIns/InfographPoster.appex/InfographPoster, host 17082) ended without notice: host signal 9
+ikernel: pid 183 (/Applications/AdaptiveMusicApp.app/PlugIns/AdaptiveMusicControl.appex/AdaptiveMusicControl, host 17264) ended without notice: host signal 9
+ikernel: pid 187 (/private/var/containers/Bundle/Application/F73DFE3B-3F20-41EF-B873-2B61FF37B9B4/Shortcuts.app/PlugIns/ShortcutsWidgetExtension.appex/ShortcutsWidgetExtension, host 17299) ended without notice: host signal 9
+ikernel: pid 193 (/private/var/containers/Bundle/Application/C70FBA86-3F57-490A-BF8A-13EC1B35EEF0/Podcasts.app/PlugIns/PodcastsWidget.appex/PodcastsWidget, host 17401) ended without notice: host signal 9
+ikernel: pid 210 (/Applications/WidgetRenderer_Default.app/WidgetRenderer_Default, host 18075) ended without notice: host signal 9
+ikernel: pid 214 (/Applications/Spotlight.app/Spotlight, host 18125) ended without notice: host signal 9
+ikernel: pid 217 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 18175) ended without notice: host signal 9
+ikernel: pid 27 (/System/Library/CoreServices/SpringBoard.app/SpringBoard, host 14556) ended without notice: host signal 9
+ikernel: pid 219 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 18196) ended without notice: host signal 9
+ikernel: panel link on /data/user/0/dev.idroid.panel/files/panel.sock
+ikernel: pid 230 (/private/var/containers/Bundle/Application/4D14AE77-8D1A-4A30-9936-57AC213880E0/Weather.app/PlugIns/WeatherWidget.appex/WeatherWidget, host 18584) ended without notice: host signal 9
+ikernel: pid 245 (/private/var/containers/Bundle/Application/4D14AE77-8D1A-4A30-9936-57AC213880E0/Weather.app/PlugIns/WeatherWidget.appex/WeatherWidget, host 18907) ended without notice: host signal 9
+ikernel: pid 237 (/private/var/containers/Bundle/Application/C70FBA86-3F57-490A-BF8A-13EC1B35EEF0/Podcasts.app/PlugIns/PodcastsWidget.appex/PodcastsWidget, host 18727) ended without notice: host signal 9
+ikernel: pid 248 (/Applications/WidgetRenderer_Default.app/WidgetRenderer_Default, host 18992) ended without notice: host signal 9
+ikernel: pid 251 (/private/var/containers/Bundle/Application/D8D68EF6-7F87-4C1C-8D60-80E38325904A/Music.app/PlugIns/MusicWidgets.appex/MusicWidgets, host 19074) ended without notice: host signal 9
+ikernel: pid 253 (/private/var/containers/Bundle/Application/C70FBA86-3F57-490A-BF8A-13EC1B35EEF0/Podcasts.app/PlugIns/PodcastsWidget.appex/PodcastsWidget, host 19094) ended without notice: host signal 9
+ikernel: pid 257 (/Applications/WidgetRenderer_Default.app/WidgetRenderer_Default, host 19168) ended without notice: host signal 9
+ikernel: abort_with_payload (pid 227 /usr/libexec/backboardd) namespace 13 code 0x4: Metal failed to build render pipeline
+  frame  0 0x23c573750
+  frame  1 0x184412d28
+  frame  2 0x184379824
+  frame  3 0x184431f0c
+  frame  4 0x1844320bc
+  frame  5 0x1844220ac
+  frame  6 0x184432cf4
+  frame  7 0x1844333ac
+  frame  8 0x18437ea7c
+  frame  9 0x18437e198
+  frame 10 0x18437d634
+  frame 11 0x18437ea98
+  frame 12 0x18437e198
+  frame 13 0x18437d634
+  frame 14 0x18437ea98
+  frame 15 0x18437e198
+  frame 16 0x18437d634
+  frame 17 0x18437ea98
+  frame 18 0x18437e198
+  frame 19 0x18437d634
+  frame 20 0x18437ea98
+  frame 21 0x18437e198
+  frame 22 0x18437d634
+  frame 23 0x18437ea98
+  frame 24 0x18437e198
+  frame 25 0x18437d634
+  frame 26 0x18437ea98
+  frame 27 0x18437e198
+  frame 28 0x18437d634
+  frame 29 0x18437ea98
+  frame 30 0x18437e198
+  frame 31 0x18437d634
+ikernel: pid 258 (/private/var/containers/Bundle/Application/710A1BDA-93FB-4C0F-8AB1-585769640F14/MobileCal.app/PlugIns/CalendarWidgetExtension.appex/CalendarWidgetExtension, host 19185) ended without notice: host signal 9
+ikernel: pid 259 (/private/var/containers/Bundle/Application/D8D68EF6-7F87-4C1C-8D60-80E38325904A/Music.app/PlugIns/MusicWidgets.appex/MusicWidgets, host 19197) ended without notice: host signal 9
+ikernel: pid 261 (/private/var/containers/Bundle/Application/C70FBA86-3F57-490A-BF8A-13EC1B35EEF0/Podcasts.app/PlugIns/PodcastsWidget.appex/PodcastsWidget, host 19261) ended without notice: host signal 9
+ikernel: pid 240 (/private/var/containers/Bundle/Application/10EB2F47-5593-4A3C-93F2-4BC87DEE7D75/Journal.app/PlugIns/JournalWidgets.appex/JournalWidgets, host 18853) ended without notice: host signal 9
+ikernel: pid 254 (/private/var/containers/Bundle/Application/433E2D7C-0BCF-4D2C-AE3D-DDFB201C4CD8/Photos.app/PlugIns/PhotosReliveWidget.appex/PhotosReliveWidget, host 19114) ended without notice: host signal 9
+ikernel: pid 238 (/private/var/containers/Bundle/Application/2A8C191E-E186-4586-8B5A-B634E3EEE3F6/Home.app/PlugIns/HomeWidgetLockScreen.appex/HomeWidgetLockScreen, host 18823) ended without notice: host signal 9
+ikernel: pid 264 (/Applications/Spotlight.app/Spotlight, host 19356) ended without notice: host signal 9
+ikernel: pid 233 (/private/var/containers/Bundle/Application/DDE93AD1-1419-4F14-A64F-D3B4BDC34E18/Health.app/PlugIns/HealthCycleTrackingWidgetExtension.appex/HealthCycleTrackingWidgetExtension, host 18621) ended without notice: host signal 9
+ikernel: pid 268 (/private/var/containers/Bundle/Application/710A1BDA-93FB-4C0F-8AB1-585769640F14/MobileCal.app/PlugIns/CalendarWidgetExtension.appex/CalendarWidgetExtension, host 19459) ended without notice: host signal 9
+ikernel: pid 235 (/Applications/InputUI.app/InputUI, host 18688) ended without notice: host signal 9
+ikernel: pid 242 (/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster, host 18879) ended without notice: host signal 9
+ikernel: pid 247 (/System/Library/ExtensionKit/Extensions/PhotosPosterProvider.appex/PhotosPosterProvider, host 18943) ended without notice: host signal 9
+ikernel: pid 263 (/private/var/containers/Bundle/Application/4D14AE77-8D1A-4A30-9936-57AC213880E0/Weather.app/PlugIns/WeatherWidget.appex/WeatherWidget, host 19355) ended without notice: host signal 9
+ikernel: pid 232 (/Applications/SleepWidgetContainer.app/PlugIns/SleepWidgetExtension.appex/SleepWidgetExtension, host 18618) ended without notice: host signal 9
+ikernel: pid 271 (/private/var/containers/Bundle/Application/72DD814D-05F5-44AA-AC06-C84081782652/MobileTimer.app/PlugIns/WorldClockWidget.appex/WorldClockWidget, host 19495) ended without notice: host signal 9
+ikernel: pid 243 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 18886) ended without notice: host signal 9
+ikernel: pid 269 (/private/var/containers/Bundle/Application/DDE93AD1-1419-4F14-A64F-D3B4BDC34E18/Health.app/PlugIns/HealthMedicationsWidgetExtension.appex/HealthMedicationsWidgetExtension, host 19474) ended without notice: host signal 9
+ikernel: pid 250 (/private/var/containers/Bundle/Application/6867B3C8-1CE8-4316-BC83-F1A890CFAA64/FindMy.app/PlugIns/FindMyWidgetPeople.appex/FindMyWidgetPeople, host 19048) ended without notice: host signal 9
+ikernel: pid 234 (/private/var/containers/Bundle/Application/5A7CAC0B-7A81-4DF5-8D26-2FF91DBBEB42/Passbook.app/PlugIns/PassbookWidgetsExtension-iPhone.appex/PassbookWidgetsExtension-iPhone, host 18637) ended without notice: host signal 9
+ikernel: pid 246 (/System/Library/PrivateFrameworks/AmbientUI.framework/PlugIns/InfographPoster.appex/InfographPoster, host 18917) ended without notice: host signal 9
+ikernel: pid 252 (/private/var/containers/Bundle/Application/10EB2F47-5593-4A3C-93F2-4BC87DEE7D75/Journal.app/PlugIns/JournalWidgetsSecure.appex/JournalWidgetsSecure, host 19076) ended without notice: host signal 9
+ikernel: pid 267 (/private/var/containers/Bundle/Application/E55098E2-11AE-4975-8A46-7C4D514712E0/Tips.app/PlugIns/TipsWidget.appex/TipsWidget, host 19450) ended without notice: host signal 9
+ikernel: pid 236 (/Applications/PeopleViewService.app/PlugIns/PeopleWidget_iOSExtension.appex/PeopleWidget_iOSExtension, host 18696) ended without notice: host signal 9
+ikernel: pid 241 (/System/Library/ExtensionKit/Extensions/ClockPosterExtension.appex/ClockPosterExtension, host 18862) ended without notice: host signal 9
+ikernel: pid 266 (/Applications/WidgetRenderer_Default.app/WidgetRenderer_Default, host 19388) ended without notice: host signal 9
+ikernel: pid 270 (/private/var/containers/Bundle/Application/D8D68EF6-7F87-4C1C-8D60-80E38325904A/Music.app/PlugIns/MusicWidgets.appex/MusicWidgets, host 19477) ended without notice: host signal 9
+ikernel: pid 231 (/System/Library/CoreServices/SpringBoard.app/SpringBoard, host 18597) ended without notice: host signal 9
+ikernel: pid 229 (/Applications/PosterBoard.app/PosterBoard, host 18561) ended without notice: host signal 9
+ikernel: pid 244 (/System/Library/ExtensionKit/Extensions/AmbientPhotoFramePosterProvider.appex/AmbientPhotoFramePosterProvider, host 18887) ended without notice: host signal 9
+ikernel: pid 255 (/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension, host 19141) ended without notice: host signal 9
+ikernel: pid 256 (/private/var/containers/Bundle/Application/2E1E41DB-9D3F-431B-B7DF-6EAE2392842E/MobileMail.app/PlugIns/MailWidgetExtension.appex/MailWidgetExtension, host 19166) ended without notice: host signal 9
+ikernel: panel link on /data/user/0/dev.idroid.panel/files/panel.sock
