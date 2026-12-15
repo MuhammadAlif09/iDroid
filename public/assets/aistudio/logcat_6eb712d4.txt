@@ -1,0 +1,1506 @@
+--------- beginning of crash
+12-15 18:32:53.200 14392 14400 F libc    : FORTIFY: pthread_mutex_lock called on a destroyed mutex (0x60c1230d98)
+12-15 18:32:53.202 14392 14400 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 14400 (display-link), pid 14392 (binder:14392_2)
+--------- beginning of system
+12-15 18:54:45.179 20115 20115 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 18:54:45.363 20115 20115 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 18:54:45.368 20115 27356 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-15 18:54:45.450 20115 20115 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 18:54:46.208 20115 20115 D InsetsController: Setting requestedVisibleTypes to -528 (was -9)
+12-15 18:54:46.210 20115 20115 D ViewRootImpl: setView appearance:0 dev.idroid.panel/dev.idroid.panel.MainActivity
+12-15 18:54:46.584 20115 27406 D MbrainDebugManagerImpl: getService failed
+12-15 18:54:50.179 20115 27383 W HeartRateOximetryLiceFactory: HeartRateOximetryLice is not supported
+12-15 18:54:50.182 20115 27383 D EngineManager: [trustedPrefixes] start ,isPreinstalledPath is false,prefix is com.transsion.,sourceDir is /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/base.apk,packageName.startsWith(prefix) is false,packageName is dev.idroid.panel
+12-15 18:54:50.183 20115 27383 D EngineManager: [trustedPrefixes] start ,isPreinstalledPath is false,prefix is tech.palm.,sourceDir is /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/base.apk,packageName.startsWith(prefix) is false,packageName is dev.idroid.panel
+12-15 18:54:50.183 20115 27383 D EngineManager: [trustedPrefixes] start ,isPreinstalledPath is false,prefix is com.mediatek.,sourceDir is /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/base.apk,packageName.startsWith(prefix) is false,packageName is dev.idroid.panel
+12-15 18:54:50.183 20115 27383 D EngineManager: [trustedPrefixes] start ,isPreinstalledPath is false,prefix is com.android.,sourceDir is /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/base.apk,packageName.startsWith(prefix) is false,packageName is dev.idroid.panel
+12-15 18:54:50.184 20115 27383 D EngineManager: [trustedPrefixes] start ,isPreinstalledPath is false,prefix is com.google.,sourceDir is /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/base.apk,packageName.startsWith(prefix) is false,packageName is dev.idroid.panel
+12-15 18:54:50.184 20115 27383 D EngineManager: [trustedPrefixes] start ,isPreinstalledPath is false,prefix is android.,sourceDir is /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/base.apk,packageName.startsWith(prefix) is false,packageName is dev.idroid.panel
+12-15 18:54:50.200 20115 27383 D EngineManager: No trust condition matched. This is considered a third-party app.
+12-15 18:55:08.206 20115 27564 D os.confront: updateOpsMode -> package = dev.idroid.panel ,opsMode = 0
+12-15 18:57:13.189 20115 27564 D os.confront: updateOpsMode -> package = dev.idroid.panel ,opsMode = 0
+12-15 18:57:25.701 20115 27564 D os.confront: updateOpsMode -> package = dev.idroid.panel ,opsMode = 0
+12-15 18:57:53.967 20115 27564 D os.confront: updateOpsMode -> package = dev.idroid.panel ,opsMode = 0
+--------- beginning of main
+12-15 18:58:26.360 20115 27564 D Surface : lockHardwareCanvas
+12-15 18:58:26.785 20115 27356 E BufferQueueProducer: [72a48d0 SurfaceView[dev.idroid.panel/dev.idroid.panel.MainActivity]#1(BLAST Consumer)1](id:4e9300000001,api:0,p:-1,c:20115) disconnect: not connected (req=1)
+12-15 18:58:26.785 20115 27356 W libEGL  : EGLNativeWindowType 0xb400006ff44353c0 disconnect failed
+12-15 18:58:26.786 20115 20115 D BLASTBufferQueue: [72a48d0 SurfaceView[dev.idroid.panel/dev.idroid.panel.MainActivity]#1](f:0,a:3) destructor()
+12-15 18:58:26.786 20115 20115 D BufferQueueConsumer: [72a48d0 SurfaceView[dev.idroid.panel/dev.idroid.panel.MainActivity]#1(BLAST Consumer)1](id:4e9300000001,api:0,p:-1,c:20115) disconnect
+12-15 18:58:26.801 20115 20115 I iDroidCamera: paused, no stream
+12-15 18:58:26.814 20115 27566 I AudioTrack: stop(152): 0xb400006ff445b740, prior state:STATE_STOPPED, packageName: dev.idroid.panel
+12-15 18:58:26.817 20115 27566 D AudioTrack: ~AudioTrack(152): 0xb400006ff445b740
+12-15 18:58:26.817 20115 27566 I AudioTrack: stop(152): 0xb400006ff445b740, prior state:STATE_STOPPED, packageName: dev.idroid.panel
+12-15 18:58:26.817 20115 27566 D AudioTrackShared: this(0xb400006f3442ab30), mCblk(0x71a6f30000), front(0), mIsOut 1, interrupt() FUTEX_WAKE
+12-15 18:58:26.831 20115 20115 D SensorManager: unregisterListenerImpl pid=20115 uid=10372 sensor=NULL pkgName=dev.idroid.panel listener=dev.idroid.panel.MotionSensors@4e81403
+12-15 18:58:26.836 20115 20115 D SensorManager: unregisterListenerImpl pid=20115 uid=10372 sensor=NULL pkgName=dev.idroid.panel listener=dev.idroid.panel.MotionSensors$2@a3b9f80
+12-15 18:58:26.836 20115 20115 D SensorManager: unregisterListenerImpl pid=20115 uid=10372 sensor=NULL pkgName=dev.idroid.panel listener=dev.idroid.panel.MotionSensors$3@2fc19b9
+12-15 18:58:26.859 20115 27564 D SensorManager: unregisterListenerImpl pid=20115 uid=10372 sensor=NULL pkgName=dev.idroid.panel listener=dev.idroid.panel.MotionSensors@4e81403
+12-15 18:58:26.860 20115 27564 D SensorManager: unregisterListenerImpl pid=20115 uid=10372 sensor=NULL pkgName=dev.idroid.panel listener=dev.idroid.panel.MotionSensors$2@a3b9f80
+12-15 18:58:26.860 20115 27564 D SensorManager: unregisterListenerImpl pid=20115 uid=10372 sensor=NULL pkgName=dev.idroid.panel listener=dev.idroid.panel.MotionSensors$3@2fc19b9
+12-15 18:58:27.046 20115 27356 D BLASTBufferQueue: [VRI[MainActivity]#0](f:0,a:2) destructor()
+12-15 18:58:27.047 20115 27356 D BufferQueueConsumer: [VRI[MainActivity]#0(BLAST Consumer)0](id:4e9300000000,api:0,p:-1,c:20115) disconnect
+12-15 18:58:27.117 20115 20115 D ActivityThread: mToDestroying.remove:ActivityRecord{2122981 token=android.os.BinderProxy@628de5f {dev.idroid.panel/dev.idroid.panel.MainActivity}}
+12-15 18:58:27.139 20115 20115 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=dev.idroid.panel.MainActivity$2@6a474cd
+12-15 18:58:27.254 20115 20115 D View    : [Warning] assignParent to null: this = DecorView@bbe9eda[MainActivity]
+12-15 18:58:27.382 20115 20115 E ActivityThread: Activity dev.idroid.panel.MainActivity has leaked IntentReceiver android.hardware.SystemSensorManager$4@c1b59a6 that was originally registered here. Are you missing a call to unregisterReceiver()?
+12-15 18:58:27.382 20115 20115 E ActivityThread: android.app.IntentReceiverLeaked: Activity dev.idroid.panel.MainActivity has leaked IntentReceiver android.hardware.SystemSensorManager$4@c1b59a6 that was originally registered here. Are you missing a call to unregisterReceiver()?
+12-15 18:58:27.382 20115 20115 E ActivityThread: 	at android.app.LoadedApk$ReceiverDispatcher.<init>(LoadedApk.java:1928)
+12-15 18:58:27.382 20115 20115 E ActivityThread: 	at android.app.LoadedApk.getReceiverDispatcher(LoadedApk.java:1667)
+12-15 18:58:27.382 20115 20115 E ActivityThread: 	at android.app.ContextImpl.registerReceiverInternal(ContextImpl.java:2016)
+12-15 18:58:27.382 20115 20115 E ActivityThread: 	at android.app.ContextImpl.registerReceiver(ContextImpl.java:1975)
+12-15 18:58:27.382 20115 20115 E ActivityThread: 	at android.app.ContextImpl.registerReceiver(ContextImpl.java:1962)
+12-15 18:58:27.382 20115 20115 E ActivityThread: 	at android.content.ContextWrapper.registerReceiver(ContextWrapper.java:784)
+12-15 18:58:27.382 20115 20115 E ActivityThread: 	at android.hardware.SystemSensorManager.setupOpsModeBroadcastReceiver(SystemSensorManager.java:1389)
+12-15 18:58:27.382 20115 20115 E ActivityThread: 	at android.hardware.SystemSensorManager.registerListenerImpl(SystemSensorManager.java:352)
+12-15 18:58:27.382 20115 20115 E ActivityThread: 	at android.hardware.SensorManager.registerListener(SensorManager.java:878)
+12-15 18:58:27.382 20115 20115 E ActivityThread: 	at dev.idroid.panel.MotionSensors.rate(MotionSensors.java:97)
+12-15 18:58:27.382 20115 20115 E ActivityThread: 	at dev.idroid.panel.PanelLink.readLoop(PanelLink.java:318)
+12-15 18:58:27.382 20115 20115 E ActivityThread: 	at dev.idroid.panel.PanelLink.$r8$lambda$bJH5PGlyF8QNxwNEdNsj7VFhJGg(Unknown Source:0)
+12-15 18:58:27.382 20115 20115 E ActivityThread: 	at dev.idroid.panel.PanelLink$0.run(D8$$SyntheticClass:0)
+12-15 18:58:27.382 20115 20115 E ActivityThread: 	at java.lang.Thread.run(Thread.java:1564)
+12-15 18:58:37.677 20846 20846 I ev.idroid.panel: Late-enabling -Xcheck:jni
+12-15 18:58:37.773 20846 20846 I ev.idroid.panel: Using CollectorTypeCMC GC.
+12-15 18:58:37.803 20846 20846 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-15 18:58:37.831 20846 31601 W System  : ClassLoader referenced unknown path: /system/framework/transsion_scaler.jar
+12-15 18:58:37.832 20846 31601 E SurfaceFactory: getInstance: java.lang.ClassNotFoundException: com.transsion.rt.SurfaceFactoryImpl
+12-15 18:58:37.833 20846 31601 I SurfaceFactory: [static] sSurfaceFactory = com.transsion.scaler.view.SurfaceFactory@d9af868
+12-15 18:58:37.918 20846 20846 D nativeloader: Configuring clns-9 for other apk /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/lib/arm64:/data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/dev.idroid.panel
+12-15 18:58:37.934 20846 20846 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 18:58:37.934 20846 20846 I ev.idroid.panel: AssetManager2(0xb400006fa43f5d98) locale list changing from [] to [en-US]
+12-15 18:58:37.945 20846 20846 V GraphicsEnvironment: Currently set values for:
+12-15 18:58:37.945 20846 20846 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-15 18:58:37.945 20846 20846 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-15 18:58:37.945 20846 20846 V GraphicsEnvironment: dev.idroid.panel is not listed in per-application setting
+12-15 18:58:37.946 20846 20846 V GraphicsEnvironment: ANGLE allowlist from config: 
+12-15 18:58:37.946 20846 20846 V GraphicsEnvironment: dev.idroid.panel is not listed in ANGLE allowlist or settings, returning default
+12-15 18:58:37.946 20846 20846 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-15 18:58:37.951 20846 20846 I SmartGC : SmartGC disable
+12-15 18:58:37.953 20846 20846 I LoadedApk: No resource references to update in package com.transsion.thub.res
+12-15 18:58:37.954 20846 20846 I LoadedApk: No resource references to update in package com.transsion.theme.icon
+12-15 18:58:37.954 20846 20846 I LoadedApk: No resource references to update in package com.transsionui
+12-15 18:58:37.994 20846 20846 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 18:58:37.999 20846 31605 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-15 18:58:38.005 20846 20846 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 18:58:38.005 20846 20846 I ev.idroid.panel: AssetManager2(0xb400006fa43fc198) locale list changing from [] to [en-US]
+12-15 18:58:38.010 20846 31605 D libMEOW : meow new tls: 0xb400007094459080
+12-15 18:58:38.012 20846 20846 D ActivityThread: ++ activityComponent:dev.idroid.panel/dev.idroid.panel.MainActivity counts:1 ALEAK_CLEAR_SUPPORT:true
+12-15 18:58:38.019 20846 31605 D libMEOW : meow reload base cfg path: na
+12-15 18:58:38.019 20846 31605 D libMEOW : meow reload overlay cfg path: na
+12-15 18:58:38.020 20846 20846 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-15 18:58:38.020 20846 31605 W QT      : qt_process_init() called
+12-15 18:58:38.021 20846 31605 W QT      : Support!!
+12-15 18:58:38.029 20846 31605 I libMEOW_gift: open /data/performance/gift/arc.ini
+12-15 18:58:38.029 20846 31605 D libMEOW : applied 1 plugins for [dev.idroid.panel]:
+12-15 18:58:38.029 20846 31605 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb4000070e43ed010
+12-15 18:58:38.030 20846 31605 D libMEOW : rebuild call chain: 0xb400007094469090
+12-15 18:58:38.052 20846 20846 I CameraManagerGlobal: Connecting to camera service
+12-15 18:58:38.069 20846 31599 I CameraManagerGlobal: onTorchStatusChanged: +
+12-15 18:58:38.070 20846 20846 V CameraManagerGlobal: Camera id 0 has status changed to 0x1 for device 0
+12-15 18:58:38.079 20846 20846 D TranCamManagerExt: onStatusChangedLocked: dev.idroid.panel
+12-15 18:58:38.080 20846 20846 V CameraManagerGlobal: Camera id 1 has status changed to 0x1 for device 0
+12-15 18:58:38.080 20846 20846 D TranCamManagerExt: onStatusChangedLocked: dev.idroid.panel
+12-15 18:58:38.080 20846 20846 V CameraManagerGlobal: Camera id 2 has status changed to 0x1 for device 0
+12-15 18:58:38.080 20846 20846 D TranCamManagerExt: onStatusChangedLocked: dev.idroid.panel
+12-15 18:58:38.081 20846 20846 D TranCamManagerExt: onStatusChangedLocked: ignore id:2
+12-15 18:58:38.081 20846 20846 V CameraManagerGlobal: Camera id 3 has status changed to 0x1 for device 0
+12-15 18:58:38.081 20846 20846 D TranCamManagerExt: onStatusChangedLocked: dev.idroid.panel
+12-15 18:58:38.082 20846 20846 D TranCamManagerExt: onStatusChangedLocked: ignore id:3
+12-15 18:58:38.083 20846 20846 V CameraManagerGlobal: Camera id 4 has status changed to 0x1 for device 0
+12-15 18:58:38.083 20846 20846 D TranCamManagerExt: onStatusChangedLocked: dev.idroid.panel
+12-15 18:58:38.083 20846 20846 D TranCamManagerExt: onStatusChangedLocked: ignore id:4
+12-15 18:58:38.084 20846 20846 D TranCamManagerExt: extractCameraIdListLocked: dev.idroid.panel, idCount:0, cameraid:0
+12-15 18:58:38.084 20846 20846 D TranCamManagerExt: extractCameraIdListLocked: dev.idroid.panel, idCount:1, cameraid:1
+12-15 18:58:38.085 20846 31599 I CameraManagerGlobal: onTorchStatusChangedLocked: +
+12-15 18:58:38.085 20846 31599 V CameraManagerGlobal: Camera id 0 has torch status changed to 0x1 for device 0
+12-15 18:58:38.085 20846 31599 I CameraManagerGlobal: onTorchStatusChangedLocked: -
+12-15 18:58:38.085 20846 31599 I CameraManagerGlobal: onTorchStatusChanged: -
+12-15 18:58:38.086 20846 31599 I CameraManagerGlobal: onTorchStatusChanged: +
+12-15 18:58:38.086 20846 31599 I CameraManagerGlobal: onTorchStatusChangedLocked: +
+12-15 18:58:38.086 20846 31599 V CameraManagerGlobal: Camera id 1 has torch status changed to 0x1 for device 0
+12-15 18:58:38.086 20846 31599 I CameraManagerGlobal: onTorchStatusChangedLocked: -
+12-15 18:58:38.086 20846 31599 I CameraManagerGlobal: onTorchStatusChanged: -
+12-15 18:58:38.087 20846 31597 I CameraManagerGlobal: onTorchStatusChanged: +
+12-15 18:58:38.087 20846 31597 I CameraManagerGlobal: onTorchStatusChangedLocked: +
+12-15 18:58:38.087 20846 31597 V CameraManagerGlobal: Camera id 2 has torch status changed to 0x1 for device 0
+12-15 18:58:38.087 20846 31597 D TranCamManagerExt: id:2 ignore...
+12-15 18:58:38.087 20846 31597 I CameraManagerGlobal: onTorchStatusChanged: -
+12-15 18:58:38.087 20846 31597 I CameraManagerGlobal: onTorchStatusChanged: +
+12-15 18:58:38.087 20846 31597 I CameraManagerGlobal: onTorchStatusChangedLocked: +
+12-15 18:58:38.088 20846 31597 V CameraManagerGlobal: Camera id 3 has torch status changed to 0x1 for device 0
+12-15 18:58:38.088 20846 31597 D TranCamManagerExt: id:3 ignore...
+12-15 18:58:38.088 20846 31597 I CameraManagerGlobal: onTorchStatusChanged: -
+12-15 18:58:38.088 20846 31597 I CameraManagerGlobal: onTorchStatusChanged: +
+12-15 18:58:38.088 20846 20846 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+12-15 18:58:38.088 20846 31597 I CameraManagerGlobal: onTorchStatusChangedLocked: +
+12-15 18:58:38.089 20846 31597 V CameraManagerGlobal: Camera id 4 has torch status changed to 0x1 for device 0
+12-15 18:58:38.089 20846 31597 D TranCamManagerExt: id:4 ignore...
+12-15 18:58:38.089 20846 31597 I CameraManagerGlobal: onTorchStatusChanged: -
+12-15 18:58:38.113 20846 20846 I CameraManagerGlobal: postSingleTorchUpdate: +
+12-15 18:58:38.113 20846 20846 I CameraManagerGlobal: postSingleTorchUpdate: -
+12-15 18:58:38.113 20846 20846 I CameraManagerGlobal: postSingleTorchUpdate: +
+12-15 18:58:38.113 20846 20846 I CameraManagerGlobal: postSingleTorchUpdate: -
+12-15 18:58:38.113 20846 20846 D TranCamManagerExt: id:2 ignore...
+12-15 18:58:38.161 20846 20846 D nativeloader: Load /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/lib/arm64/libidroidpanel.so using class loader ns clns-9 (caller=/data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/base.apk): ok
+12-15 18:58:38.184 20846 20846 D os.SingleLiceFactory: instance successfully. com.transsion.widget.floatingtoolbar.stable.Lice@beb150c from com.android.internal.IInternalViewLice
+12-15 18:58:38.185 20846 20846 D os.SingleLice: instance successfully. com.transsion.whitenavigation.v1.WhiteNavigationLice@6c9ce55 from com.transsion.whitenavigation.WhiteNavigationLiceFactory
+12-15 18:58:38.185 20846 20846 D os.SingleLiceFactory: instance successfully. com.transsion.whitenavigation.v1.WhiteNavigationLice@6c9ce55 from com.android.internal.IInternalViewLice
+12-15 18:58:38.185 20846 20846 D os.SingleLice: instance successfully. com.transsion.lightstatusbar.LightStatusbarLice@b88f06a from com.transsion.lightstatusbar.LightStatusbarLiceFactory
+12-15 18:58:38.185 20846 20846 D os.SingleLiceFactory: instance successfully. com.transsion.lightstatusbar.LightStatusbarLice@b88f06a from com.android.internal.IInternalViewLice
+12-15 18:58:38.185 20846 20846 D os.SingleLice: instance successfully. com.transsion.screenshothelper.v1.ScreenShotHelperImplLice@e8ad95b from com.transsion.screenshothelper.ScreenShotHelperImplLiceFactory
+12-15 18:58:38.185 20846 20846 D os.SingleLiceFactory: instance successfully. com.transsion.screenshothelper.v1.ScreenShotHelperImplLice@e8ad95b from com.android.internal.IInternalViewLice
+12-15 18:58:38.186 20846 20846 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@6ba75f8 instead of com.transsion.flamboyant.FlamboyantLiceFactory  from com.android.internal.IInternalViewLice
+12-15 18:58:38.186 20846 20846 D os.LiceInfo: instance successfully. com.transsion.internal.InternalViewLice@325fad1 from com.android.internal.IInternalViewLice
+12-15 18:58:38.209 20846 31600 D ActivityThreadLice: received OSMessage 110001
+12-15 18:58:38.209 20846 31600 D ActivityThreadLice: send OSMessage 110001 to [-1]
+12-15 18:58:38.213 20846 31600 D OSServiceManager: update local os service os.activity from null to android.os.BinderProxy@7020c10
+12-15 18:58:38.229 20846 20846 D HapticPlayer: No  Support Richtap
+12-15 18:58:38.229 20846 20846 D HapticPlayer: no  Support Tiktap
+12-15 18:58:38.229 20846 20846 E HapticPlayer: Not Support vibrate ontouch !!
+12-15 18:58:38.230 20846 20846 I iDroidHaptic: played by Haptics
+12-15 18:58:38.243 20846 20846 E RianixiaAio: onTaskStackChanged Hook REACHED!
+12-15 18:58:38.243 20846 31630 I iDroid  : killAll: 158 entries, 0 ours, 7 ms
+12-15 18:58:38.320 20846 20846 W OemPorts10TUtils: No PKGNAMES for profile default
+12-15 18:58:38.332 20846 20846 W OemPorts10TUtils: No PKGNAMES for profile performance
+12-15 18:58:38.339 20846 20846 E RianixiaAio: AioThermalBridge.setMode called with: default
+12-15 18:58:38.344 20846 20846 E ServiceManager: error in isDeclared
+12-15 18:58:38.344 20846 20846 E ServiceManager: java.lang.SecurityException: SELinux denied for service.
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3356)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.os.Parcel.createException(Parcel.java:3340)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.os.Parcel.readException(Parcel.java:3323)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.os.Parcel.readException(Parcel.java:3265)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.os.IServiceManager$Stub$Proxy.isDeclared(IServiceManager.java:656)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.os.ServiceManagerProxy.isDeclared(ServiceManagerNative.java:104)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.os.ServiceManager.isDeclared(ServiceManager.java:297)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.os.ServiceManager.waitForDeclaredService(ServiceManager.java:353)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at com.android.internal.util.danda.AioThermalBridge.setMode(Unknown Source:50)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at com.android.internal.util.danda.OemPorts10TUtils.onTaskStackChanged(Unknown Source:420)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.app.Instrumentation.callActivityOnResume(Unknown Source:0)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.app.Activity.performResume(Activity.java:9348)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.app.ActivityThread.performResumeActivity(ActivityThread.java:5821)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.app.ActivityThread.handleResumeActivity(ActivityThread.java:5882)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.app.servertransaction.ResumeActivityItem.execute(ResumeActivityItem.java:90)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.app.servertransaction.ActivityTransactionItem.execute(ActivityTransactionItem.java:63)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.app.servertransaction.TransactionExecutor.executeLifecycleItem(TransactionExecutor.java:169)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:101)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:80)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2957)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.os.Looper.loopOnce(Looper.java:331)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.os.Looper.loop(Looper.java:440)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at android.app.ActivityThread.main(ActivityThread.java:9396)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:629)
+12-15 18:58:38.344 20846 20846 E ServiceManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1024)
+12-15 18:58:38.344 20846 20846 E RianixiaAio: Failed to find AIO daemon (waitForDeclaredService returned null)
+12-15 18:58:38.374 20846 20846 I TranVersion: TranVersion static initializer: default = 36.4.7.1
+12-15 18:58:38.374 20846 20846 I TranVersion:  debug = false, debug_version = 36.4.7.1
+12-15 18:58:38.376 20846 20846 W libc    : Access denied finding property "qemu.hw.mainkeys"
+12-15 18:58:38.387 20846 20846 D nativeloader: Load libpowerhalwrap_jni.so using system ns (caller=/system_ext/framework/mediatek-framework.jar): ok
+12-15 18:58:38.388 20846 20846 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 18:58:38.388 20846 20846 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 18:58:38.388 20846 20846 I M-ProMotion: M-ProMotion is disabled
+12-15 18:58:38.391 20846 31641 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 18:58:38.396 20846 20846 D os.SingleLiceFactory: instance successfully. com.transsion.widget.floatingtoolbar.stable.Lice@beb150c from android.view.inputmethod.IRemoteInputConnectionImplLice
+12-15 18:58:38.396 20846 20846 D os.LiceInfo: instance successfully. com.transsion.view.inputmethod.RemoteInputConnectionImplLice@cf43546 from android.view.inputmethod.IRemoteInputConnectionImplLice
+12-15 18:58:38.419 20846 20846 D os.SingleLiceFactory: instance successfully. com.transsion.displaycutout.stable.Lice@a52dab8 from android.view.IViewRootImplLice
+12-15 18:58:38.420 20846 20846 W os.SingleLiceFactory: instance failed. com.transsion.triplefingerscreenshot.TripleFingerScreenshotLiceFactory  from android.view.IViewRootImplLice
+12-15 18:58:38.420 20846 20846 D os.SingleLiceFactory: using android.view.IViewRootImplLice$DefaultImpl@63b6091 instead of com.transsion.triplefingerscreenshot.TripleFingerScreenshotLiceFactory  from android.view.IViewRootImplLice
+12-15 18:58:38.420 20846 20846 W os.SingleLiceFactory: instance failed. com.transsion.server.threefingerslideup.ThreeFingerSlideUpServiceLiceFactory  from android.view.IViewRootImplLice
+12-15 18:58:38.420 20846 20846 D os.SingleLiceFactory: using android.view.IViewRootImplLice$DefaultImpl@63b6091 instead of com.transsion.server.threefingerslideup.ThreeFingerSlideUpServiceLiceFactory  from android.view.IViewRootImplLice
+12-15 18:58:38.420 20846 20846 D os.LiceInfo: instance successfully. com.transsion.view.ViewRootImplLice@fda7bf6 from android.view.IViewRootImplLice
+12-15 18:58:38.429 20846 20846 D VRI[MainActivity]: hardware acceleration = true, forceHwAccelerated = false
+12-15 18:58:38.429 20846 20846 D os.SingleLiceFactory: instance successfully. com.transsion.widget.floatingtoolbar.stable.Lice@beb150c from android.view.IInsetsControllerLice
+12-15 18:58:38.430 20846 20846 D os.LiceInfo: instance successfully. com.transsion.view.InsetsControllerLice@b6ea64 from android.view.IInsetsControllerLice
+12-15 18:58:38.430 20846 20846 D InsetsController: Setting requestedVisibleTypes to -528 (was -9)
+12-15 18:58:38.432 20846 20846 D ViewRootImpl: setView appearance:0 dev.idroid.panel/dev.idroid.panel.MainActivity
+12-15 18:58:38.440 20846 20846 D InputEventReceiver: Input log is disabled in InputEventReceiver.
+12-15 18:58:38.458 20846 20846 D os.SingleLiceFactory: instance successfully. com.transsion.widget.floatingtoolbar.stable.Lice@beb150c from android.view.IViewLice
+12-15 18:58:38.458 20846 20846 D os.SingleLice: instance successfully. com.transsion.dragdrop.v1.DragDropLice@7dbb494 from com.transsion.dragdrop.DragDropLiceFactory
+12-15 18:58:38.458 20846 20846 D os.SingleLiceFactory: instance successfully. com.transsion.dragdrop.v1.DragDropLice@7dbb494 from android.view.IViewLice
+12-15 18:58:38.459 20846 20846 D os.LiceInfo: instance successfully. com.transsion.view.ViewLice@8092b3d from android.view.IViewLice
+12-15 18:58:38.483 20846 20846 E ev.idroid.panel: [perfctl] 20846 20846 FPSGO ver:0
+12-15 18:58:38.483 20846 20846 E ev.idroid.panel: [perfctl] 0 0 0 0
+12-15 18:58:38.483 20846 20846 D BufferQueueConsumer: [](id:516e00000000,api:0,p:-1,c:20846) connect: controlledByApp=false
+12-15 18:58:38.486 20846 20846 D BLASTBufferQueue: [VRI[MainActivity]#0](f:0,a:0) constructor()
+12-15 18:58:38.486 20846 20846 D BLASTBufferQueue: [VRI[MainActivity]#0](f:0,a:0) update width=1080 height=2400 format=-3 mTransformHint=0
+12-15 18:58:38.497 20846 20846 D BufferQueueConsumer: [](id:516e00000001,api:0,p:-1,c:20846) connect: controlledByApp=false
+12-15 18:58:38.497 20846 20846 D BLASTBufferQueue: [5422f32 SurfaceView[dev.idroid.panel/dev.idroid.panel.MainActivity]#1](f:0,a:0) constructor()
+12-15 18:58:38.498 20846 20846 D BLASTBufferQueue: [5422f32 SurfaceView[dev.idroid.panel/dev.idroid.panel.MainActivity]#1](f:0,a:0) update width=1080 height=2400 format=4 mTransformHint=0
+12-15 18:58:38.501 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:38.507 20846 31645 E perf_hint: createSessionUsingConfig: PerformanceHint cannot create session. PowerHintSessions are not supported!
+12-15 18:58:38.508 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:38.536 20846 31605 I GrallocExtra: gralloc_extra_query:is_SW3D 0
+12-15 18:58:38.537 20846 31605 D BLASTBufferQueue: [5422f32 SurfaceView[dev.idroid.panel/dev.idroid.panel.MainActivity]#1](f:0,a:1) acquireNextBufferLocked size=1080x2400 mFrameNumber=1 applyTransaction=true mTimestamp=9700029949038(auto) mPendingTransactions.size=0 graphicBufferId=89532888252416 transform=0
+12-15 18:58:38.537 20846 31605 D GameStrategyHelper: mTimedRenderingEnabled: true
+12-15 18:58:38.788 20846 31605 D BLASTBufferQueue: [VRI[MainActivity]#0](f:0,a:1) acquireNextBufferLocked size=1080x2400 mFrameNumber=1 applyTransaction=true mTimestamp=9700281141038(auto) mPendingTransactions.size=0 graphicBufferId=89532888252417 transform=0
+12-15 18:58:38.804 20846 31649 D LibMBrainProxy: Init Paramters
+12-15 18:58:38.805 20846 31669 D MbrainDebugManagerImpl: getService failed
+12-15 18:58:38.805 20846 31649 W ServiceManagerCppClient: Failed to get isDeclared for vendor.mediatek.hardware.mbrain.IMBrain/default: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+12-15 18:58:38.822 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:38.933 20846 31630 D TranCamManagerExt: extractCameraIdListLocked: dev.idroid.panel, idCount:0, cameraid:0
+12-15 18:58:38.933 20846 31630 D TranCamManagerExt: extractCameraIdListLocked: dev.idroid.panel, idCount:1, cameraid:1
+12-15 18:58:38.942 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:38.956 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.006 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.022 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.040 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.056 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.058 20846 31630 D TranStreamConfigurationMapExt: loadAppInfoFromXML 10
+12-15 18:58:39.073 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.089 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.106 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.122 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.139 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.156 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.172 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.179 20846 20846 I VRI[MainActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=655.25, y[0]=2399.875, rawx[0]=655.25, rawy[0]=2399.875, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9700667, downTime=9700595, deviceId=5, source=0x1002, displayId=0, eventId=1622852595 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 18:58:39.196 20846 31671 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=dev.idroid.panel
+12-15 18:58:39.203 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.210 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.235 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.236 20846 31684 I PowerHalMgrImpl: perfLockAcq is supported. 
+12-15 18:58:39.240 20846 31684 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 18:58:39.242 20846 31684 E ev.idroid.panel: legacy_receive_flag: 0
+12-15 18:58:39.242 20846 31684 D ev.idroid.panel: /proc/perfmgr_sbe/sbe_ioctl not exists: No such file or directory
+12-15 18:58:39.243 20846 31605 E ev.idroid.panel: legacy_receive_flag: 0
+12-15 18:58:39.243 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.252 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.252 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.252 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.256 20846 20846 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 18:58:39.259 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.268 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.268 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.268 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.275 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.283 20846 31684 I PowerHalMgrImpl: hdl:6059, pid:20846 
+12-15 18:58:39.285 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.285 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.285 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.293 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.301 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.301 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.301 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.308 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.318 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.319 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.319 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.328 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.333 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.333 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.333 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.344 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.350 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.350 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.350 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.358 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.368 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.368 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.368 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.375 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.386 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.386 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.386 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.393 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.402 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.402 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.402 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.411 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.420 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.420 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.420 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.425 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.437 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.437 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.437 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.442 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.452 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.453 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.453 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.461 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.468 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.468 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.468 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.477 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.484 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.484 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.484 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.491 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.500 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.500 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.500 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.509 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.518 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.518 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.518 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.524 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.534 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.534 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.534 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.543 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.550 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.550 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.550 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.558 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.569 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.569 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.569 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.571 20846 20846 I VRI[MainActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=662.6875, y[0]=2145.3125, rawx[0]=662.6875, rawy[0]=2145.3125, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9701060, downTime=9700595, deviceId=5, source=0x1002, displayId=0, eventId=759716469 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 24
+12-15 18:58:39.574 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.583 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.583 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.583 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.589 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.601 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.601 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.601 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.605 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.616 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.616 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.616 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.622 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.634 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.634 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.634 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.639 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.650 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.650 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.650 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.655 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.667 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.667 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.667 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.672 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.684 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.684 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.684 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.688 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.699 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.699 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.699 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.705 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.717 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.717 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.717 20846 31599 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:39.721 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.738 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.755 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.771 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.789 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.800 31692 31692 I AppVolumeXia: appvolumexia_init called in PID 31692, libaudioclient base 0x799b89f000
+12-15 18:58:39.801 31692 31692 I AppVolumeXia: appvolumexia_init hooked GOT in PID 31692
+12-15 18:58:39.801 31692 31692 I AppVolumeXia: App initialized in PID 31692 (UID 10372)
+12-15 18:58:39.802 31692 31692 I AppVolumeXia: Hooked releaseBuffer at 0x799b968220
+12-15 18:58:39.805 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.822 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.838 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.855 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.870 31692 31692 E libgpuhost.so: [perfctl] 31692 31692 FPSGO ver:0
+12-15 18:58:39.870 31692 31692 E libgpuhost.so: [perfctl] 0 0 0 0
+12-15 18:58:39.871 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.879 31692 31692 D BufferQueueConsumer: [](id:7bcc00000000,api:0,p:-1,c:31692) connect: controlledByApp=true
+12-15 18:58:39.916 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.922 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.922 31692 31692 I hook_impl: hook_android_load_sphal_library: filename: vulkan.mali.so
+12-15 18:58:39.922 31692 31692 I hook_impl: hook_android_dlopen_ext: filename: vulkan.mali.so
+12-15 18:58:39.928 31692 31692 I hook_impl: hook_android_dlopen_ext: loading custom driver: /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/lib/arm64/libvulkan_g77_p5r.so
+12-15 18:58:39.938 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.955 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.971 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:39.989 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.005 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.021 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.021 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.version.override"
+12-15 18:58:40.022 31692 31692 W libc    : Access denied finding property "vendor.mesa.panvk.debug"
+12-15 18:58:40.022 31692 31692 W libc    : Access denied finding property "vendor.mesa.pan.cpu.trace"
+12-15 18:58:40.023 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.trace"
+12-15 18:58:40.023 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.trace.per.submit"
+12-15 18:58:40.023 31692 31692 W libc    : Access denied finding property "vendor.mesa.gallium.print.options"
+12-15 18:58:40.023 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.trace.frame"
+12-15 18:58:40.023 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.trace.trigger"
+12-15 18:58:40.029 31692 31692 W libc    : Access denied finding property "vendor.mesa.force.vk.vendor"
+12-15 18:58:40.029 31692 31692 W libc    : Access denied finding property "vendor.mesa.force.vk.devicename"
+12-15 18:58:40.029 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.wsi.force.bgra8.unorm.first"
+12-15 18:58:40.029 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.wsi.force.swapchain.to.current.extent"
+12-15 18:58:40.029 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.wsi.disable.unordered.submits"
+12-15 18:58:40.030 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.x11.ignore.suboptimal"
+12-15 18:58:40.030 31692 31692 W libc    : Access denied finding property "vendor.mesa.adaptive.sync"
+12-15 18:58:40.030 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.x11.override.min.image.count"
+12-15 18:58:40.030 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.x11.strict.image.count"
+12-15 18:58:40.030 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.x11.ensure.min.image.count"
+12-15 18:58:40.030 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.google.display.timing"
+12-15 18:58:40.030 31692 31692 W libc    : Access denied finding property "vendor.mesa.pan.compute.core.mask"
+12-15 18:58:40.030 31692 31692 W libc    : Access denied finding property "vendor.mesa.pan.fragment.core.mask"
+12-15 18:58:40.030 31692 31692 W libc    : Access denied finding property "vendor.mesa.pan.enable.vertex.pipeline.stores.atomics"
+12-15 18:58:40.030 31692 31692 W libc    : Access denied finding property "vendor.mesa.pan.force.enable.shader.atomics"
+12-15 18:58:40.030 31692 31692 W libc    : Access denied finding property "vendor.mesa.heap.memory.percent"
+12-15 18:58:40.030 31692 31692 W libc    : Access denied finding property "vendor.mesa.driconf.executable.override"
+12-15 18:58:40.031 31692 31692 W libc    : Access denied finding property "vendor.mesa.process.name"
+12-15 18:58:40.037 31692 31692 W libc    : Access denied finding property "vendor.mesa.log"
+12-15 18:58:40.037 31692 31692 W libc    : Access denied finding property "vendor.mesa.log.level"
+12-15 18:58:40.037 31692 31692 W libc    : Access denied finding property "vendor.mesa.log.prefix"
+12-15 18:58:40.037 31692 31692 W libc    : Access denied finding property "vendor.mesa.log.file.auto"
+12-15 18:58:40.037 31692 31692 W libc    : Access denied finding property "vendor.mesa.log.file"
+12-15 18:58:40.037 31692 31692 I MESA    : kbase: JM driver, uAPI version 11.38, page_size=4096
+12-15 18:58:40.039 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.054 31692 31692 I MESA    : kbase: MediaTek JM atom layout (frame_nr), stride 64, probe event 0x1
+12-15 18:58:40.055 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.061 31692 31692 I MESA    : kbase: gpu_id 0x90800011 coherency features 0x1f selected 0x301 platform mt6893 kernel 5.10.270-StargazerKernel-CelestialSphere
+12-15 18:58:40.061 31692 31692 W libc    : Access denied finding property "vendor.mesa.panvk.kbase.zero.all"
+12-15 18:58:40.061 31692 31692 I MESA    : kbase: faux quirks: inner-shareable imports off, uncached dma-heap on
+12-15 18:58:40.061 31692 31692 W libc    : Access denied finding property "vendor.mesa.panvk.kbase.dvfs"
+12-15 18:58:40.062 31692 31692 W libc    : Access denied finding property "vendor.mesa.panvk.kbase.one.group"
+12-15 18:58:40.062 31692 31692 I MESA    : panvk: gpu_id 0x90800011 variant 0 arch v9 model Mali-G77 texture_features 0xf7fffffe 0xc3fff7ff 0xbfe1ff9f 0x10f6
+12-15 18:58:40.062 31692 31692 I MESA    : panvk: BC emulation off (native compressed mask 0xf7fffffe)
+12-15 18:58:40.062 31692 31692 W libc    : Access denied finding property "vendor.mesa.panvk.kbase.heap.percent"
+12-15 18:58:40.062 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.ignore.conformance.warning"
+12-15 18:58:40.062 31692 31692 W MESA    : No gralloc hwmodule detected (video buffers won't be supported)
+12-15 18:58:40.062 31692 31692 I MESA    : Using fallback gralloc implementation
+12-15 18:58:40.062 31692 31692 W libc    : Access denied finding property "vendor.mesa.panvk.v9.no.khr.exts"
+12-15 18:58:40.062 31692 31692 W libc    : Access denied finding property "vendor.mesa.panvk.v9.fp16"
+12-15 18:58:40.062 31692 31692 W libc    : Access denied finding property "vendor.mesa.panvk.v9.no.geom.psize"
+12-15 18:58:40.066 31692 31692 W libc    : Access denied finding property "vendor.mesa.bifrost.mesa.debug"
+12-15 18:58:40.066 31692 31692 W libc    : Access denied finding property "vendor.mesa.disk.cache.single.file"
+12-15 18:58:40.066 31692 31692 W libc    : Access denied finding property "vendor.mesa.disk.cache.database"
+12-15 18:58:40.066 31692 31692 W libc    : Access denied finding property "vendor.mesa.disk.cache.multi.file"
+12-15 18:58:40.066 31692 31692 W libc    : Access denied finding property "vendor.mesa.shader.cache.disable"
+12-15 18:58:40.066 31692 31692 W libc    : Access denied finding property "vendor.mesa.glsl.disable.io.opt"
+12-15 18:58:40.066 31692 31692 W libc    : Access denied finding property "vendor.mesa.shader.cache.show.stats"
+12-15 18:58:40.067 31692 31692 W libc    : Access denied finding property "vendor.mesa.disk.cache.combine.rw.with.ro.foz"
+12-15 18:58:40.067 31692 31692 W libc    : Access denied finding property "vendor.mesa.panvk.ubo.range.1m"
+12-15 18:58:40.067 31692 31692 W libc    : Access denied finding property "vendor.mesa.panvk.v9.no.geom.limits"
+12-15 18:58:40.067 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.wsi.debug"
+12-15 18:58:40.067 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.wsi.present.mode"
+12-15 18:58:40.067 31692 31692 W libc    : Access denied finding property "vendor.mesa.vk.wsi.headless.swapchain"
+12-15 18:58:40.068 31692 31711 W libc    : Access denied finding property "vendor.mesa.gallium.override.cpu.caps"
+12-15 18:58:40.070 31692 31711 W libc    : Access denied finding property "vendor.mesa.gallium.dump.cpu"
+12-15 18:58:40.072 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.091 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.108 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.121 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.138 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.154 20846 31630 W iDroid  : the GPU's host did not start with PanVK Mali-G77
+12-15 18:58:40.154 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.171 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.188 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.204 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.221 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.239 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.255 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.269 31708 31708 I AppVolumeXia: appvolumexia_init called in PID 31708, libaudioclient base 0x70c9eb4000
+12-15 18:58:40.269 31708 31708 I AppVolumeXia: appvolumexia_init hooked GOT in PID 31708
+12-15 18:58:40.269 31708 31708 I AppVolumeXia: App initialized in PID 31708 (UID 10372)
+12-15 18:58:40.270 31708 31708 I AppVolumeXia: Hooked releaseBuffer at 0x70c9f7d220
+12-15 18:58:40.271 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.289 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.305 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.322 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.338 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.355 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.371 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.388 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.405 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.421 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.437 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.454 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.471 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.488 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.504 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.522 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.529 31713 31713 I AppVolumeXia: appvolumexia_init called in PID 31713, libaudioclient base 0x7ca1ca7000
+12-15 18:58:40.529 31713 31713 I AppVolumeXia: appvolumexia_init hooked GOT in PID 31713
+12-15 18:58:40.529 31713 31713 I AppVolumeXia: App initialized in PID 31713 (UID 10372)
+12-15 18:58:40.531 31713 31713 I AppVolumeXia: Hooked releaseBuffer at 0x7ca1d70220
+12-15 18:58:40.539 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.555 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.572 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.573 31713 31713 E libgpuhost.so: [perfctl] 31713 31713 FPSGO ver:0
+12-15 18:58:40.573 31713 31713 E libgpuhost.so: [perfctl] 0 0 0 0
+12-15 18:58:40.575 31713 31713 D BufferQueueConsumer: [](id:7be100000000,api:0,p:-1,c:31713) connect: controlledByApp=true
+12-15 18:58:40.590 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.600 31713 31713 W libc    : Access denied finding property "vendor.mesa.panvk.debug"
+12-15 18:58:40.600 31713 31713 W libc    : Access denied finding property "vendor.mesa.pan.cpu.trace"
+12-15 18:58:40.601 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.version.override"
+12-15 18:58:40.601 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.trace"
+12-15 18:58:40.601 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.trace.per.submit"
+12-15 18:58:40.601 31713 31713 W libc    : Access denied finding property "vendor.mesa.gallium.print.options"
+12-15 18:58:40.601 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.trace.frame"
+12-15 18:58:40.601 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.trace.trigger"
+12-15 18:58:40.601 31713 31713 W libc    : Access denied finding property "vendor.mesa.force.vk.vendor"
+12-15 18:58:40.601 31713 31713 W libc    : Access denied finding property "vendor.mesa.force.vk.devicename"
+12-15 18:58:40.601 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.wsi.force.bgra8.unorm.first"
+12-15 18:58:40.601 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.wsi.force.swapchain.to.current.extent"
+12-15 18:58:40.601 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.wsi.disable.unordered.submits"
+12-15 18:58:40.601 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.x11.ignore.suboptimal"
+12-15 18:58:40.601 31713 31713 W libc    : Access denied finding property "vendor.mesa.adaptive.sync"
+12-15 18:58:40.601 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.x11.override.min.image.count"
+12-15 18:58:40.601 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.x11.strict.image.count"
+12-15 18:58:40.601 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.x11.ensure.min.image.count"
+12-15 18:58:40.602 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.google.display.timing"
+12-15 18:58:40.602 31713 31713 W libc    : Access denied finding property "vendor.mesa.pan.compute.core.mask"
+12-15 18:58:40.602 31713 31713 W libc    : Access denied finding property "vendor.mesa.pan.fragment.core.mask"
+12-15 18:58:40.602 31713 31713 W libc    : Access denied finding property "vendor.mesa.pan.enable.vertex.pipeline.stores.atomics"
+12-15 18:58:40.602 31713 31713 W libc    : Access denied finding property "vendor.mesa.pan.force.enable.shader.atomics"
+12-15 18:58:40.602 31713 31713 W libc    : Access denied finding property "vendor.mesa.heap.memory.percent"
+12-15 18:58:40.602 31713 31713 W libc    : Access denied finding property "vendor.mesa.driconf.executable.override"
+12-15 18:58:40.602 31713 31713 W libc    : Access denied finding property "vendor.mesa.process.name"
+12-15 18:58:40.603 31713 31713 W libc    : Access denied finding property "vendor.mesa.log"
+12-15 18:58:40.603 31713 31713 W libc    : Access denied finding property "vendor.mesa.log.level"
+12-15 18:58:40.603 31713 31713 W libc    : Access denied finding property "vendor.mesa.log.prefix"
+12-15 18:58:40.603 31713 31713 W libc    : Access denied finding property "vendor.mesa.log.file.auto"
+12-15 18:58:40.603 31713 31713 W libc    : Access denied finding property "vendor.mesa.log.file"
+12-15 18:58:40.603 31713 31713 I MESA    : kbase: JM driver, uAPI version 11.38, page_size=4096
+12-15 18:58:40.604 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.613 31713 31713 I MESA    : kbase: MediaTek JM atom layout (frame_nr), stride 64, probe event 0x1
+12-15 18:58:40.613 31713 31713 I MESA    : kbase: gpu_id 0x90800011 coherency features 0x1f selected 0x301 platform mt6893 kernel 5.10.270-StargazerKernel-CelestialSphere
+12-15 18:58:40.613 31713 31713 W libc    : Access denied finding property "vendor.mesa.panvk.kbase.zero.all"
+12-15 18:58:40.613 31713 31713 I MESA    : kbase: faux quirks: inner-shareable imports off, uncached dma-heap on
+12-15 18:58:40.613 31713 31713 W libc    : Access denied finding property "vendor.mesa.panvk.kbase.dvfs"
+12-15 18:58:40.614 31713 31713 W libc    : Access denied finding property "vendor.mesa.panvk.kbase.one.group"
+12-15 18:58:40.614 31713 31713 I MESA    : panvk: gpu_id 0x90800011 variant 0 arch v9 model Mali-G77 texture_features 0xf7fffffe 0xc3fff7ff 0xbfe1ff9f 0x10f6
+12-15 18:58:40.614 31713 31713 I MESA    : panvk: BC emulation off (native compressed mask 0xf7fffffe)
+12-15 18:58:40.614 31713 31713 W libc    : Access denied finding property "vendor.mesa.panvk.kbase.heap.percent"
+12-15 18:58:40.614 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.ignore.conformance.warning"
+12-15 18:58:40.614 31713 31713 W MESA    : No gralloc hwmodule detected (video buffers won't be supported)
+12-15 18:58:40.614 31713 31713 I MESA    : Using fallback gralloc implementation
+12-15 18:58:40.614 31713 31713 W libc    : Access denied finding property "vendor.mesa.panvk.v9.no.khr.exts"
+12-15 18:58:40.614 31713 31713 W libc    : Access denied finding property "vendor.mesa.panvk.v9.fp16"
+12-15 18:58:40.614 31713 31713 W libc    : Access denied finding property "vendor.mesa.panvk.v9.no.geom.psize"
+12-15 18:58:40.614 31713 31713 W libc    : Access denied finding property "vendor.mesa.bifrost.mesa.debug"
+12-15 18:58:40.614 31713 31713 W libc    : Access denied finding property "vendor.mesa.disk.cache.single.file"
+12-15 18:58:40.614 31713 31713 W libc    : Access denied finding property "vendor.mesa.disk.cache.database"
+12-15 18:58:40.614 31713 31713 W libc    : Access denied finding property "vendor.mesa.disk.cache.multi.file"
+12-15 18:58:40.614 31713 31713 W libc    : Access denied finding property "vendor.mesa.shader.cache.disable"
+12-15 18:58:40.615 31713 31713 W libc    : Access denied finding property "vendor.mesa.glsl.disable.io.opt"
+12-15 18:58:40.615 31713 31713 W libc    : Access denied finding property "vendor.mesa.shader.cache.show.stats"
+12-15 18:58:40.615 31713 31713 W libc    : Access denied finding property "vendor.mesa.disk.cache.combine.rw.with.ro.foz"
+12-15 18:58:40.615 31713 31713 W libc    : Access denied finding property "vendor.mesa.panvk.ubo.range.1m"
+12-15 18:58:40.615 31713 31713 W libc    : Access denied finding property "vendor.mesa.panvk.v9.no.geom.limits"
+12-15 18:58:40.615 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.wsi.debug"
+12-15 18:58:40.616 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.wsi.present.mode"
+12-15 18:58:40.616 31713 31713 W libc    : Access denied finding property "vendor.mesa.vk.wsi.headless.swapchain"
+12-15 18:58:40.617 31713 31724 W libc    : Access denied finding property "vendor.mesa.gallium.override.cpu.caps"
+12-15 18:58:40.618 31713 31724 W libc    : Access denied finding property "vendor.mesa.gallium.dump.cpu"
+12-15 18:58:40.621 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.638 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.647 31708 31708 I AppVolumeXia: appvolumexia_init called in PID 31708, libaudioclient base 0x757a438000
+12-15 18:58:40.647 31708 31708 I AppVolumeXia: appvolumexia_init hooked GOT in PID 31708
+12-15 18:58:40.647 31708 31708 I AppVolumeXia: App initialized in PID 31708 (UID 10372)
+12-15 18:58:40.658 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.659 31708 31708 I AppVolumeXia: Hooked releaseBuffer at 0x757a501220
+12-15 18:58:40.669 20846 31645 I iDroid  : display link: the host is here
+12-15 18:58:40.672 20846 31645 I iDroid  : display link: the host is gone
+12-15 18:58:40.696 20846 31645 I iDroid  : display link: the host is here
+12-15 18:58:40.698 20846 31630 W iDroid  : the GPU's host did not start with PanVK Mali-G77 (vkshim)
+12-15 18:58:40.704 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.716 31708 31708 W RefBase : RefBase: Explicit destruction, weak count = 0 (in 0x75671f88d8). Use sp<> to manage this object. Note - if weak count is 0, this leaks mRefs (weakref_impl).
+12-15 18:58:40.722 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.738 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.755 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.759 31708 31708 D RefBase :   #00 pc 00000000000735d0  /apex/com.android.runtime/lib64/bionic/libc.so (__cxa_finalize+224) (BuildId: 8d3e912b5df82ae01bb1e4fd3a02b3c1)
+12-15 18:58:40.759 31708 31708 D RefBase :   #01 pc 0000000000078354  /apex/com.android.runtime/lib64/bionic/libc.so (exit+36) (BuildId: 8d3e912b5df82ae01bb1e4fd3a02b3c1)
+12-15 18:58:40.759 31708 31708 D RefBase :   #02 pc 000000000006bc1c  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+124) (BuildId: 8d3e912b5df82ae01bb1e4fd3a02b3c1)
+12-15 18:58:40.771 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.784 20846 31645 I iDroid  : display link: the host is gone
+12-15 18:58:40.788 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.805 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.822 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.837 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.857 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.888 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.910 20846 20846 D Surface : lockHardwareCanvas
+12-15 18:58:40.981 20846 31605 E BufferQueueProducer: [5422f32 SurfaceView[dev.idroid.panel/dev.idroid.panel.MainActivity]#1(BLAST Consumer)1](id:516e00000001,api:0,p:-1,c:20846) disconnect: not connected (req=1)
+12-15 18:58:40.981 20846 31605 W libEGL  : EGLNativeWindowType 0xb400006ff4438740 disconnect failed
+12-15 18:58:40.983 20846 20846 D BLASTBufferQueue: [5422f32 SurfaceView[dev.idroid.panel/dev.idroid.panel.MainActivity]#1](f:0,a:3) destructor()
+12-15 18:58:40.983 20846 20846 D BufferQueueConsumer: [5422f32 SurfaceView[dev.idroid.panel/dev.idroid.panel.MainActivity]#1(BLAST Consumer)1](id:516e00000001,api:0,p:-1,c:20846) disconnect
+12-15 18:58:41.058 20846 20846 I iDroidCamera: paused, no stream
+12-15 18:58:41.068 31732 31732 I AppVolumeXia: appvolumexia_init called in PID 31732, libaudioclient base 0x7d67c5e000
+12-15 18:58:41.069 31732 31732 I AppVolumeXia: appvolumexia_init hooked GOT in PID 31732
+12-15 18:58:41.069 31732 31732 I AppVolumeXia: App initialized in PID 31732 (UID 10372)
+12-15 18:58:41.080 31732 31732 I AppVolumeXia: Hooked releaseBuffer at 0x7d67d27220
+12-15 18:58:41.119 20846 31605 D BLASTBufferQueue: [VRI[MainActivity]#0](f:0,a:3) destructor()
+12-15 18:58:41.122 20846 31605 D BufferQueueConsumer: [VRI[MainActivity]#0(BLAST Consumer)0](id:516e00000000,api:0,p:-1,c:20846) disconnect
+12-15 18:58:41.123 20846 31593 W ev.idroid.panel: userfaultfd: MOVE ioctl seems unsupported: Connection timed out
+12-15 18:58:41.167 31732 31732 E libgpuhost.so: [perfctl] 31732 31732 FPSGO ver:0
+12-15 18:58:41.168 31732 31732 E libgpuhost.so: [perfctl] 0 0 0 0
+12-15 18:58:41.171 31732 31732 D BufferQueueConsumer: [](id:7bf400000000,api:0,p:-1,c:31732) connect: controlledByApp=true
+12-15 18:58:41.203 31732 31732 I hook_impl: hook_android_load_sphal_library: filename: vulkan.mali.so
+12-15 18:58:41.204 31732 31732 I hook_impl: hook_android_dlopen_ext: filename: vulkan.mali.so
+12-15 18:58:41.208 31732 31732 I hook_impl: hook_android_dlopen_ext: loading custom driver: /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/lib/arm64/libvulkan_g77_p5r.so
+12-15 18:58:41.220 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.version.override"
+12-15 18:58:41.221 31732 31732 W libc    : Access denied finding property "vendor.mesa.panvk.debug"
+12-15 18:58:41.221 31732 31732 W libc    : Access denied finding property "vendor.mesa.pan.cpu.trace"
+12-15 18:58:41.223 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.trace"
+12-15 18:58:41.224 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.trace.per.submit"
+12-15 18:58:41.224 31732 31732 W libc    : Access denied finding property "vendor.mesa.gallium.print.options"
+12-15 18:58:41.224 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.trace.frame"
+12-15 18:58:41.225 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.trace.trigger"
+12-15 18:58:41.225 31732 31732 W libc    : Access denied finding property "vendor.mesa.force.vk.vendor"
+12-15 18:58:41.226 31732 31732 W libc    : Access denied finding property "vendor.mesa.force.vk.devicename"
+12-15 18:58:41.226 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.wsi.force.bgra8.unorm.first"
+12-15 18:58:41.226 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.wsi.force.swapchain.to.current.extent"
+12-15 18:58:41.227 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.wsi.disable.unordered.submits"
+12-15 18:58:41.227 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.x11.ignore.suboptimal"
+12-15 18:58:41.228 31732 31732 W libc    : Access denied finding property "vendor.mesa.adaptive.sync"
+12-15 18:58:41.228 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.x11.override.min.image.count"
+12-15 18:58:41.228 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.x11.strict.image.count"
+12-15 18:58:41.229 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.x11.ensure.min.image.count"
+12-15 18:58:41.229 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.google.display.timing"
+12-15 18:58:41.229 31732 31732 W libc    : Access denied finding property "vendor.mesa.pan.compute.core.mask"
+12-15 18:58:41.229 31732 31732 W libc    : Access denied finding property "vendor.mesa.pan.fragment.core.mask"
+12-15 18:58:41.229 31732 31732 W libc    : Access denied finding property "vendor.mesa.pan.enable.vertex.pipeline.stores.atomics"
+12-15 18:58:41.229 31732 31732 W libc    : Access denied finding property "vendor.mesa.pan.force.enable.shader.atomics"
+12-15 18:58:41.229 31732 31732 W libc    : Access denied finding property "vendor.mesa.heap.memory.percent"
+12-15 18:58:41.229 31732 31732 W libc    : Access denied finding property "vendor.mesa.driconf.executable.override"
+12-15 18:58:41.230 31732 31732 W libc    : Access denied finding property "vendor.mesa.process.name"
+12-15 18:58:41.231 31732 31732 W libc    : Access denied finding property "vendor.mesa.log"
+12-15 18:58:41.231 31732 31732 W libc    : Access denied finding property "vendor.mesa.log.level"
+12-15 18:58:41.232 31732 31732 W libc    : Access denied finding property "vendor.mesa.log.prefix"
+12-15 18:58:41.232 31732 31732 W libc    : Access denied finding property "vendor.mesa.log.file.auto"
+12-15 18:58:41.232 31732 31732 W libc    : Access denied finding property "vendor.mesa.log.file"
+12-15 18:58:41.232 31732 31732 I MESA    : kbase: JM driver, uAPI version 11.38, page_size=4096
+12-15 18:58:41.233 31732 31732 I MESA    : kbase: MediaTek JM atom layout (frame_nr), stride 64, probe event 0x1
+12-15 18:58:41.234 31732 31732 I MESA    : kbase: gpu_id 0x90800011 coherency features 0x1f selected 0x301 platform mt6893 kernel 5.10.270-StargazerKernel-CelestialSphere
+12-15 18:58:41.234 31732 31732 W libc    : Access denied finding property "vendor.mesa.panvk.kbase.zero.all"
+12-15 18:58:41.235 31732 31732 I MESA    : kbase: faux quirks: inner-shareable imports off, uncached dma-heap on
+12-15 18:58:41.235 31732 31732 W libc    : Access denied finding property "vendor.mesa.panvk.kbase.dvfs"
+12-15 18:58:41.235 31732 31732 W libc    : Access denied finding property "vendor.mesa.panvk.kbase.one.group"
+12-15 18:58:41.236 31732 31732 I MESA    : panvk: gpu_id 0x90800011 variant 0 arch v9 model Mali-G77 texture_features 0xf7fffffe 0xc3fff7ff 0xbfe1ff9f 0x10f6
+12-15 18:58:41.236 31732 31732 I MESA    : panvk: BC emulation off (native compressed mask 0xf7fffffe)
+12-15 18:58:41.236 31732 31732 W libc    : Access denied finding property "vendor.mesa.panvk.kbase.heap.percent"
+12-15 18:58:41.237 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.ignore.conformance.warning"
+12-15 18:58:41.237 31732 31732 W MESA    : No gralloc hwmodule detected (video buffers won't be supported)
+12-15 18:58:41.237 31732 31732 I MESA    : Using fallback gralloc implementation
+12-15 18:58:41.237 31732 31732 W libc    : Access denied finding property "vendor.mesa.panvk.v9.no.khr.exts"
+12-15 18:58:41.237 31732 31732 W libc    : Access denied finding property "vendor.mesa.panvk.v9.fp16"
+12-15 18:58:41.238 31732 31732 W libc    : Access denied finding property "vendor.mesa.panvk.v9.no.geom.psize"
+12-15 18:58:41.238 31732 31732 W libc    : Access denied finding property "vendor.mesa.bifrost.mesa.debug"
+12-15 18:58:41.238 31732 31732 W libc    : Access denied finding property "vendor.mesa.disk.cache.single.file"
+12-15 18:58:41.238 31732 31732 W libc    : Access denied finding property "vendor.mesa.disk.cache.database"
+12-15 18:58:41.239 31732 31732 W libc    : Access denied finding property "vendor.mesa.disk.cache.multi.file"
+12-15 18:58:41.239 31732 31732 W libc    : Access denied finding property "vendor.mesa.shader.cache.disable"
+12-15 18:58:41.239 31732 31732 W libc    : Access denied finding property "vendor.mesa.glsl.disable.io.opt"
+12-15 18:58:41.239 31732 31732 W libc    : Access denied finding property "vendor.mesa.shader.cache.show.stats"
+12-15 18:58:41.240 31732 31732 W libc    : Access denied finding property "vendor.mesa.disk.cache.combine.rw.with.ro.foz"
+12-15 18:58:41.240 31732 31732 W libc    : Access denied finding property "vendor.mesa.panvk.ubo.range.1m"
+12-15 18:58:41.240 31732 31732 W libc    : Access denied finding property "vendor.mesa.panvk.v9.no.geom.limits"
+12-15 18:58:41.240 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.wsi.debug"
+12-15 18:58:41.241 31732 31746 W libc    : Access denied finding property "vendor.mesa.gallium.override.cpu.caps"
+12-15 18:58:41.241 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.wsi.present.mode"
+12-15 18:58:41.241 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.wsi.headless.swapchain"
+12-15 18:58:41.242 31732 31746 W libc    : Access denied finding property "vendor.mesa.gallium.dump.cpu"
+12-15 18:58:41.266 31732 31732 W libc    : Access denied finding property "vendor.mesa.panvk.no.depth.blit.dst"
+12-15 18:58:41.267 31732 31732 W libc    : Access denied finding property "vendor.mesa.panvk.v9.no.linear.bc"
+12-15 18:58:41.276 31732 31732 I MESA    : kbase: MediaTek JM atom layout (frame_nr), stride 64, probe event 0x1
+12-15 18:58:41.306 31732 31732 I MESA    : kbase: mem_alloc via ALLOC
+12-15 18:58:41.553 31732 31732 W libc    : Access denied finding property "vendor.mesa.vk.enable.pipeline.cache"
+12-15 18:58:41.597 31732 31732 W libc    : Access denied finding property "vendor.mesa.panvk.lazy.after.mb"
+12-15 18:58:41.647 31744 31744 I AppVolumeXia: appvolumexia_init called in PID 31744, libaudioclient base 0x7685077000
+12-15 18:58:41.647 31744 31744 I AppVolumeXia: appvolumexia_init hooked GOT in PID 31744
+12-15 18:58:41.647 31744 31744 I AppVolumeXia: App initialized in PID 31744 (UID 10372)
+12-15 18:58:41.648 31732 31732 W libc    : Access denied finding property "vendor.mesa.panvk.lab.bc13.compute"
+12-15 18:58:41.649 31744 31744 I AppVolumeXia: Hooked releaseBuffer at 0x7685140220
+12-15 18:58:41.679 31732 31732 W libc    : Access denied finding property "vendor.mesa.panvk.lab.jmtess.stats"
+12-15 18:58:41.679 31732 31732 W libc    : Access denied finding property "vendor.mesa.panvk.tess.legacy"
+12-15 18:58:41.765 20846 31630 I iDroid  : the GPU's host is up (PanVK Mali-G77, APPS)
+12-15 18:58:41.784 31732 31765 E gralloc4: ERROR: Format allocation info not found for format: 38
+12-15 18:58:41.787 31732 31765 E gralloc4: ERROR: Format allocation info not found for format: 0
+12-15 18:58:41.787 31732 31765 E gralloc4: Invalid base format! req_base_format = 0x0, req_format = 0x38, type = 0x0
+12-15 18:58:41.787 31732 31765 E gralloc4: ERROR: Unrecognized and/or unsupported format 0x38 and usage 0x303
+12-15 18:58:41.787 31732 31765 E Gralloc4: isSupported(1, 1, 56, 1, ...) failed with 5
+12-15 18:58:41.794 31732 31765 E GraphicBufferAllocator: Failed to allocate (4 x 4) layerCount 1 format 56 usage 303: 5
+12-15 18:58:41.794 31732 31765 E AHardwareBuffer: GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -5), handle=0x0
+12-15 18:58:41.794 31732 31765 E gralloc4: ERROR: Format allocation info not found for format: 3b
+12-15 18:58:41.794 31732 31765 E gralloc4: ERROR: Format allocation info not found for format: 0
+12-15 18:58:41.795 31732 31765 E gralloc4: Invalid base format! req_base_format = 0x0, req_format = 0x3b, type = 0x0
+12-15 18:58:41.795 31732 31765 E gralloc4: ERROR: Unrecognized and/or unsupported format 0x3b and usage 0x303
+12-15 18:58:41.795 31732 31765 E Gralloc4: isSupported(1, 1, 59, 1, ...) failed with 5
+12-15 18:58:41.796 31732 31765 E GraphicBufferAllocator: Failed to allocate (4 x 4) layerCount 1 format 59 usage 303: 5
+12-15 18:58:41.796 31732 31765 E AHardwareBuffer: GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -5), handle=0x0
+12-15 18:58:41.796 31732 31765 E gralloc4: ERROR: Format allocation info not found for format: 38
+12-15 18:58:41.796 31732 31765 E gralloc4: ERROR: Format allocation info not found for format: 0
+12-15 18:58:41.797 31732 31765 E gralloc4: Invalid base format! req_base_format = 0x0, req_format = 0x38, type = 0x0
+12-15 18:58:41.797 31732 31765 E gralloc4: ERROR: Unrecognized and/or unsupported format 0x38 and usage 0x303
+12-15 18:58:41.797 31732 31765 E Gralloc4: isSupported(1, 1, 56, 1, ...) failed with 5
+12-15 18:58:41.798 31732 31765 E GraphicBufferAllocator: Failed to allocate (4 x 4) layerCount 1 format 56 usage 303: 5
+12-15 18:58:41.798 31732 31765 E AHardwareBuffer: GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -5), handle=0x0
+12-15 18:58:41.798 31732 31765 E gralloc4: ERROR: Format allocation info not found for format: 3b
+12-15 18:58:41.798 31732 31765 E gralloc4: ERROR: Format allocation info not found for format: 0
+12-15 18:58:41.800 31732 31765 E gralloc4: Invalid base format! req_base_format = 0x0, req_format = 0x3b, type = 0x0
+12-15 18:58:41.800 31732 31765 E gralloc4: ERROR: Unrecognized and/or unsupported format 0x3b and usage 0x303
+12-15 18:58:41.801 31732 31765 E Gralloc4: isSupported(1, 1, 59, 1, ...) failed with 5
+12-15 18:58:41.802 31732 31765 E GraphicBufferAllocator: Failed to allocate (4 x 4) layerCount 1 format 59 usage 303: 5
+12-15 18:58:41.803 31732 31765 E AHardwareBuffer: GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -5), handle=0x0
+12-15 18:58:41.803 31732 31765 W libc    : Access denied finding property "vendor.mesa.panvk.anb.linear"
+12-15 18:58:41.808 31732 31765 W libc    : Access denied finding property "vendor.mesa.panvk.anb.dump"
+12-15 18:58:41.809 31732 31765 W libc    : Access denied finding property "vendor.mesa.panvk.anb.afbc"
+12-15 18:58:41.810 31732 31765 W ServiceManagerCppClient: Failed to get isDeclared for mapper/mediatek: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+12-15 18:58:41.812 31732 31765 I MESA    : [P0A-V19-FULLPLANE] init backend=hidl-mapper4 name=mediatek how=SPHAL mapper=0xb400007ad3531050
+12-15 18:58:41.813 31732 31765 I MESA    : [P0A-V19-FULLPLANE] plane=0 fd_index=0 offset=0 stride=4736 total=12304128 sample_bits=32 samples=1170x2598 sub=1x1
+12-15 18:58:41.813 31732 31765 I MESA    : [P0A-V19-FULLPLANE] metadata layer_rc=0 layers=1 fourcc_rc=0 fourcc=0x34324241 modifier_rc=0 modifier=0x0000000000000000 alloc_rc=0 alloc=12304128 planes_rc=0 free_rc=0
+12-15 18:58:41.813 31732 31765 I MESA    : [P0A-V19-FULLPLANE] accepted fourcc=0x34324241 modifier=0x0000000000000000 planes=1
+12-15 18:58:41.813 31732 31765 W libc    : Access denied finding property "vendor.mesa.panvk.display.diag"
+12-15 18:58:41.917 31732 31765 I MESA    : panvk display diag: writing /storage/emulated/0/Download/panvk_display__data_app_~~2d9eiXUBNoFnXBZW4Hugmw==_dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==_lib_arm64_libgpuhost.so_20261215-185841.txt
+12-15 18:58:41.917 31732 31765 I MESA    : vk_android: swapchain dma-buf is native handle fd[1]
+12-15 18:58:41.919 31732 31765 I MESA    : kbase: mem_import via MEM_IMPORT (24 bytes)
+12-15 18:58:41.920 31732 31765 W libc    : Access denied finding property "vendor.mesa.panvk.kbase.import.sync"
+12-15 18:58:41.920 31732 31765 W MESA    : kbase: dma-buf imports are not CPU-coherent; cleaning them before each submit (PANVK_KBASE_IMPORT_SYNC=0 disables)
+12-15 18:58:41.920 31732 31765 I MESA    : kbase_kmod_bo_alloc_dmabuf: succeeded for 38, bo_size=12304384, handle=21
+12-15 18:58:41.920 31732 31765 I MESA    : kbase: import flags=0x4040f -> va=0x41000 pages=3004 outflags=0x4500f
+12-15 18:58:41.922 31732 31765 I MESA    : [P0A-V19-FULLPLANE] plane=0 fd_index=0 offset=0 stride=4736 total=12304128 sample_bits=32 samples=1170x2598 sub=1x1
+12-15 18:58:41.922 31732 31765 I MESA    : [P0A-V19-FULLPLANE] metadata layer_rc=0 layers=1 fourcc_rc=0 fourcc=0x34324241 modifier_rc=0 modifier=0x0000000000000000 alloc_rc=0 alloc=12304128 planes_rc=0 free_rc=0
+12-15 18:58:41.922 31732 31765 I MESA    : [P0A-V19-FULLPLANE] accepted fourcc=0x34324241 modifier=0x0000000000000000 planes=1
+12-15 18:58:41.923 31732 31765 I MESA    : vk_android: swapchain dma-buf is native handle fd[1]
+12-15 18:58:41.925 31732 31765 I MESA    : kbase_kmod_bo_alloc_dmabuf: succeeded for 36, bo_size=12304384, handle=22
+12-15 18:58:41.925 31732 31765 I MESA    : kbase: import flags=0x4040f -> va=0x41000 pages=3004 outflags=0x4500f
+12-15 18:58:41.928 31732 31765 I MESA    : [P0A-V19-FULLPLANE] plane=0 fd_index=0 offset=0 stride=4736 total=12304128 sample_bits=32 samples=1170x2598 sub=1x1
+12-15 18:58:41.929 31732 31765 I MESA    : [P0A-V19-FULLPLANE] metadata layer_rc=0 layers=1 fourcc_rc=0 fourcc=0x34324241 modifier_rc=0 modifier=0x0000000000000000 alloc_rc=0 alloc=12304128 planes_rc=0 free_rc=0
+12-15 18:58:41.929 31732 31765 I MESA    : [P0A-V19-FULLPLANE] accepted fourcc=0x34324241 modifier=0x0000000000000000 planes=1
+12-15 18:58:41.929 31732 31765 I MESA    : vk_android: swapchain dma-buf is native handle fd[1]
+12-15 18:58:41.932 31732 31765 I MESA    : kbase_kmod_bo_alloc_dmabuf: succeeded for 39, bo_size=12304384, handle=23
+12-15 18:58:41.932 31732 31765 I MESA    : kbase: import flags=0x4040f -> va=0x41000 pages=3004 outflags=0x4500f
+12-15 18:58:41.934 31732 31765 I MESA    : [P0A-V19-FULLPLANE] plane=0 fd_index=0 offset=0 stride=4736 total=12304128 sample_bits=32 samples=1170x2598 sub=1x1
+12-15 18:58:41.935 31732 31765 I MESA    : [P0A-V19-FULLPLANE] metadata layer_rc=0 layers=1 fourcc_rc=0 fourcc=0x34324241 modifier_rc=0 modifier=0x0000000000000000 alloc_rc=0 alloc=12304128 planes_rc=0 free_rc=0
+12-15 18:58:41.935 31732 31765 I MESA    : [P0A-V19-FULLPLANE] accepted fourcc=0x34324241 modifier=0x0000000000000000 planes=1
+12-15 18:58:41.935 31732 31765 I MESA    : vk_android: swapchain dma-buf is native handle fd[1]
+12-15 18:58:41.937 31732 31765 I MESA    : kbase_kmod_bo_alloc_dmabuf: succeeded for 45, bo_size=12304384, handle=24
+12-15 18:58:41.938 31732 31765 I MESA    : kbase: import flags=0x4040f -> va=0x41000 pages=3004 outflags=0x4500f
+12-15 18:58:41.940 31732 31765 I MESA    : [P0A-V19-FULLPLANE] plane=0 fd_index=0 offset=0 stride=4736 total=12304128 sample_bits=32 samples=1170x2598 sub=1x1
+12-15 18:58:41.941 31732 31765 I MESA    : [P0A-V19-FULLPLANE] metadata layer_rc=0 layers=1 fourcc_rc=0 fourcc=0x34324241 modifier_rc=0 modifier=0x0000000000000000 alloc_rc=0 alloc=12304128 planes_rc=0 free_rc=0
+12-15 18:58:41.941 31732 31765 I MESA    : [P0A-V19-FULLPLANE] accepted fourcc=0x34324241 modifier=0x0000000000000000 planes=1
+12-15 18:58:41.941 31732 31765 I MESA    : vk_android: swapchain dma-buf is native handle fd[1]
+12-15 18:58:41.944 31732 31765 I MESA    : kbase_kmod_bo_alloc_dmabuf: succeeded for 53, bo_size=12304384, handle=25
+12-15 18:58:41.944 31732 31765 I MESA    : kbase: import flags=0x4040f -> va=0x41000 pages=3004 outflags=0x4500f
+12-15 18:58:41.946 31732 31765 I MESA    : [P0A-V19-FULLPLANE] plane=0 fd_index=0 offset=0 stride=4736 total=12304128 sample_bits=32 samples=1170x2598 sub=1x1
+12-15 18:58:41.947 31732 31765 I MESA    : [P0A-V19-FULLPLANE] metadata layer_rc=0 layers=1 fourcc_rc=0 fourcc=0x34324241 modifier_rc=0 modifier=0x0000000000000000 alloc_rc=0 alloc=12304128 planes_rc=0 free_rc=0
+12-15 18:58:41.947 31732 31765 I MESA    : [P0A-V19-FULLPLANE] accepted fourcc=0x34324241 modifier=0x0000000000000000 planes=1
+12-15 18:58:41.947 31732 31765 I MESA    : vk_android: swapchain dma-buf is native handle fd[1]
+12-15 18:58:41.950 31732 31765 I MESA    : kbase_kmod_bo_alloc_dmabuf: succeeded for 52, bo_size=12304384, handle=26
+12-15 18:58:41.950 31732 31765 I MESA    : kbase: import flags=0x4040f -> va=0x41000 pages=3004 outflags=0x4500f
+12-15 18:58:41.952 31732 31765 I MESA    : [P0A-V19-FULLPLANE] plane=0 fd_index=0 offset=0 stride=4736 total=12304128 sample_bits=32 samples=1170x2598 sub=1x1
+12-15 18:58:41.953 31732 31765 I MESA    : [P0A-V19-FULLPLANE] metadata layer_rc=0 layers=1 fourcc_rc=0 fourcc=0x34324241 modifier_rc=0 modifier=0x0000000000000000 alloc_rc=0 alloc=12304128 planes_rc=0 free_rc=0
+12-15 18:58:41.953 31732 31765 I MESA    : [P0A-V19-FULLPLANE] accepted fourcc=0x34324241 modifier=0x0000000000000000 planes=1
+12-15 18:58:41.953 31732 31765 I MESA    : vk_android: swapchain dma-buf is native handle fd[1]
+12-15 18:58:41.956 31732 31765 I MESA    : kbase_kmod_bo_alloc_dmabuf: succeeded for 34, bo_size=12304384, handle=27
+12-15 18:58:41.956 31732 31765 I MESA    : kbase: import flags=0x4040f -> va=0x41000 pages=3004 outflags=0x4500f
+12-15 18:58:41.962 31732 31765 I MESA    : [P0A-V19-FULLPLANE] plane=0 fd_index=0 offset=0 stride=4736 total=12304128 sample_bits=32 samples=1170x2598 sub=1x1
+12-15 18:58:41.962 31732 31765 I MESA    : [P0A-V19-FULLPLANE] metadata layer_rc=0 layers=1 fourcc_rc=0 fourcc=0x34324241 modifier_rc=0 modifier=0x0000000000000000 alloc_rc=0 alloc=12304128 planes_rc=0 free_rc=0
+12-15 18:58:41.962 31732 31765 I MESA    : [P0A-V19-FULLPLANE] accepted fourcc=0x34324241 modifier=0x0000000000000000 planes=1
+12-15 18:58:41.962 31732 31765 I MESA    : vk_android: swapchain dma-buf is native handle fd[1]
+12-15 18:58:41.965 31732 31765 I MESA    : kbase_kmod_bo_alloc_dmabuf: succeeded for 33, bo_size=12304384, handle=28
+12-15 18:58:41.965 31732 31765 I MESA    : kbase: import flags=0x4040f -> va=0x41000 pages=3004 outflags=0x4500f
+12-15 18:58:41.967 31732 31765 I MESA    : [P0A-V19-FULLPLANE] plane=0 fd_index=0 offset=0 stride=4736 total=12304128 sample_bits=32 samples=1170x2598 sub=1x1
+12-15 18:58:41.967 31732 31765 I MESA    : [P0A-V19-FULLPLANE] metadata layer_rc=0 layers=1 fourcc_rc=0 fourcc=0x34324241 modifier_rc=0 modifier=0x0000000000000000 alloc_rc=0 alloc=12304128 planes_rc=0 free_rc=0
+12-15 18:58:41.967 31732 31765 I MESA    : [P0A-V19-FULLPLANE] accepted fourcc=0x34324241 modifier=0x0000000000000000 planes=1
+12-15 18:58:41.967 31732 31765 I MESA    : vk_android: swapchain dma-buf is native handle fd[1]
+12-15 18:58:41.969 31732 31765 I MESA    : kbase_kmod_bo_alloc_dmabuf: succeeded for 62, bo_size=12304384, handle=29
+12-15 18:58:41.969 31732 31765 I MESA    : kbase: import flags=0x4040f -> va=0x41000 pages=3004 outflags=0x4500f
+12-15 18:58:41.972 31732 31765 I MESA    : [P0A-V19-FULLPLANE] plane=0 fd_index=0 offset=0 stride=4736 total=12304128 sample_bits=32 samples=1170x2598 sub=1x1
+12-15 18:58:41.972 31732 31765 I MESA    : [P0A-V19-FULLPLANE] metadata layer_rc=0 layers=1 fourcc_rc=0 fourcc=0x34324241 modifier_rc=0 modifier=0x0000000000000000 alloc_rc=0 alloc=12304128 planes_rc=0 free_rc=0
+12-15 18:58:41.972 31732 31765 I MESA    : [P0A-V19-FULLPLANE] accepted fourcc=0x34324241 modifier=0x0000000000000000 planes=1
+12-15 18:58:41.972 31732 31765 I MESA    : vk_android: swapchain dma-buf is native handle fd[1]
+12-15 18:58:41.974 31732 31765 I MESA    : kbase_kmod_bo_alloc_dmabuf: succeeded for 66, bo_size=12304384, handle=30
+12-15 18:58:41.974 31732 31765 I MESA    : kbase: import flags=0x4040f -> va=0x41000 pages=3004 outflags=0x4500f
+12-15 18:58:41.976 31732 31765 I MESA    : [P0A-V19-FULLPLANE] plane=0 fd_index=0 offset=0 stride=4736 total=12304128 sample_bits=32 samples=1170x2598 sub=1x1
+12-15 18:58:41.976 31732 31765 I MESA    : [P0A-V19-FULLPLANE] metadata layer_rc=0 layers=1 fourcc_rc=0 fourcc=0x34324241 modifier_rc=0 modifier=0x0000000000000000 alloc_rc=0 alloc=12304128 planes_rc=0 free_rc=0
+12-15 18:58:41.976 31732 31765 I MESA    : [P0A-V19-FULLPLANE] accepted fourcc=0x34324241 modifier=0x0000000000000000 planes=1
+12-15 18:58:41.976 31732 31765 I MESA    : vk_android: swapchain dma-buf is native handle fd[1]
+12-15 18:58:41.979 31732 31765 I MESA    : kbase_kmod_bo_alloc_dmabuf: succeeded for 70, bo_size=12304384, handle=31
+12-15 18:58:41.979 31732 31765 I MESA    : kbase: import flags=0x4040f -> va=0x41000 pages=3004 outflags=0x4500f
+12-15 18:58:41.979 31732 31765 W libc    : Access denied finding property "vendor.mesa.vk.max.timeout"
+12-15 18:58:42.020 20846 31630 I iDroid  : booted: /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/lib/arm64/libikernel.so
+12-15 18:58:42.074 31744 31744 I AppVolumeXia: appvolumexia_init called in PID 31744, libaudioclient base 0x74e46bb000
+12-15 18:58:42.074 31744 31744 I AppVolumeXia: appvolumexia_init hooked GOT in PID 31744
+12-15 18:58:42.074 31744 31744 I AppVolumeXia: App initialized in PID 31744 (UID 10372)
+12-15 18:58:42.077 31744 31744 I AppVolumeXia: Hooked releaseBuffer at 0x74e4784220
+12-15 18:58:42.081 20846 20846 D ActivityThread: mToDestroying.remove:ActivityRecord{788dfdc token=android.os.BinderProxy@628de5f {dev.idroid.panel/dev.idroid.panel.MainActivity}}
+12-15 18:58:42.087 20846 20846 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=dev.idroid.panel.MainActivity$2@bddc0e7
+12-15 18:58:42.092 20846 31645 I iDroid  : display link: the host is here
+12-15 18:58:42.102 20846 20846 D View    : [Warning] assignParent to null: this = DecorView@b07b71[MainActivity]
+12-15 18:58:42.452 20846 31592 I ev.idroid.panel: Compiler allocated 6861KB to compile void android.view.ViewRootImpl.performTraversals()
+12-15 18:58:42.826 20846 31600 D FdLeakLice: FdLeakCheck app is not systemapp!!!
+12-15 18:58:45.334 26935 26935 I ev.idroid.panel: Late-enabling -Xcheck:jni
+12-15 18:58:45.358 26935 26935 I ev.idroid.panel: Using CollectorTypeCMC GC.
+12-15 18:58:45.364 26935 26935 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-15 18:58:45.369 26935 31835 W System  : ClassLoader referenced unknown path: /system/framework/transsion_scaler.jar
+12-15 18:58:45.370 26935 31835 E SurfaceFactory: getInstance: java.lang.ClassNotFoundException: com.transsion.rt.SurfaceFactoryImpl
+12-15 18:58:45.370 26935 31835 I SurfaceFactory: [static] sSurfaceFactory = com.transsion.scaler.view.SurfaceFactory@d9af868
+12-15 18:58:45.402 26935 26935 D nativeloader: Configuring clns-9 for other apk /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/lib/arm64:/data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/dev.idroid.panel
+12-15 18:58:45.407 26935 26935 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 18:58:45.407 26935 26935 I ev.idroid.panel: AssetManager2(0xb400006fa43f5d98) locale list changing from [] to [en-US]
+12-15 18:58:45.410 26935 26935 V GraphicsEnvironment: Currently set values for:
+12-15 18:58:45.410 26935 26935 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-15 18:58:45.410 26935 26935 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-15 18:58:45.410 26935 26935 V GraphicsEnvironment: dev.idroid.panel is not listed in per-application setting
+12-15 18:58:45.410 26935 26935 V GraphicsEnvironment: ANGLE allowlist from config: 
+12-15 18:58:45.410 26935 26935 V GraphicsEnvironment: dev.idroid.panel is not listed in ANGLE allowlist or settings, returning default
+12-15 18:58:45.410 26935 26935 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-15 18:58:45.412 26935 26935 I SmartGC : SmartGC disable
+12-15 18:58:45.414 26935 26935 I LoadedApk: No resource references to update in package com.transsion.thub.res
+12-15 18:58:45.414 26935 26935 I LoadedApk: No resource references to update in package com.transsion.theme.icon
+12-15 18:58:45.414 26935 26935 I LoadedApk: No resource references to update in package com.transsionui
+12-15 18:58:46.460 26935 26935 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 18:58:46.466 26935 31849 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-15 18:58:46.471 26935 31849 D libMEOW : meow new tls: 0xb400007094459080
+12-15 18:58:46.471 26935 31849 D libMEOW : meow reload base cfg path: na
+12-15 18:58:46.471 26935 31849 D libMEOW : meow reload overlay cfg path: na
+12-15 18:58:46.471 26935 31849 W QT      : qt_process_init() called
+12-15 18:58:46.472 26935 31849 W QT      : Support!!
+12-15 18:58:46.472 26935 31849 I libMEOW_gift: open /data/performance/gift/arc.ini
+12-15 18:58:46.473 26935 31849 D libMEOW : applied 1 plugins for [dev.idroid.panel]:
+12-15 18:58:46.473 26935 31849 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb4000070e43ed010
+12-15 18:58:46.473 26935 31849 D libMEOW : rebuild call chain: 0xb400007094469090
+12-15 18:58:46.488 26935 26935 V Configuration: Updating configuration, locales updated from [id_ID,en_US] to [en_US,id_ID]
+12-15 18:58:46.488 26935 26935 I ev.idroid.panel: AssetManager2(0xb400006fa43f6d38) locale list changing from [] to [en-US]
+12-15 18:58:46.497 26935 26935 D ActivityThread: ++ activityComponent:dev.idroid.panel/dev.idroid.panel.SettingsActivity counts:1 ALEAK_CLEAR_SUPPORT:true
+12-15 18:58:46.511 26935 26935 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-15 18:58:46.583 26935 26935 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+12-15 18:58:46.586 26935 26935 D os.SingleLiceFactory: instance successfully. com.transsion.widget.floatingtoolbar.stable.Lice@217761 from com.android.internal.IInternalViewLice
+12-15 18:58:46.586 26935 26935 D os.SingleLice: instance successfully. com.transsion.whitenavigation.v1.WhiteNavigationLice@6a59286 from com.transsion.whitenavigation.WhiteNavigationLiceFactory
+12-15 18:58:46.586 26935 26935 D os.SingleLiceFactory: instance successfully. com.transsion.whitenavigation.v1.WhiteNavigationLice@6a59286 from com.android.internal.IInternalViewLice
+12-15 18:58:46.586 26935 26935 D os.SingleLice: instance successfully. com.transsion.lightstatusbar.LightStatusbarLice@c86747 from com.transsion.lightstatusbar.LightStatusbarLiceFactory
+12-15 18:58:46.586 26935 26935 D os.SingleLiceFactory: instance successfully. com.transsion.lightstatusbar.LightStatusbarLice@c86747 from com.android.internal.IInternalViewLice
+12-15 18:58:46.587 26935 26935 D os.SingleLice: instance successfully. com.transsion.screenshothelper.v1.ScreenShotHelperImplLice@cb5cb74 from com.transsion.screenshothelper.ScreenShotHelperImplLiceFactory
+12-15 18:58:46.587 26935 26935 D os.SingleLiceFactory: instance successfully. com.transsion.screenshothelper.v1.ScreenShotHelperImplLice@cb5cb74 from com.android.internal.IInternalViewLice
+12-15 18:58:46.587 26935 26935 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@d1d289d instead of com.transsion.flamboyant.FlamboyantLiceFactory  from com.android.internal.IInternalViewLice
+12-15 18:58:46.587 26935 26935 D os.LiceInfo: instance successfully. com.transsion.internal.InternalViewLice@e385112 from com.android.internal.IInternalViewLice
+12-15 18:58:46.871 26935 31834 D ActivityThreadLice: received OSMessage 110001
+12-15 18:58:46.871 26935 31834 D ActivityThreadLice: send OSMessage 110001 to [-1]
+12-15 18:58:46.873 26935 26935 E RianixiaAio: onTaskStackChanged Hook REACHED!
+12-15 18:58:46.874 26935 31834 D OSServiceManager: update local os service os.activity from null to android.os.BinderProxy@497d785
+12-15 18:58:46.906 26935 26935 W OemPorts10TUtils: No PKGNAMES for profile default
+12-15 18:58:46.910 26935 26935 W OemPorts10TUtils: No PKGNAMES for profile performance
+12-15 18:58:46.914 26935 26935 E RianixiaAio: AioThermalBridge.setMode called with: default
+12-15 18:58:46.917 26935 26935 E ServiceManager: error in isDeclared
+12-15 18:58:46.917 26935 26935 E ServiceManager: java.lang.SecurityException: SELinux denied for service.
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3356)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.os.Parcel.createException(Parcel.java:3340)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.os.Parcel.readException(Parcel.java:3323)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.os.Parcel.readException(Parcel.java:3265)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.os.IServiceManager$Stub$Proxy.isDeclared(IServiceManager.java:656)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.os.ServiceManagerProxy.isDeclared(ServiceManagerNative.java:104)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.os.ServiceManager.isDeclared(ServiceManager.java:297)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.os.ServiceManager.waitForDeclaredService(ServiceManager.java:353)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at com.android.internal.util.danda.AioThermalBridge.setMode(Unknown Source:50)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at com.android.internal.util.danda.OemPorts10TUtils.onTaskStackChanged(Unknown Source:420)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.app.Instrumentation.callActivityOnResume(Unknown Source:0)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.app.Activity.performResume(Activity.java:9348)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.app.ActivityThread.performResumeActivity(ActivityThread.java:5821)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.app.ActivityThread.handleResumeActivity(ActivityThread.java:5882)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.app.servertransaction.ResumeActivityItem.execute(ResumeActivityItem.java:90)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.app.servertransaction.ActivityTransactionItem.execute(ActivityTransactionItem.java:63)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.app.servertransaction.TransactionExecutor.executeLifecycleItem(TransactionExecutor.java:169)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:101)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:80)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2957)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.os.Looper.loopOnce(Looper.java:331)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.os.Looper.loop(Looper.java:440)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at android.app.ActivityThread.main(ActivityThread.java:9396)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:629)
+12-15 18:58:46.917 26935 26935 E ServiceManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1024)
+12-15 18:58:46.917 26935 26935 E RianixiaAio: Failed to find AIO daemon (waitForDeclaredService returned null)
+12-15 18:58:46.924 26935 26935 I TranVersion: TranVersion static initializer: default = 36.4.7.1
+12-15 18:58:46.924 26935 26935 I TranVersion:  debug = false, debug_version = 36.4.7.1
+12-15 18:58:46.925 26935 26935 W libc    : Access denied finding property "qemu.hw.mainkeys"
+12-15 18:58:46.932 26935 26935 D nativeloader: Load libpowerhalwrap_jni.so using system ns (caller=/system_ext/framework/mediatek-framework.jar): ok
+12-15 18:58:46.932 26935 26935 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 18:58:46.933 26935 26935 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 18:58:46.933 26935 26935 I M-ProMotion: M-ProMotion is disabled
+12-15 18:58:46.935 26935 31867 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 18:58:46.942 26935 26935 D os.SingleLiceFactory: instance successfully. com.transsion.widget.floatingtoolbar.stable.Lice@217761 from android.view.inputmethod.IRemoteInputConnectionImplLice
+12-15 18:58:46.942 26935 26935 D os.LiceInfo: instance successfully. com.transsion.view.inputmethod.RemoteInputConnectionImplLice@23e723d from android.view.inputmethod.IRemoteInputConnectionImplLice
+12-15 18:58:47.008 26935 26935 D os.SingleLiceFactory: instance successfully. com.transsion.displaycutout.stable.Lice@7ca0d8a from android.view.IViewRootImplLice
+12-15 18:58:47.009 26935 26935 W os.SingleLiceFactory: instance failed. com.transsion.triplefingerscreenshot.TripleFingerScreenshotLiceFactory  from android.view.IViewRootImplLice
+12-15 18:58:47.009 26935 26935 D os.SingleLiceFactory: using android.view.IViewRootImplLice$DefaultImpl@3e3fffb instead of com.transsion.triplefingerscreenshot.TripleFingerScreenshotLiceFactory  from android.view.IViewRootImplLice
+12-15 18:58:47.009 26935 26935 W os.SingleLiceFactory: instance failed. com.transsion.server.threefingerslideup.ThreeFingerSlideUpServiceLiceFactory  from android.view.IViewRootImplLice
+12-15 18:58:47.009 26935 26935 D os.SingleLiceFactory: using android.view.IViewRootImplLice$DefaultImpl@3e3fffb instead of com.transsion.server.threefingerslideup.ThreeFingerSlideUpServiceLiceFactory  from android.view.IViewRootImplLice
+12-15 18:58:47.009 26935 26935 D os.LiceInfo: instance successfully. com.transsion.view.ViewRootImplLice@734a818 from android.view.IViewRootImplLice
+12-15 18:58:47.023 26935 26935 D VRI[SettingsActivity]: hardware acceleration = true, forceHwAccelerated = false
+12-15 18:58:47.024 26935 26935 D ViewRootImpl: setView appearance:0 dev.idroid.panel/dev.idroid.panel.SettingsActivity
+12-15 18:58:47.042 26935 26935 D InputEventReceiver: Input log is disabled in InputEventReceiver.
+12-15 18:58:47.059 26935 26935 D os.SingleLiceFactory: instance successfully. com.transsion.widget.floatingtoolbar.stable.Lice@217761 from android.view.IViewLice
+12-15 18:58:47.059 26935 26935 D os.SingleLice: instance successfully. com.transsion.dragdrop.v1.DragDropLice@2509ea9 from com.transsion.dragdrop.DragDropLiceFactory
+12-15 18:58:47.059 26935 26935 D os.SingleLiceFactory: instance successfully. com.transsion.dragdrop.v1.DragDropLice@2509ea9 from android.view.IViewLice
+12-15 18:58:47.059 26935 26935 D os.LiceInfo: instance successfully. com.transsion.view.ViewLice@c613c2e from android.view.IViewLice
+12-15 18:58:47.232 26935 26935 E ev.idroid.panel: [perfctl] 26935 26935 FPSGO ver:0
+12-15 18:58:47.232 26935 26935 E ev.idroid.panel: [perfctl] 0 0 0 0
+12-15 18:58:47.233 26935 26935 D BufferQueueConsumer: [](id:693700000000,api:0,p:-1,c:26935) connect: controlledByApp=false
+12-15 18:58:47.234 26935 26935 D BLASTBufferQueue: [VRI[SettingsActivity]#0](f:0,a:0) constructor()
+12-15 18:58:47.235 26935 26935 D BLASTBufferQueue: [VRI[SettingsActivity]#0](f:0,a:0) update width=1080 height=2400 format=-1 mTransformHint=0
+12-15 18:58:47.435 26935 31849 I GrallocExtra: gralloc_extra_query:is_SW3D 0
+12-15 18:58:47.436 26935 31849 D BLASTBufferQueue: [VRI[SettingsActivity]#0](f:0,a:1) acquireNextBufferLocked size=1080x2400 mFrameNumber=1 applyTransaction=true mTimestamp=9708928883424(auto) mPendingTransactions.size=0 graphicBufferId=115684944117765 transform=0
+12-15 18:58:47.437 26935 31849 D GameStrategyHelper: mTimedRenderingEnabled: true
+12-15 18:58:47.440 26935 26935 W DisplayEventDispatcher: Vsync time out! vsyncScheduleDelay=389ms
+12-15 18:58:47.440 26935 26935 W Choreographer: Already have a pending vsync event.  There should only be one at a time.
+12-15 18:58:47.440 26935 26935 W Choreographer: Already have a pending vsync event.  There should only be one at a time.
+12-15 18:58:47.457 26935 31875 D LibMBrainProxy: Init Paramters
+12-15 18:58:47.458 26935 31875 W ServiceManagerCppClient: Failed to get isDeclared for vendor.mediatek.hardware.mbrain.IMBrain/default: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+12-15 18:58:47.473 26935 31886 D MbrainDebugManagerImpl: getService failed
+12-15 18:58:47.538 26935 26935 D os.SingleLiceFactory: instance successfully. com.transsion.widget.floatingtoolbar.stable.Lice@217761 from android.view.IInsetsControllerLice
+12-15 18:58:47.538 26935 26935 D os.LiceInfo: instance successfully. com.transsion.view.InsetsControllerLice@aa468d6 from android.view.IInsetsControllerLice
+12-15 18:58:47.538 26935 26935 D InsetsController: hide(ime(), fromIme=false)
+12-15 18:58:47.539 26935 26935 I ImeTracker: dev.idroid.panel:3f3b3f1f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-15 18:58:47.990 26935 31827 I ev.idroid.panel: Compiler allocated 6869KB to compile void android.view.ViewRootImpl.performTraversals()
+12-15 18:58:48.868 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=877.125, y[0]=2007.375, rawx[0]=877.125, rawy[0]=2007.375, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9710357, downTime=9710357, deviceId=5, source=0x1002, displayId=0, eventId=683777670 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 18:58:48.914 26935 31899 I PowerHalMgrImpl: perfLockAcq is supported. 
+12-15 18:58:48.916 26935 31899 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 18:58:48.918 26935 31899 E ev.idroid.panel: legacy_receive_flag: 0
+12-15 18:58:48.918 26935 31899 D ev.idroid.panel: /proc/perfmgr_sbe/sbe_ioctl not exists: No such file or directory
+12-15 18:58:48.918 26935 31849 E ev.idroid.panel: legacy_receive_flag: 0
+12-15 18:58:48.924 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:48.924 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:48.924 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:48.926 26935 26935 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-15 18:58:48.940 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:48.940 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:48.940 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:48.952 26935 31899 I PowerHalMgrImpl: hdl:6100, pid:26935 
+12-15 18:58:48.954 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=1044.5625, y[0]=1403.0, rawx[0]=1044.5625, rawy[0]=1403.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9710446, downTime=9710357, deviceId=5, source=0x1002, displayId=0, eventId=716118570 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 4
+12-15 18:58:48.954 26935 26935 I ScrollIdentify: on fling
+12-15 18:58:48.956 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:48.956 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:48.956 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:48.962 26935 26935 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=dev.idroid.panel
+12-15 18:58:48.972 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:48.972 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:48.972 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:48.985 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:48.985 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:48.985 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.002 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.002 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.002 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.022 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.022 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.022 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.039 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.040 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.040 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.056 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.056 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.056 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.071 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.071 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.071 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.085 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.085 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.085 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.104 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.104 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.104 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.120 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.120 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.120 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.136 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.136 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.136 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.156 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.156 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.156 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.171 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.171 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.171 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.189 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.189 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.189 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.206 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.206 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.206 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.222 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.222 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.222 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.240 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.240 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.240 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.256 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.256 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.256 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.272 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=895.875, y[0]=1921.75, rawx[0]=895.875, rawy[0]=1921.75, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9710764, downTime=9710764, deviceId=5, source=0x1002, displayId=0, eventId=112990568 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 18:58:49.273 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.273 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.273 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.274 26935 26935 D BLASTBufferQueue: [VRI[SettingsActivity]#0] BLASTBufferQueue::presentLatest
+12-15 18:58:49.290 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.290 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.290 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.307 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.307 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.307 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.322 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.322 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.322 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.338 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.338 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.338 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.348 26935 31899 I PowerHalMgrImpl: hdl:6103, pid:26935 
+12-15 18:58:49.353 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.353 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.354 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.371 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.371 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.371 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.387 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.387 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.387 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.402 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.402 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.402 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.422 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.422 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.422 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.435 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.435 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.435 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.455 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.455 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.455 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.471 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.471 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.471 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.485 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.485 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.485 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.504 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.504 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.504 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.520 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.520 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.520 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.538 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.538 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.538 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.554 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.554 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.554 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.572 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.572 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.572 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.589 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.589 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.589 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.605 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.606 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.606 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.619 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.619 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.619 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.638 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.638 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.638 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.655 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.655 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.655 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.672 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.672 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.672 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.689 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.689 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.689 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.705 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.705 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.705 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.721 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.722 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.722 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.740 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.740 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.741 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.772 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.772 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.772 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.790 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.790 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.790 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.792 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=901.25, y[0]=1706.3125, rawx[0]=901.25, rawy[0]=1706.3125, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9711284, downTime=9710764, deviceId=5, source=0x1002, displayId=0, eventId=244476993 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 28
+12-15 18:58:49.822 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.822 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:49.822 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.239 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.239 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.239 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.254 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.254 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.254 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.271 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.271 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.271 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.287 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.287 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.287 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.371 26935 31834 D FdLeakLice: FdLeakCheck app is not systemapp!!!
+12-15 18:58:50.429 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=842.125, y[0]=1837.875, rawx[0]=842.125, rawy[0]=1837.875, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9711920, downTime=9711920, deviceId=5, source=0x1002, displayId=0, eventId=619587817 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 18:58:50.545 26935 31899 I PowerHalMgrImpl: hdl:6106, pid:26935 
+12-15 18:58:50.554 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.554 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.554 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.567 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.567 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.567 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.589 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.589 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.589 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.604 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.604 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.604 26935 31889 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.621 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.621 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.621 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.637 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.637 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.637 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.653 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.653 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.653 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.669 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.669 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.669 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.688 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.688 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.688 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.702 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.702 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.702 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.722 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.722 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.722 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.738 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.738 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.738 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.755 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.755 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.755 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.767 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.767 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.767 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.784 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.784 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.784 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.801 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.801 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.801 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.818 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.818 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.818 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.833 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.833 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.833 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.850 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.850 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.850 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.867 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.867 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.867 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.884 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.884 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.884 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.900 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.900 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.900 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.918 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.918 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.918 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.933 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.933 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.933 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.952 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.952 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.952 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.967 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.967 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.967 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.987 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.988 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:50.988 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.001 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.001 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.001 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.021 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.021 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.021 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.037 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.037 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.037 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.050 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.050 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.050 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.072 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.072 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.072 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.084 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.084 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.084 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.105 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.105 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.105 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.120 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.120 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.120 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.134 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.135 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.135 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.149 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.150 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.150 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.168 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.168 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.168 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.186 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.186 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.186 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.200 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.200 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.200 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.219 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.219 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.219 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.238 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.238 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.238 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.254 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.254 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.254 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.270 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.270 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.270 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.288 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.288 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.288 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.304 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.304 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.304 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.321 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.321 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.321 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.328 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=905.625, y[0]=1563.3125, rawx[0]=905.625, rawy[0]=1563.3125, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9712820, downTime=9711920, deviceId=5, source=0x1002, displayId=0, eventId=1018296781 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 50
+12-15 18:58:51.340 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.340 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.340 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.372 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.372 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.372 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.693 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=162.375, y[0]=593.5, rawx[0]=162.375, rawy[0]=593.5, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9713184, downTime=9713184, deviceId=5, source=0x1002, displayId=0, eventId=908946680 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 18:58:51.765 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.765 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.765 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.774 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=162.375, y[0]=593.5, rawx[0]=162.375, rawy[0]=593.5, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9713266, downTime=9713184, deviceId=5, source=0x1002, displayId=0, eventId=478269317 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 1
+12-15 18:58:51.781 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.781 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.781 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:51.810 26935 26935 D VRI[SettingsActivity]: hardware acceleration = true, forceHwAccelerated = false
+12-15 18:58:51.810 26935 26935 D ViewRootImpl: setView appearance:0 dev.idroid.panel/dev.idroid.panel.SettingsActivity
+12-15 18:58:51.820 26935 26935 D InputEventReceiver: Input log is disabled in InputEventReceiver.
+12-15 18:58:51.843 26935 26935 D BufferQueueConsumer: [](id:693700000001,api:0,p:-1,c:26935) connect: controlledByApp=false
+12-15 18:58:51.844 26935 26935 D BLASTBufferQueue: [VRI[SettingsActivity]#1](f:0,a:0) constructor()
+12-15 18:58:51.844 26935 26935 D BLASTBufferQueue: [VRI[SettingsActivity]#1](f:0,a:0) update width=1218 height=975 format=-3 mTransformHint=0
+12-15 18:58:51.858 26935 31849 D BLASTBufferQueue: [VRI[SettingsActivity]#1](f:0,a:1) acquireNextBufferLocked size=1218x975 mFrameNumber=1 applyTransaction=true mTimestamp=9713351433885(auto) mPendingTransactions.size=0 graphicBufferId=115684944117771 transform=0
+12-15 18:58:52.610 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=738.25, y[0]=997.5, rawx[0]=765.25, rawy[0]=1835.5, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9714102, downTime=9714102, deviceId=5, source=0x1002, displayId=0, eventId=664916390 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 18:58:52.676 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=738.25, y[0]=997.5, rawx[0]=765.25, rawy[0]=1835.5, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9714168, downTime=9714102, deviceId=5, source=0x1002, displayId=0, eventId=438415796 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 18:58:52.677 26935 26935 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Dialog$$ExternalSyntheticLambda2@f455c2f
+12-15 18:58:52.683 26935 26935 D View    : [Warning] assignParent to null: this = DecorView@8581b8b[SettingsActivity]
+12-15 18:58:52.683 26935 26935 D BLASTBufferQueue: [VRI[SettingsActivity]#1](f:0,a:3) destructor()
+12-15 18:58:52.683 26935 26935 D BufferQueueConsumer: [VRI[SettingsActivity]#1(BLAST Consumer)1](id:693700000001,api:0,p:-1,c:26935) disconnect
+12-15 18:58:52.707 26935 26935 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-15 18:58:52.738 26935 26935 D InsetsController: hide(ime(), fromIme=false)
+12-15 18:58:52.738 26935 26935 I ImeTracker: dev.idroid.panel:c7130dde: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-15 18:58:52.946 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=801.25, y[0]=2003.625, rawx[0]=801.25, rawy[0]=2003.625, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9714437, downTime=9714437, deviceId=5, source=0x1002, displayId=0, eventId=536143520 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 18:58:53.040 26935 31899 I PowerHalMgrImpl: hdl:6113, pid:26935 
+12-15 18:58:53.044 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.044 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.044 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.051 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=869.3125, y[0]=1679.1875, rawx[0]=869.3125, rawy[0]=1679.1875, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9714543, downTime=9714437, deviceId=5, source=0x1002, displayId=0, eventId=527199846 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 4
+12-15 18:58:53.051 26935 26935 I ScrollIdentify: on fling
+12-15 18:58:53.055 26935 31899 E SBE     : this page is abnormal implementation
+12-15 18:58:53.061 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.061 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.061 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.072 26935 31899 E SBE     : this page is abnormal implementation
+12-15 18:58:53.081 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.081 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.081 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.096 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.096 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.096 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.114 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.114 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.114 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.130 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.130 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.130 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.147 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.147 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.147 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.163 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.163 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.163 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.180 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.180 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.180 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.200 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.200 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.200 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.213 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.213 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.213 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.231 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.231 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.231 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.246 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.246 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.246 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.265 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.265 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.265 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.267 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=805.5, y[0]=1832.375, rawx[0]=805.5, rawy[0]=1832.375, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9714759, downTime=9714759, deviceId=5, source=0x1002, displayId=0, eventId=972018943 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 18:58:53.280 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.280 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.280 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.297 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.297 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.297 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.314 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.314 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.314 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.415 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.415 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.415 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.425 26935 31899 I PowerHalMgrImpl: hdl:6116, pid:26935 
+12-15 18:58:53.431 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.431 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.431 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.446 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.446 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.446 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.464 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.464 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.464 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.480 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.481 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.481 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.496 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.496 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.496 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.513 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.513 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.513 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.528 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.528 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.528 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.547 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.547 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.547 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.564 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.564 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.564 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.583 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.583 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.583 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.599 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.600 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.600 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.615 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=831.875, y[0]=1691.25, rawx[0]=831.875, rawy[0]=1691.25, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9715107, downTime=9714759, deviceId=5, source=0x1002, displayId=0, eventId=542497746 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 15
+12-15 18:58:53.617 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.617 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.617 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.632 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.632 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.632 26935 31832 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.652 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.652 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:53.652 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.046 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.046 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.046 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.062 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.062 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.062 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.080 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.080 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.080 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.081 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=820.125, y[0]=1888.375, rawx[0]=820.125, rawy[0]=1888.375, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9715573, downTime=9715573, deviceId=5, source=0x1002, displayId=0, eventId=765191864 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 18:58:54.100 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.100 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.100 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.179 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.180 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.180 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.195 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.195 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.195 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.206 26935 31899 I PowerHalMgrImpl: hdl:6119, pid:26935 
+12-15 18:58:54.215 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.215 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.215 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.231 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.231 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.231 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.248 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.248 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.248 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.265 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.265 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.265 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.282 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.282 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.282 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.299 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.299 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.299 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.316 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.316 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.316 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.333 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.333 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.333 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.348 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.348 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.348 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.363 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.363 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.363 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.381 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.381 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.381 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.396 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.396 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.396 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.417 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.417 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.417 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.429 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.429 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.429 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.448 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.448 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.448 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.465 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.466 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.466 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.479 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=877.8125, y[0]=1568.875, rawx[0]=877.8125, rawy[0]=1568.875, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9715971, downTime=9715573, deviceId=5, source=0x1002, displayId=0, eventId=165530627 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 21
+12-15 18:58:54.484 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.484 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.484 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.501 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.501 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.501 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.517 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.517 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.517 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.916 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.916 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.916 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.930 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.930 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.930 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.949 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.949 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.949 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.964 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.964 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:54.964 26935 31833 D ev.idroid.panel: fbcNotifyBufferUX ret=-1
+12-15 18:58:55.079 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=218.625, y[0]=899.75, rawx[0]=218.625, rawy[0]=899.75, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9716571, downTime=9716571, deviceId=5, source=0x1002, displayId=0, eventId=140308587 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0
+12-15 18:58:55.147 26935 26935 I VRI[SettingsActivity]: enqueueInputEvent: event = MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=218.625, y[0]=899.75, rawx[0]=218.625, rawy[0]=899.75, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=9716640, downTime=9716571, deviceId=5, source=0x1002, displayId=0, eventId=537885475 },processImmediately = true,mProcessInputEventsScheduled = false,bufferedMoveCount = 0

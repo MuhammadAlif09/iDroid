@@ -1,0 +1,31 @@
+gpu-host: start g77=true vkshim=true shim=true no-panvk=false drivers=panvk-g77,panvk-g77-shim,system,turnip
+gpu-host: Vulkan through the driver in /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/lib/arm64/
+libidroid_vulkan: the driver /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/lib/arm64/libvulkan_g77_p5r.so
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+reims-vgpu: Mali-G77 MC9: the device is below the runtime's floor: it lacks VkPhysicalDeviceVulkan12Features.shaderOutputLayer; maxComputeWorkGroupInvocations 512, below 1024; maxComputeWorkGroupSize[0] 512, below 1024; maxComputeWorkGroupSize[1] 512, below 1024
+reims-vgpu: MTLCreateSystemDefaultDevice: metal2vulkan-runtime refused it (Mali-G77 MC9: the device is below the runtime's floor: it lacks VkPhysicalDeviceVulkan12Features.shaderOutputLayer; maxComputeWorkGroupInvocations 512, below 1024; maxComputeWorkGroupSize[0] 512, below 1024; maxComputeWorkGroupSize[1] 512, below 1024); refused (rt-refused-no-device), the first of its kind
+gpu-host: no graphics device (status 5)
+vkshim: negotiated ICD interface v5 (result 0)
+vkshim: loaded ICD /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/lib/arm64/libvulkan_g77_p5r.so
+vkshim: intercepted dlopen("libvulkan.so.1") -> shim
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+reims-vgpu: Mali-G77 MC9: the device is below the runtime's floor: it lacks VkPhysicalDeviceVulkan12Features.shaderOutputLayer; maxComputeWorkGroupInvocations 512, below 1024; maxComputeWorkGroupSize[0] 512, below 1024; maxComputeWorkGroupSize[1] 512, below 1024
+reims-vgpu: MTLCreateSystemDefaultDevice: metal2vulkan-runtime refused it (Mali-G77 MC9: the device is below the runtime's floor: it lacks VkPhysicalDeviceVulkan12Features.shaderOutputLayer; maxComputeWorkGroupInvocations 512, below 1024; maxComputeWorkGroupSize[0] 512, below 1024; maxComputeWorkGroupSize[1] 512, below 1024); refused (rt-refused-no-device), the first of its kind
+gpu-host: no graphics device (status 5)
+gpu-host: Vulkan through the driver in /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/lib/arm64/
+libidroid_vulkan: the driver /data/app/~~2d9eiXUBNoFnXBZW4Hugmw==/dev.idroid.panel-mRdgU6TKSBPfgxd3bKWrUw==/lib/arm64/libvulkan_g77_p5r.so
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+gpu-host: the CPU placement: none (one cluster that may run now: 4 CPUs at 2000000 kHz)
+gpu-host: wire 3, region 1024 MiB, features 0x35a8b7bb9fffba87 ext 0x2d, taken 0x4040800, device info version 3
+gpu-host: surfaces: in place, cached (surface RAM 1024 MiB, linear textures' rows aligned to 64 bytes)
+gpu-host: listening on @dev.idroid.panel.gpu
+reims-vgpu: rt-diag allocation sites, longest call first: texture 0 calls 0 bytes longest 0.000 ms of 0 bytes, takes ahead 0 of 0 bytes, texture-block 0 calls 0 bytes longest 0.000 ms of 0 bytes, takes ahead 0 of 0 bytes, ring-block 0 calls 0 bytes longest 0.000 ms of 0 bytes, takes ahead 0 of 0 bytes, staging-region 0 calls 0 bytes longest 0.000 ms of 0 bytes, takes ahead 0 of 0 bytes, zero-source 0 calls 0 bytes longest 0.000 ms of 0 bytes, takes ahead 0 of 0 bytes, shared-take 0 calls 0 bytes longest 0.000 ms of 0 bytes, takes ahead 0 of 0 bytes, private-take 0 calls 0 bytes longest 0.000 ms of 0 bytes, takes ahead 0 of 0 bytes
+reims-vgpu: rt-diag consumer allocations: 0 calls, 0.000 ms in all, longest 0.000 ms; block-maker waits 0, longest 0.000 ms
+reims-vgpu: rt-diag timed take parts: takes 1 calls 0 over 5 ms longest 0.065 ms of 16777216 bytes total 0.065 ms 0 over 1 ms 0 over 20 ms, take-lock-waits 1 calls 0 over 5 ms longest 0.001 ms of 0 bytes total 0.001 ms 0 over 1 ms 0 over 20 ms, take-makes 0 calls 0 over 5 ms longest 0.000 ms of 0 bytes total 0.000 ms 0 over 1 ms 0 over 20 ms, take-maps 0 calls 0 over 5 ms longest 0.000 ms of 0 bytes total 0.000 ms 0 over 1 ms 0 over 20 ms, maker-makes 3 calls 3 over 5 ms longest 55.561 ms of 16777216 bytes made total 98.576 ms 3 over 1 ms 2 over 20 ms, zero-writes 0 calls 0 over 5 ms longest 0.000 ms of 0 bytes total 0.000 ms 0 over 1 ms 0 over 20 ms, long-take-zero-writes 0 calls 0 over 5 ms longest 0.000 ms of 0 bytes total 0.000 ms 0 over 1 ms 0 over 20 ms
+reims-vgpu: rt-diag pipelines: 0 created; finished 0 (0.0 ms); first-use waits 0 (0.0 ms, longest 0.0 ms), of a compute variant 0 (0.0 ms, longest 0.0 ms), of lines 0 (0.0 ms, longest 0.0 ms), of an unfinished main pipeline 0 (0.0 ms, longest 0.0 ms); made ahead 0 (0.0 ms)
+reims-vgpu: rt-diag memory: 0 textures cleared (0 MiB); Private 32 MiB allocated, 32 MiB idle; 5 blocks
+reims-vgpu: rt-diag own-index-reuse: textures 0, samplers 0 taken again after they were given back, once the command buffers committed before were complete; given back: textures 16, samplers 0
+reims-vgpu: rt-diag exported-block makes: 0 calls, 0 over 5 ms, longest 0.000 ms of 0 bytes (an allocation of its own)
+reims-vgpu: rt-diag completed handlers on rt's completion thread: 0 run, p50 0.000 ms, p99 0.000 ms, max 0.000 ms, over 1 ms 0, over 16 ms 0; the longest's releases: none
+reims-vgpu: rt-diag plane-passes: 0 in all; one plane alone 0; both planes of one picture 0; with a depth or stencil attachment 0; with a colour attachment not a plane 0; a plane as a resolve target 0; planes of more than one picture 0
+reims-vgpu: degradation counts: rt-pipeline-cache-bytes-most 4589888, rt-shared-flushed-bytes 67584, rt-shared-flushes 1

@@ -129,6 +129,69 @@ static void ensure_initialized(void) {
     pthread_once(&g_init_once, init_driver_once);
 }
 
+typedef struct {
+    char extensionName[256];
+    uint32_t specVersion;
+} vk_ext_props_t;
+
+typedef int32_t (*vk_enum_dev_exts_fn_t)(void *phys, const char *layer,
+                                         uint32_t *count, vk_ext_props_t *props);
+
+static const int32_t VK_INCOMPLETE_VAL = 5;
+static const int32_t VK_ERROR_OOM_VAL = -1;
+static const int32_t VK_ERROR_INIT_VAL = -3;
+static vk_enum_dev_exts_fn_t g_real_enum_dev_exts = NULL;
+static int g_logged_filter = 0;
+
+static int hide_panvk_ext(const char *ext) {
+    return strcmp(ext, "VK_EXT_attachment_feedback_loop_layout") == 0 ||
+           strcmp(ext, "VK_EXT_attachment_feedback_loop_dynamic_state") == 0;
+}
+
+static int32_t filter_device_extensions(void *phys, const char *layer,
+                                        uint32_t *count, vk_ext_props_t *props) {
+    vk_enum_dev_exts_fn_t fn = __atomic_load_n(&g_real_enum_dev_exts, __ATOMIC_ACQUIRE);
+    if (!fn) return VK_ERROR_INIT_VAL;
+    if (!count || layer != NULL) return fn(phys, layer, count, props);
+    uint32_t raw_count = 0;
+    int32_t res = fn(phys, NULL, &raw_count, NULL);
+    if (res != VK_SUCCESS_VAL) return res;
+    if (raw_count == 0) {
+        *count = 0;
+        return VK_SUCCESS_VAL;
+    }
+    vk_ext_props_t *raw = (vk_ext_props_t *)malloc((size_t)raw_count * sizeof(*raw));
+    if (!raw) return VK_ERROR_OOM_VAL;
+    res = fn(phys, NULL, &raw_count, raw);
+    if (res != VK_SUCCESS_VAL && res != VK_INCOMPLETE_VAL) {
+        free(raw);
+        return res;
+    }
+    uint32_t kept = 0;
+    for (uint32_t i = 0; i < raw_count; i++) {
+        if (!hide_panvk_ext(raw[i].extensionName)) kept++;
+    }
+    if (raw_count > kept && __atomic_exchange_n(&g_logged_filter, 1, __ATOMIC_RELAXED) == 0) {
+        fprintf(stderr, "vkshim: PanVK ordered-subpass mode (filtered %u feedback-loop ext(s))\n",
+                raw_count - kept);
+    }
+    if (!props) {
+        *count = kept;
+        free(raw);
+        return VK_SUCCESS_VAL;
+    }
+    uint32_t cap = *count;
+    uint32_t copied = 0;
+    for (uint32_t i = 0; i < raw_count && copied < cap; i++) {
+        if (!hide_panvk_ext(raw[i].extensionName)) {
+            props[copied++] = raw[i];
+        }
+    }
+    *count = copied;
+    free(raw);
+    return copied < kept ? VK_INCOMPLETE_VAL : VK_SUCCESS_VAL;
+}
+
 __attribute__((visibility("default")))
 int32_t vkEnumerateInstanceLayerProperties(uint32_t *pPropertyCount, void *pProperties) {
     (void)pProperties;
@@ -149,7 +212,12 @@ vk_void_fn_t vkGetInstanceProcAddr(void *instance, const char *pName) {
         if (strcmp(pName, "vkEnumerateInstanceLayerProperties") == 0) {
             return (vk_void_fn_t)vkEnumerateInstanceLayerProperties;
         }
-        return g_icd_gipa(instance, pName);
+        vk_void_fn_t fn = g_icd_gipa(instance, pName);
+        if (fn && strcmp(pName, "vkEnumerateDeviceExtensionProperties") == 0) {
+            __atomic_store_n(&g_real_enum_dev_exts, (vk_enum_dev_exts_fn_t)fn, __ATOMIC_RELEASE);
+            return (vk_void_fn_t)filter_device_extensions;
+        }
+        return fn;
     }
     if (g_sys_gipa) {
         return g_sys_gipa(instance, pName);

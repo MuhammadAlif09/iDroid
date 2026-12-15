@@ -1,0 +1,6 @@
+ikernel: battery: 31%, on battery, status 3, 3725 mV, -800 mA, 1550 mAh, 1 cycles
+ikernel: wifi: on, associated, sec=3, rssi=-58 dBm, freq=2427 MHz, 156 Mbps, en0 IPv4=present
+ikernel: 31 cache words applied (/data/data/dev.idroid.panel/files/root/private/preboot/Cryptexes/OS/System/Library/Caches/com.apple.dyld/idroid-cpu)
+[pid 6 fd 2] Obliterator: In INIT check
+[pid 6 fd 2] Obliterator: No obliteration needed, continue booting, returning 0
+[pid 7 fd 2] create_and_register_exclave_path_if_needed:890: Skipping the registration of the exclaves writable storage

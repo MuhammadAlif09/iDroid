@@ -1,0 +1,48 @@
+Collected Tue Dec 15 18:58:55 GMT+07:00 2026
+
+- iDroid: 0.0-unknown
+- Device: INFINIX Infinix X6739 (Infinix-X6739)
+- SoC: Mediatek MT6893Z_T/CZA
+- Android: 16 (API 36)
+- ROM: X6739-16.3.0.140SP06(OP003PF001AZ)
+- Kernel: 5.10.270-StargazerKernel-CelestialSphere
+- Memory: 7.9 GB
+- CPU: ok, in software: jscvt, paca, pacg, sha3
+- Setup: done, firmware installed
+- Saved IPv4 default route: via gateway
+
+files/:
+  .ikernel-shm/
+  audio.sock  0 bytes  2026-12-15 18:55:04
+  audio.sock.lock  0 bytes  2026-12-15 18:02:16
+  battery.sock  0 bytes  2026-12-15 18:58:42
+  battery.sock.lock  0 bytes  2026-12-15 18:01:55
+  camera-capabilities.json  252 bytes  2026-12-15 18:58:39
+  camera-provider/
+  disks/
+  display-mode  12 bytes  2026-12-15 18:01:55
+  firmware/
+  fwprep-camera.log  0 bytes  2026-12-15 18:58:39
+  fwprep-job.log  0 bytes  2026-12-15 18:58:38
+  fwprep-locale.log  0 bytes  2026-12-15 18:58:41
+  fwprep-registry.log  0 bytes  2026-12-15 18:58:38
+  fwprep.log  138 bytes  2026-12-15 18:01:44
+  gpu/
+  gpu-driver  103 bytes  2026-12-15 18:58:41
+  gpu-host.log  5571 bytes  2026-12-15 18:58:41
+  gpu-probe.log  5567 bytes  2026-12-15 17:27:39
+  haptic.sock  0 bytes  2026-12-15 18:58:38
+  ikernel.log  566 bytes  2026-12-15 18:58:43
+  mac/
+  network-dns  0 bytes  2026-12-15 18:58:38
+  network-v4  16 bytes  2026-12-15 18:58:38
+  panel.sock  0 bytes  2026-12-15 18:55:03
+  panel.sock.lock  0 bytes  2026-12-15 18:02:12
+  quick-actions.fifo  0 bytes  2026-12-15 18:56:50
+  root/
+  torch.sock  0 bytes  2026-12-15 18:58:43
+  torch.sock.lock  0 bytes  2026-12-15 18:01:55
+  volume.sock  0 bytes  2026-12-15 18:55:04
+  volume.sock.lock  0 bytes  2026-12-15 18:33:05
+  wifi.sock  0 bytes  2026-12-15 18:58:43
+  wifi.sock.lock  0 bytes  2026-12-15 18:01:55

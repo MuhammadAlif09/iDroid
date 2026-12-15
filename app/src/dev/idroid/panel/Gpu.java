@@ -170,7 +170,8 @@ final class Gpu {
                     if (panel != null)
                         Collections.addAll(cmd, "--mode", panel[0] + "x" + panel[1]);
                 }
-                if (a.probe != Probe.SERVICES) Collections.addAll(cmd, "--display", libs + "/libidroidrelay.so");
+                if (a.probe != Probe.SERVICES && a.probe != Probe.APPS)
+                    Collections.addAll(cmd, "--display", libs + "/libidroidrelay.so");
                 cmd.add(SOCKET);
                 long from = log.length();
                 Process p = launch(cmd, dir, log, a.small, a.driver, libs);
@@ -190,7 +191,14 @@ final class Gpu {
                     }
                     if (a.probe == Probe.SERVICES)
                         return serviceOptions(home, true, device == Device.PHONE && enableCamera);
-                    List<String> o = options(c, home, a.small, enableCamera);
+                    // Mali-G77 (32 KiB compute shared memory) cannot run Apple's ISP Bayer kernel
+                    // (H13FastBayerProc needs 33408 B), and cameracaptured stalls boot for ~2 min
+                    // compiling ~2500 compute pipelines unless opted in via home/panvk-camera.
+                    boolean customPanvkSmall = a.small
+                            && (a.driver == Driver.PANVK_G77 || a.driver == Driver.PANVK_G77_SHIM);
+                    boolean gpuCamera = enableCamera
+                            && (!customPanvkSmall || new File(home, "panvk-camera").exists());
+                    List<String> o = options(c, home, a.small, gpuCamera);
                     if (a.probe == Probe.APPS) Collections.addAll(o, "--gpu-not", "backboardd");
                     return o;
                 }
@@ -320,14 +328,9 @@ final class Gpu {
                 standard.add(driver);
         }
         for (Driver driver : customPanvk) {
-            order.add(new Attempt(driver, false, false, appsOnly ? Probe.APPS : Probe.EXPERIMENTAL));
-        }
-        for (Driver driver : customPanvk) {
-            // The small floor cannot promise the iOS compositor's blends: Mali-G77 PanVK lacks
-            // native R32Float blending and ordered attachment reads, so backboardd's path shaders
-            // (path_rect_frag_lph / path_cubic_frag_lph) are refused and abort into a respring loop.
-            Probe smallMode = device == Device.MAC ? Probe.EXPERIMENTAL : Probe.APPS;
-            order.add(new Attempt(driver, true, false, smallMode));
+            Probe mode = appsOnly ? Probe.APPS : Probe.EXPERIMENTAL;
+            order.add(new Attempt(driver, false, false, mode));
+            order.add(new Attempt(driver, true, false, mode));
         }
         for (Driver driver : standard) {
             Probe mode = driver == Driver.PANVK ? Probe.EXPERIMENTAL : Probe.YES;
